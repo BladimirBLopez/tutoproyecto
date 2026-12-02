@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550">
+    <rect width="1000" height="550" rx="15" fill="#edf2f8"/>
+
+<rect x="25" y="75" width="950" height="420" rx="12" fill="white" stroke="#b9c7d7"/>
+<rect x="25" y="75" width="950" height="48" rx="8" fill="#253b57"/>
+<text x="45" y="107" fill="white" font-size="21">ESPACIO DE TRABAJO · SWiSH MAX 4</text>
+<rect x="45" y="145" width="170" height="300" rx="7" fill="#edf2f8"/>
+<text x="65" y="180" font-size="19" fill="#253b57">ESQUEMA</text>
+<text x="65" y="225" font-size="17" fill="#33465d">Escena 1</text>
+<text x="65" y="270" font-size="15" fill="#33465d">Automóvil</text>
+<text x="65" y="310" font-size="15" fill="#33465d">Texto</text>
+<rect x="235" y="145" width="500" height="300" fill="#e8f2fa" stroke="#8198b2"/>
+<text x="255" y="178" font-size="17" fill="#253b57">ESCENARIO</text>
+<text x="485" y="280" text-anchor="middle" font-size="32" font-weight="bold" fill="#245b8f">AUTOS NUEVOS</text>
+<rect x="755" y="145" width="195" height="300" rx="7" fill="#edf2f8"/>
+<text x="775" y="180" font-size="18" fill="#253b57">PELÍCULA</text>
+<text x="775" y="230" font-size="17" fill="#33465d">Ancho: 800 px</text>
+<text x="775" y="275" font-size="17" fill="#33465d">Alto: 400 px</text>
+<text x="500" y="470" text-anchor="middle" font-size="16" fill="#52657c">Configuración ilustrativa del escenario</text>
+
+    </svg>

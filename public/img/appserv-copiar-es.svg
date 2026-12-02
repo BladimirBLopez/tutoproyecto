@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520">
+<rect width="1000" height="520" rx="15" fill="#edf2f8"/>
+<rect width="1000" height="55" rx="12" fill="#263d59"/>
+<text x="28" y="36" fill="white" font-size="23" font-weight="bold">COPIAR AUTOS NUEVOS A APPSERV</text>
+<rect x="25" y="85" width="440" height="350" rx="10" fill="white" stroke="#bdcbd9" stroke-width="2"/>
+<rect x="25" y="85" width="440" height="65" rx="9" fill="#e1eaf5"/>
+<text x="48" y="125" font-size="18" fill="#263d59" font-weight="bold">CARPETA DE MATERIALES</text>
+<text x="48" y="180" font-size="16" fill="#52657c">03_APPSERV / www</text>
+<rect x="55" y="210" width="370" height="100" rx="8" fill="#e8f1ff" stroke="#7da6d1" stroke-width="2"/>
+<path d="M85 235h65l15 14h65v40H85z" fill="#e8b84d"/>
+<text x="250" y="265" font-size="21" fill="#245b8f" font-weight="bold">AUTOS_NUEVOS</text>
+<text x="55" y="360" font-size="16" fill="#52657c">Selecciona y copia esta carpeta.</text>
+<path d="M475 260 H525 M510 245 L530 260 L510 275" stroke="#2466a4" stroke-width="7" fill="none" stroke-linecap="round"/>
+<rect x="535" y="85" width="440" height="350" rx="10" fill="white" stroke="#bdcbd9" stroke-width="2"/>
+<rect x="535" y="85" width="440" height="65" rx="9" fill="#e1eaf5"/>
+<text x="558" y="125" font-size="18" fill="#263d59" font-weight="bold">SERVIDOR APPSERV</text>
+<text x="558" y="180" font-size="16" fill="#52657c">C:\AppServ\www\</text>
+<rect x="565" y="210" width="370" height="100" rx="8" fill="#e9f7ee" stroke="#6cb58a" stroke-width="2"/>
+<path d="M595 235h65l15 14h65v40H595z" fill="#e8b84d"/>
+<text x="760" y="265" font-size="21" fill="#247b4d" font-weight="bold">AUTOS_NUEVOS</text>
+<text x="565" y="360" font-size="16" fill="#247b4d">Carpeta copiada correctamente.</text>
+<rect x="50" y="455" width="900" height="42" rx="7" fill="#dcecff"/>
+<text x="500" y="483" text-anchor="middle" font-size="18" fill="#245b8f" font-weight="bold">C:\AppServ\www\AUTOS_NUEVOS\</text>
+</svg>

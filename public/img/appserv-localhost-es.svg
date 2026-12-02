@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520">
+<rect width="1000" height="520" rx="15" fill="#edf2f8"/>
+<rect x="25" y="25" width="950" height="470" rx="12" fill="white" stroke="#bdcbd9" stroke-width="2"/>
+<rect x="25" y="25" width="950" height="65" rx="10" fill="#e3eaf3"/>
+<circle cx="55" cy="56" r="9" fill="#e47777"/>
+<circle cx="85" cy="56" r="9" fill="#e5bd65"/>
+<circle cx="115" cy="56" r="9" fill="#71b98b"/>
+<rect x="175" y="38" width="745" height="37" rx="17" fill="white" stroke="#c4d0df"/>
+<text x="205" y="63" font-size="17" fill="#245b8f">http://localhost/AUTOS_NUEVOS/</text>
+<rect x="65" y="120" width="870" height="325" rx="9" fill="#f5f8fc"/>
+<rect x="65" y="120" width="870" height="70" rx="9" fill="#263d59"/>
+<text x="500" y="165" text-anchor="middle" font-size="30" fill="white" font-weight="bold">AUTOS NUEVOS</text>
+<text x="500" y="235" text-anchor="middle" font-size="23" fill="#263d59" font-weight="bold">¡Proyecto funcionando!</text>
+<text x="500" y="275" text-anchor="middle" font-size="18" fill="#52657c">El servidor local está mostrando tu página web.</text>
+<rect x="170" y="315" width="660" height="85" rx="9" fill="#e5f5eb"/>
+<text x="500" y="350" text-anchor="middle" font-size="19" fill="#247b4d" font-weight="bold">COMPROBACIÓN DE PHP</text>
+<text x="500" y="380" text-anchor="middle" font-size="17" fill="#247b4d">localhost/AUTOS_NUEVOS/comprobar.php</text>
+<text x="500" y="475" text-anchor="middle" font-size="17" fill="#52657c">Ejemplo ilustrativo de la ejecución en el navegador.</text>
+</svg>

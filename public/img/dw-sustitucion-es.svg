@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660">
+<rect width="1200" height="660" fill="#e9eef4"/>
+<rect x="80" y="45" width="1040" height="570" rx="12" fill="white" stroke="#aab7c6" stroke-width="2"/>
+<rect x="80" y="45" width="1040" height="65" rx="10" fill="#24364c"/>
+<text x="120" y="88" font-size="27" fill="white" font-family="Arial">INSERTAR IMAGEN DE SUSTITUCIÓN</text>
+<text x="130" y="165" font-size="21" fill="#26384c" font-family="Arial">Nombre de imagen</text>
+<rect x="390" y="135" width="620" height="48" rx="5" fill="#f4f7fa" stroke="#9eacbb"/>
+<text x="415" y="167" font-size="20" fill="#26384c" font-family="Arial">toyotaRollover</text>
+<text x="130" y="240" font-size="21" fill="#26384c" font-family="Arial">Imagen original</text>
+<rect x="390" y="210" width="620" height="48" rx="5" fill="#f4f7fa" stroke="#9eacbb"/>
+<text x="415" y="242" font-size="20" fill="#26384c" font-family="Arial">imagenes/toyota.jpg</text>
+<text x="130" y="315" font-size="21" fill="#26384c" font-family="Arial">Imagen de sustitución</text>
+<rect x="390" y="285" width="620" height="48" rx="5" fill="#f4f7fa" stroke="#9eacbb"/>
+<text x="415" y="317" font-size="20" fill="#26384c" font-family="Arial">imagenes/toyota-hover.jpg</text>
+<rect x="390" y="355" width="25" height="25" fill="#2c7a55"/>
+<path d="M395 367 L402 374 L412 359" fill="none" stroke="white" stroke-width="3"/>
+<text x="430" y="375" font-size="20" fill="#26384c" font-family="Arial">Precargar imagen de sustitución</text>
+<text x="130" y="440" font-size="21" fill="#26384c" font-family="Arial">Texto alternativo</text>
+<rect x="390" y="410" width="620" height="48" rx="5" fill="#f4f7fa" stroke="#9eacbb"/>
+<text x="415" y="442" font-size="20" fill="#26384c" font-family="Arial">Toyota</text>
+<text x="130" y="515" font-size="21" fill="#26384c" font-family="Arial">Al hacer clic, ir a URL</text>
+<rect x="390" y="485" width="620" height="48" rx="5" fill="#f4f7fa" stroke="#9eacbb"/>
+<text x="415" y="517" font-size="20" fill="#26384c" font-family="Arial">documentos/toyota.txt</text>
+<rect x="810" y="550" width="95" height="42" rx="6" fill="#245b8f"/>
+<text x="831" y="578" font-size="19" fill="white" font-family="Arial">Aceptar</text>
+<rect x="920" y="550" width="95" height="42" rx="6" fill="#e8edf3" stroke="#9eacbb"/>
+<text x="943" y="578" font-size="19" fill="#26384c" font-family="Arial">Cancelar</text>
+</svg>

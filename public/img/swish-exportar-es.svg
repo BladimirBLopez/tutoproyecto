@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550">
+    <rect width="1000" height="550" rx="15" fill="#edf2f8"/>
+
+<rect x="30" y="75" width="940" height="420" rx="12" fill="white" stroke="#b9c7d7"/>
+<rect x="30" y="75" width="940" height="50" rx="8" fill="#253b57"/>
+<text x="55" y="108" font-size="21" fill="white">GUARDAR Y EXPORTAR</text>
+<rect x="65" y="155" width="400" height="280" rx="8" fill="#e8f2fa"/>
+<text x="265" y="200" text-anchor="middle" font-size="20" fill="#253b57">PROYECTO EDITABLE</text>
+<text x="265" y="280" text-anchor="middle" font-size="32" font-weight="bold" fill="#245b8f">.SWI</text>
+<text x="265" y="340" text-anchor="middle" font-size="17" fill="#52657c">autos-nuevos.swi</text>
+<rect x="520" y="155" width="400" height="280" rx="8" fill="#edf2f8"/>
+<text x="720" y="200" text-anchor="middle" font-size="20" fill="#253b57">ANIMACIÓN EXPORTADA</text>
+<text x="720" y="280" text-anchor="middle" font-size="32" font-weight="bold" fill="#2466a4">.SWF</text>
+<text x="720" y="340" text-anchor="middle" font-size="17" fill="#52657c">autos-nuevos.swf</text>
+<text x="500" y="470" text-anchor="middle" font-size="16" fill="#52657c">Conserva los dos archivos</text>
+
+    </svg>
