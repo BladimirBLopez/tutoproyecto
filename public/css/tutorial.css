@@ -351,3 +351,5 @@
     padding: 12px;
   }
 }
+.captura-vacia{min-height:180px;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;border:2px dashed #8a97a8;border-radius:12px;color:#8a97a8;font-size:14px;word-break:break-all}
+.captura-vacia + figcaption{margin-top:8px}

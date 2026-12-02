@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Tutorial de Adobe Dreamweaver para abrir, entender y modificar el proyecto AUTOS NUEVOS.">
+<meta name="description" content="Cómo se trabajó y cómo quedó el proyecto AUTOS NUEVOS en Adobe Dreamweaver, paso a paso.">
 <title>Dreamweaver | Guía Web Multimedia</title>
 <link rel="stylesheet" href="../public/css/styles.css">
 <link rel="stylesheet" href="../public/css/tutorial.css">
@@ -15,10 +15,10 @@
 <div class="breadcrumb"><a href="../index.html">Inicio</a> / Dreamweaver</div>
 <span class="eyebrow">PROGRAMA 01 · DISEÑO WEB</span>
 <h1>Adobe Dreamweaver</h1>
-<p>Abre el sitio AUTOS NUEVOS, conoce sus partes y modifícalo.</p>
+<p>Cómo se construyó el proyecto AUTOS NUEVOS y cómo quedó terminado.</p>
 <div class="lesson-meta">
 <span>Windows</span>
-<span>3 partes</span>
+<span>12 pasos</span>
 <span>Interfaz en español</span>
 </div>
 </div>
@@ -29,86 +29,237 @@
 <div class="lesson-layout">
 <article class="lesson-content">
 
-<section id="abrir">
-<h2>Parte 1. Abrir el sitio</h2>
-
-<h3>Paso 1. Descomprimir los materiales</h3>
-<ol>
-<li>Haz clic derecho en <strong>AUTOS_NUEVOS_MATERIALES.zip</strong> y elige <strong>Extraer todo</strong>.</li>
-</ol>
-
-<h3>Paso 2. Crear el sitio</h3>
+<section id="config">
+<h2>1. Configuración del proyecto</h2>
+<p><strong>Herramienta:</strong> el <em>Sitio</em> le dice a Dreamweaver cuál es la carpeta de trabajo y mantiene los enlaces ordenados.</p>
 <figure class="tutorial-figure">
-<img src="../public/img/dw-num-sitio.svg" alt="Ventana Configuración del sitio con tres campos numerados">
-<figcaption>Configuración del sitio. 1: nombre. 2: botón de carpeta. 3: Guardar.</figcaption>
+<div class="captura-vacia">public/img/dreamweaver/dw-01-config.png</div>
+<figcaption>Captura: ventana de configuración del sitio.</figcaption>
 </figure>
 <ol>
-<li>En Dreamweaver selecciona <strong>Sitio → Nuevo sitio</strong>.</li>
-<li>En <strong>Nombre del sitio</strong> (1) escribe <code>AUTOS NUEVOS</code>.</li>
-<li>Pulsa el icono de carpeta (2) y elige <code>01_DREAMWEAVER/AUTOS_NUEVOS</code>.</li>
-<li>Pulsa <strong>Guardar</strong> (3).</li>
+<li>Abre Dreamweaver y elige <strong>Sitio → Nuevo sitio</strong>.</li>
+<li>En <strong>Nombre del sitio</strong> escribe <code>AUTOS NUEVOS</code>.</li>
+<li>Pulsa el icono de carpeta y elige <code>01_DREAMWEAVER/AUTOS_NUEVOS</code>.</li>
+<li>Pulsa <strong>Guardar</strong>.</li>
+<li>En el panel <strong>Archivos</strong> reconoce las carpetas: <code>animaciones</code>, <code>css</code>, <code>documentos</code>, <code>imagenes</code>, <code>js</code> y <code>videos</code>.</li>
 </ol>
-
-<h3>Paso 3. Abrir la página y verla</h3>
-<ol>
-<li>En el panel <strong>Archivos</strong> haz doble clic en <code>index.html</code>. Si no ves el panel, abre <strong>Ventana → Archivos</strong>.</li>
-<li>Pulsa <strong>F12</strong> para verla en el navegador.</li>
-</ol>
-<div class="callout">
-<strong>Debes ver</strong>
-<p>Seis apartados (Ford, Toyota, Subaru, Nissan, Mazda y Modelos 2030), un mapa de imagen, una animación y un formulario.</p>
-</div>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-01-resultado.png</div>
+<figcaption>Resultado: panel Archivos con las carpetas del proyecto.</figcaption>
+</figure>
 </section>
 
-<section id="modificar">
-<h2>Parte 2. Qué contiene y cómo modificarlo</h2>
-<p>Cambia a la <strong>Vista de código</strong>, pulsa <strong>Ctrl + F</strong>, busca el texto de la segunda columna y cambia solo lo que indica la tercera.</p>
-
-<div class="lesson-table-wrap">
-<table class="lesson-table">
-<thead><tr><th>Elemento</th><th>Buscar</th><th>Cambiar</th></tr></thead>
-<tbody>
-<tr><td>Mapa de imagen</td><td>marcasmap</td><td>Solo el <code>href</code> de cada zona</td></tr>
-<tr><td>Toyota (sustitución)</td><td>toyota-hover.jpg</td><td>La segunda imagen, del mismo tamaño</td></tr>
-<tr><td>Ford, Subaru, Mazda</td><td>documentos/</td><td>El <code>href</code>: ford.txt, subaru.pdf, mazda.pptx</td></tr>
-<tr><td>Videos de Nissan</td><td>nissan-01.mp4</td><td>El <code>src</code> de cada video</td></tr>
-<tr><td>Animación</td><td>autos-nuevos.mp4</td><td>El <code>src</code>, con tu animación</td></tr>
-<tr><td>Botones</td><td>button-dark</td><td>El texto y el <code>href</code></td></tr>
-<tr><td>Formulario</td><td>practica-form</td><td>Etiquetas u opciones de la lista</td></tr>
-</tbody>
-</table>
-</div>
-
-<h3>El mapa de imagen en la vista de diseño</h3>
+<section id="principal">
+<h2>2. Página principal</h2>
+<p><strong>Herramienta:</strong> la <em>Vista de diseño</em> muestra la página casi como se verá en el navegador.</p>
 <figure class="tutorial-figure">
-<img src="../public/img/dw-num-mapa.svg" alt="Mapa de imagen y panel Propiedades con cuatro elementos numerados">
-<figcaption>Mapa de imagen. 1: nombre del mapa. 2: herramientas de zona. 3: zona seleccionada. 4: Vínculo y Alt de esa zona.</figcaption>
+<div class="captura-vacia">public/img/dreamweaver/dw-02-principal.png</div>
+<figcaption>Captura: index.html abierto en Vista de diseño.</figcaption>
 </figure>
 <ol>
-<li>En <strong>Vista de diseño</strong>, haz clic en la imagen de las marcas.</li>
-<li>En <strong>Propiedades</strong> verás el nombre del mapa (1) y las herramientas de zona (2).</li>
-<li>Haz clic sobre una zona (3) y cambia su <strong>Vínculo</strong> o su <strong>Alt</strong> (4).</li>
+<li>En el panel <strong>Archivos</strong> haz doble clic en <code>index.html</code>.</li>
+<li>Pulsa el botón <strong>Diseño</strong> para ver la página.</li>
+<li>Baja hasta <strong>Marcas y modelos</strong>: ahí están las seis marcas (Ford, Toyota, Subaru, Nissan, Mazda y Modelos 2030).</li>
 </ol>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-02-resultado.png</div>
+<figcaption>Resultado: página terminada con las seis marcas.</figcaption>
+</figure>
+</section>
 
-<div class="callout warning">
-<strong>Importante</strong>
-<p>No muevas ni cambies el tamaño de las zonas si solo quieres cambiar a dónde llevan. El formulario es de demostración: no envía ni guarda datos.</p>
-</div>
+<section id="imagenes">
+<h2>3. Imágenes</h2>
+<p><strong>Herramienta:</strong> <em>Insertar → Imagen</em> coloca la imagen y el panel <em>Propiedades</em> permite poner su texto alternativo.</p>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-03-imagenes.png</div>
+<figcaption>Captura: cuadro Seleccionar origen de imagen.</figcaption>
+</figure>
+<ol>
+<li>Haz clic donde va la imagen de la marca.</li>
+<li>Elige <strong>Insertar → Imagen</strong>.</li>
+<li>Selecciona el archivo de la carpeta <code>imagenes</code>, por ejemplo <code>ford.svg</code>.</li>
+<li>En <strong>Propiedades</strong> escribe el texto en <strong>Alt</strong>, por ejemplo <code>Ilustración referencial Ford</code>.</li>
+<li>Repite con Toyota, Subaru, Nissan, Mazda y Modelos 2030.</li>
+</ol>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-03-resultado.png</div>
+<figcaption>Resultado: las seis imágenes insertadas.</figcaption>
+</figure>
+</section>
+
+<section id="enlaces">
+<h2>4. Enlaces a TXT, PDF y PowerPoint</h2>
+<p><strong>Herramienta:</strong> el campo <em>Vínculo</em> de <em>Propiedades</em> conecta un botón con un archivo de la carpeta <code>documentos</code>.</p>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-04-enlaces.png</div>
+<figcaption>Captura: botón seleccionado y campo Vínculo en Propiedades.</figcaption>
+</figure>
+<ol>
+<li>Selecciona el botón <strong>Abrir TXT</strong> de Ford.</li>
+<li>En <strong>Propiedades</strong>, junto a <strong>Vínculo</strong>, pulsa el icono de carpeta.</li>
+<li>Elige <code>documentos/ford.txt</code>.</li>
+<li>Haz lo mismo con Subaru (<code>subaru.pdf</code>, destino <strong>_blank</strong>) y con Mazda (<code>mazda.pptx</code>).</li>
+<li>Pulsa <strong>F12</strong> y comprueba que abren.</li>
+</ol>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-04-resultado.png</div>
+<figcaption>Resultado: TXT, PDF y PowerPoint abiertos desde la página.</figcaption>
+</figure>
+</section>
+
+<section id="mapa">
+<h2>5. Mapa de imagen</h2>
+<p><strong>Herramienta:</strong> el mapa de imagen dibuja zonas (hotspots) sobre una sola imagen y cada zona tiene su propio vínculo.</p>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-05-mapa.png</div>
+<figcaption>Captura: imagen de marcas seleccionada y herramientas de zona en Propiedades.</figcaption>
+</figure>
+<ol>
+<li>Inserta <code>imagenes/marcas-autos.jpg</code> con <strong>Insertar → Imagen</strong>.</li>
+<li>Con la imagen seleccionada, en <strong>Propiedades</strong> escribe <code>marcasmap</code> en el nombre del mapa.</li>
+<li>Elige la herramienta de zona <strong>Rectángulo</strong>.</li>
+<li>Dibuja un rectángulo sobre cada una de las seis marcas.</li>
+<li>Haz clic en una zona y escribe su <strong>Vínculo</strong> y su <strong>Alt</strong>: Ford (<code>documentos/ford.txt</code>), Toyota (<code>imagenes/toyota.jpg</code>), Subaru (<code>documentos/subaru.pdf</code>), Nissan (<code>#nissan-videos</code>), Mazda (<code>documentos/mazda.pptx</code>), Modelos 2030 (<code>imagenes/modelos-2030.jpg</code>).</li>
+</ol>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-05-resultado.png</div>
+<figcaption>Resultado: las seis zonas interactivas funcionando.</figcaption>
+</figure>
+</section>
+
+<section id="sustitucion">
+<h2>6. Imagen de sustitución (Toyota)</h2>
+<p><strong>Herramienta:</strong> la sustitución cambia una imagen por otra al pasar el cursor. En este proyecto se hace con dos imágenes del mismo tamaño y una clase CSS llamada <code>rollover</code>.</p>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-06-sustitucion.png</div>
+<figcaption>Captura: Vista de código con las dos imágenes de Toyota.</figcaption>
+</figure>
+<ol>
+<li>Inserta <code>imagenes/toyota.jpg</code> dentro de un vínculo hacia <code>imagenes/toyota.jpg</code>.</li>
+<li>Cambia a <strong>Vista de código</strong> y busca <code>toyota-hover.jpg</code>.</li>
+<li>Comprueba que la segunda imagen tiene la clase <code>hover-image</code> y el mismo tamaño que la primera.</li>
+<li>Pulsa <strong>F12</strong> y pasa el cursor sobre la imagen de Toyota.</li>
+</ol>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-06-resultado.png</div>
+<figcaption>Resultado: Toyota antes y después de pasar el cursor.</figcaption>
+</figure>
+</section>
+
+<section id="botones">
+<h2>7. Botones de navegación</h2>
+<p><strong>Herramienta:</strong> los botones son enlaces con la clase <code>button</code>. Se cambian desde <strong>Propiedades</strong>.</p>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-07-botones.png</div>
+<figcaption>Captura: botón seleccionado con su Vínculo y su Clase en Propiedades.</figcaption>
+</figure>
+<ol>
+<li>Escribe el texto del botón, por ejemplo <code>Ver apartados</code>.</li>
+<li>Selecciónalo y en <strong>Vínculo</strong> escribe <code>#marcas</code>.</li>
+<li>En <strong>Clase</strong> elige <code>button button-light</code> (o <code>button button-dark</code> en las tarjetas).</li>
+<li>Haz lo mismo con los enlaces del menú superior: Marcas, Multimedia, Mapa de imagen y Formulario.</li>
+</ol>
 <div class="callout">
 <strong>Sobre Flash</strong>
-<p>Los botones y el texto Flash existían en versiones antiguas de Dreamweaver. Este proyecto usa botones y texto HTML, que funcionan en cualquier navegador.</p>
+<p>En versiones antiguas de Dreamweaver los botones eran Flash. Aquí son HTML y funcionan en cualquier navegador.</p>
 </div>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-07-resultado.png</div>
+<figcaption>Resultado: botones y menú superior en el navegador.</figcaption>
+</figure>
 </section>
 
-<section id="comprobar">
-<h2>Parte 3. Guardar y comprobar</h2>
+<section id="texto-animado">
+<h2>8. Texto animado</h2>
+<p><strong>Herramienta:</strong> una animación CSS (<code>@keyframes</code>) mueve el título. La clase se asigna desde <strong>Propiedades</strong> y la regla está en <code>css/recursos.css</code>.</p>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-08-texto-animado.png</div>
+<figcaption>Captura: título seleccionado con la clase titulo-animado.</figcaption>
+</figure>
 <ol>
-<li>Pulsa <strong>Ctrl + S</strong>.</li>
-<li>Pulsa <strong>F12</strong> y prueba cada elemento.</li>
+<li>Haz clic en el título <strong>AUTOS NUEVOS</strong>.</li>
+<li>En <strong>Propiedades</strong>, en <strong>Clase</strong>, elige <code>titulo-animado</code>.</li>
+<li>En el panel <strong>Archivos</strong> abre <code>css/recursos.css</code> y busca <code>titulo-entra</code> y <code>titulo-pulso</code>.</li>
+<li>Pulsa <strong>F12</strong>: el título entra desde arriba y la palabra NUEVOS se mueve.</li>
 </ol>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-08-resultado.png</div>
+<figcaption>Resultado: el título con movimiento en el navegador.</figcaption>
+</figure>
+</section>
+
+<section id="menu-salto">
+<h2>9. Menú de salto</h2>
+<p><strong>Herramienta:</strong> una lista desplegable que lleva a cada marca. Cada tarjeta tiene un <code>id</code> (ford, toyota, subaru, nissan, mazda, modelos-2030) y cada opción apunta a ese id.</p>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-09-menu-salto.png</div>
+<figcaption>Captura: cuadro de opciones de la lista del menú de salto.</figcaption>
+</figure>
+<ol>
+<li>Debajo del botón <strong>Ver apartados</strong>, elige <strong>Insertar → Formulario → Lista/Menú</strong>.</li>
+<li>En <strong>Propiedades</strong> pulsa <strong>Valores de lista</strong>.</li>
+<li>Agrega una opción por marca. Texto: <code>Ford</code>, valor: <code>#ford</code>. Repite con las otras cinco.</li>
+<li>En Vista de código comprueba que la lista tiene el evento <code>onchange</code> que cambia la dirección (<code>location.hash</code>).</li>
+<li>Pulsa <strong>F12</strong>, elige una marca y la página baja hasta ella.</li>
+</ol>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-09-resultado.png</div>
+<figcaption>Resultado: el menú saltando a una marca.</figcaption>
+</figure>
+</section>
+
+<section id="formulario">
+<h2>10. Formulario</h2>
+<p><strong>Herramienta:</strong> el menú <em>Insertar → Formulario</em> agrega los campos. El formulario es de demostración: no envía ni guarda datos.</p>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-10-formulario.png</div>
+<figcaption>Captura: formulario en Vista de diseño con sus cuatro campos.</figcaption>
+</figure>
+<ol>
+<li>Ve a la sección <strong>Formulario de práctica</strong> y elige <strong>Insertar → Formulario → Formulario</strong>.</li>
+<li>Agrega un <strong>Campo de texto</strong> con la etiqueta <code>Nombre de ejemplo</code>.</li>
+<li>Agrega un campo de <strong>Correo</strong> con la etiqueta <code>Correo de ejemplo</code>.</li>
+<li>Agrega una <strong>Lista/Menú</strong> con la etiqueta <code>Marca</code> y las seis marcas como opciones.</li>
+<li>Agrega un <strong>Área de texto</strong> con la etiqueta <code>Comentarios</code>.</li>
+<li>Agrega un <strong>Botón</strong> con el texto <code>Comprobar</code>.</li>
+<li>Pulsa <strong>F12</strong>, llena los campos y pulsa Comprobar: aparece un mensaje de agradecimiento.</li>
+</ol>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-10-resultado.png</div>
+<figcaption>Resultado: formulario con el mensaje de respuesta.</figcaption>
+</figure>
+</section>
+
+<section id="videos">
+<h2>11. Videos de Nissan</h2>
+<p><strong>Herramienta:</strong> el video HTML5 se inserta desde <em>Insertar → HTML5 Video</em> y se controla con las opciones de <strong>Propiedades</strong>.</p>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-11-videos.png</div>
+<figcaption>Captura: video seleccionado y campo Origen en Propiedades.</figcaption>
+</figure>
+<ol>
+<li>Ubica el cursor en la sección <strong>Videos de Nissan</strong>.</li>
+<li>Elige <strong>Insertar → HTML5 Video</strong>.</li>
+<li>En <strong>Propiedades</strong>, en <strong>Origen</strong>, elige <code>videos/nissan-01.mp4</code>.</li>
+<li>Activa <strong>Controls</strong> para ver los botones de reproducción.</li>
+<li>Repite con un segundo video y el archivo <code>videos/nissan-02.mp4</code>.</li>
+</ol>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-11-resultado.png</div>
+<figcaption>Resultado: los dos videos de Nissan reproduciéndose.</figcaption>
+</figure>
+</section>
+
+<section id="final">
+<h2>12. Resultado final</h2>
+<p>Guarda con <strong>Ctrl + S</strong> y pulsa <strong>F12</strong> para ver la página completa en el navegador.</p>
+<figure class="tutorial-figure">
+<div class="captura-vacia">public/img/dreamweaver/dw-12-final.png</div>
+<figcaption>Captura: página AUTOS NUEVOS completa en el navegador.</figcaption>
+</figure>
 <div class="callout">
 <strong>Lista de comprobación</strong>
-<p>Zonas del mapa abren su archivo · Toyota cambia al pasar el puntero · TXT, PDF y PowerPoint abren · los dos videos de Nissan se reproducen · el formulario responde al botón Comprobar.</p>
+<p>Seis marcas con su imagen · TXT, PDF y PowerPoint abren · zonas del mapa llevan a su recurso · Toyota cambia al pasar el cursor · botones y menú superior · título con movimiento · el menú de salto baja a cada marca · el formulario responde a Comprobar · los dos videos de Nissan se reproducen.</p>
 </div>
 </section>
 
@@ -121,9 +272,18 @@
 
 <aside class="lesson-sidebar">
 <h3>Contenido</h3>
-<a href="#abrir">1. Abrir el sitio</a>
-<a href="#modificar">2. Qué contiene y cómo modificarlo</a>
-<a href="#comprobar">3. Guardar y comprobar</a>
+<a href="#config">1. Configuración</a>
+<a href="#principal">2. Página principal</a>
+<a href="#imagenes">3. Imágenes</a>
+<a href="#enlaces">4. Enlaces</a>
+<a href="#mapa">5. Mapa de imagen</a>
+<a href="#sustitucion">6. Imagen de sustitución</a>
+<a href="#botones">7. Botones</a>
+<a href="#texto-animado">8. Texto animado</a>
+<a href="#menu-salto">9. Menú de salto</a>
+<a href="#formulario">10. Formulario</a>
+<a href="#videos">11. Videos</a>
+<a href="#final">12. Resultado final</a>
 <a href="instalacion.html">Instalación de programas</a>
 </aside>
 
