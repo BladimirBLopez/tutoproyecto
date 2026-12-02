@@ -353,3 +353,5 @@
 }
 .captura-vacia{min-height:180px;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;border:2px dashed #8a97a8;border-radius:12px;color:#8a97a8;font-size:14px;word-break:break-all}
 .captura-vacia + figcaption{margin-top:8px}
+.codigo-real{background:#0f1b2d;color:#e6edf5;padding:14px;border-radius:10px;overflow-x:auto;font-size:13px;line-height:1.5;margin:12px 0}
+.codigo-real code{background:none;color:inherit;padding:0;white-space:pre}
