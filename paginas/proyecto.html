@@ -45,7 +45,6 @@ footer{background:#142b45;color:white;text-align:center;padding:25px}
 <div>
 <a href="../index.html">Inicio</a>
 <a href="#dreamweaver">Dreamweaver</a>
-<a href="#practicas">Prácticas</a>
 <a href="#swish">SWiSH Max</a>
 <a href="#appserv">AppServ</a>
 </div>
@@ -132,75 +131,6 @@ footer{background:#142b45;color:white;text-align:center;padding:25px}
 <p>Si no puedes reproducirlo, <a href="https://www.youtube.com/watch?v=3wkxUaoNFyw" target="_blank" rel="noopener">abre el video en YouTube</a>.</p>
 
 <div class="result"><strong>Resultado:</strong> tendrás abierto el sitio AUTOS NUEVOS y podrás modificar sus elementos desde Dreamweaver.</div>
-</section>
-
-<section id="practicas">
-<span class="eyebrow">PRÁCTICAS DE DREAMWEAVER</span>
-<h2>Cinco prácticas del cuaderno</h2>
-<p>Crea una página nueva con <strong>Archivo → Nuevo → HTML</strong> y guárdala como <code>practica.html</code> dentro de la carpeta AUTOS_NUEVOS. Haz las cinco prácticas en ella. Usa los archivos que ya están en las carpetas <code>imagenes</code> y <code>documentos</code>.</p>
-
-<h3>Práctica 1. Mapa de imagen</h3>
-<ol class="steps">
-<li>Selecciona <strong>Insertar → Imagen</strong> y elige <code>imagenes/marcas-autos.jpg</code>.</li>
-<li>Escribe el texto Alt: «Mapa de seis apartados».</li>
-<li>Selecciona la imagen. En el panel <strong>Propiedades</strong> abre la flecha inferior derecha para ver todas las opciones.</li>
-<li>En el campo <strong>Mapa</strong> escribe <code>marcasmap</code>.</li>
-<li>Elige la herramienta de <strong>rectángulo</strong> y dibuja una zona sobre cada recuadro de la imagen.</li>
-<li>Con la zona seleccionada, completa <strong>Vínculo</strong> y <strong>Alt</strong> según la tabla.</li>
-</ol>
-<table style="border-collapse:collapse;width:100%">
-<tr><th align="left">Zona</th><th align="left">Vínculo</th><th align="left">Alt</th></tr>
-<tr><td>Arriba izquierda</td><td>documentos/ford.txt</td><td>Ford</td></tr>
-<tr><td>Arriba centro</td><td>imagenes/toyota.jpg</td><td>Toyota</td></tr>
-<tr><td>Arriba derecha</td><td>documentos/subaru.pdf</td><td>Subaru</td></tr>
-<tr><td>Abajo izquierda</td><td>#nissan-videos</td><td>Nissan</td></tr>
-<tr><td>Abajo centro</td><td>documentos/mazda.pptx</td><td>Mazda</td></tr>
-<tr><td>Abajo derecha</td><td>imagenes/modelos-2030.jpg</td><td>Modelos 2030</td></tr>
-</table>
-<img class="visual" src="../public/img/dw-mapa-es.svg" alt="Mapa de imagen en Dreamweaver">
-<div class="result"><strong>Resultado:</strong> al abrir la página en el navegador, cada zona abre su recurso.</div>
-
-<h3>Práctica 2. Botones</h3>
-<p>Los botones Flash ya no existen en las versiones recientes. Si tu versión todavía los tiene, usa <strong>Insertar → Medios → Botón Flash</strong>. Si no, crea un botón con un vínculo y el estilo del proyecto.</p>
-<ol class="steps">
-<li>Escribe el texto «Volver al inicio» y selecciónalo.</li>
-<li>En Propiedades, escribe <code>index.html</code> en <strong>Vínculo</strong>.</li>
-<li>Cambia a la vista <strong>Código</strong> y agrega al enlace <code>class="button button-dark"</code>.</li>
-<li>En el <code>&lt;head&gt;</code> comprueba que exista <code>&lt;link rel="stylesheet" href="css/styles.css"&gt;</code>.</li>
-</ol>
-<div class="result"><strong>Resultado:</strong> un botón oscuro que lleva a la página principal.</div>
-
-<h3>Práctica 3. Texto con formato</h3>
-<ol class="steps">
-<li>Escribe <code>AUTOS NUEVOS</code> al inicio de la página.</li>
-<li>En Propiedades elige el formato <strong>Encabezado 1</strong>.</li>
-<li>Agrega debajo un párrafo con una frase de presentación.</li>
-</ol>
-<div class="notice">El texto Flash tampoco existe en versiones recientes. Si tu versión lo tiene, usa <strong>Insertar → Medios → Texto Flash</strong>.</div>
-
-<h3>Práctica 4. Imagen de sustitución (Toyota)</h3>
-<ol class="steps">
-<li>Si existe, usa <strong>Insertar → Objetos de imagen → Imagen de sustitución</strong>.</li>
-<li>Elige como imagen original <code>imagenes/toyota.jpg</code> y como imagen de sustitución <code>imagenes/toyota-hover.jpg</code>.</li>
-<li>Escribe el texto Alt «Ilustración Toyota» y el vínculo <code>imagenes/toyota.jpg</code>.</li>
-<li>Si esa opción no aparece, abre la vista <strong>Código</strong> y pega esto:</li>
-</ol>
-<div class="path">&lt;a class="rollover" href="imagenes/toyota.jpg"&gt;&lt;img src="imagenes/toyota.jpg" alt="Ilustración Toyota"&gt;&lt;img class="hover-image" src="imagenes/toyota-hover.jpg" alt=""&gt;&lt;/a&gt;</div>
-<img class="visual" src="../public/img/dw-sustitucion-es.svg" alt="Imagen de sustitución en Dreamweaver">
-<div class="result"><strong>Resultado:</strong> al pasar el puntero sobre la imagen, cambia a la segunda.</div>
-
-<h3>Práctica 5. Formulario</h3>
-<ol class="steps">
-<li>Selecciona <strong>Insertar → Formulario → Formulario</strong>. Aparece un recuadro dentro de la página.</li>
-<li>Dentro, inserta un <strong>Campo de texto</strong> con la etiqueta «Nombre de ejemplo» y el ID <code>nombre</code>.</li>
-<li>Inserta una <strong>Lista/Menú</strong> con la etiqueta «Marca» y las opciones Ford, Toyota, Subaru, Nissan, Mazda y Modelos 2030.</li>
-<li>Inserta un <strong>Botón</strong> con el texto «Comprobar».</li>
-<li>Selecciona el formulario y, en Propiedades, deja <strong>Acción</strong> vacía. Es una demostración local y no envía datos.</li>
-</ol>
-<img class="visual" src="../public/img/dw-formulario-es.svg" alt="Formulario en Dreamweaver">
-<div class="result"><strong>Resultado:</strong> un formulario con nombre, marca y botón.</div>
-
-<div class="notice"><strong>Comprobar todo:</strong> guarda con Ctrl + S, abre <code>http://localhost/AUTOS_NUEVOS/practica.html</code> y prueba cada práctica.</div>
 </section>
 
 <section id="swish">
