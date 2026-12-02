@@ -24,26 +24,12 @@
 </div>
 </div>
 
-<main class="lesson-area">
+<main class="lesson-area sin-indice-movil">
 <div class="container">
 <div class="lesson-layout">
 <article class="lesson-content">
 
-<div class="callout">
-<strong>El proyecto ya viene armado</strong>
-<p>Al descargar los materiales recibes AUTOS NUEVOS terminado. En cada paso verás dónde está el elemento, qué código tiene y cómo se hizo en Dreamweaver, para que lo entiendas, lo repitas y lo modifiques. La instalación del programa tiene su propia sección.</p>
-</div>
-
-<h3>Qué contiene la carpeta AUTOS_NUEVOS</h3>
-<ul>
-<li><code>index.html</code>: la página principal, con todo el proyecto.</li>
-<li><code>css/styles.css</code> y <code>css/recursos.css</code>: el diseño y los efectos.</li>
-<li><code>js/main.js</code>: el buscador de marcas y la respuesta del formulario.</li>
-<li><code>imagenes/</code>: ilustraciones de las seis marcas y el mapa.</li>
-<li><code>documentos/</code>: TXT, PDF y PowerPoint.</li>
-<li><code>videos/</code> y <code>animaciones/</code>: los dos videos de Nissan y la animación de referencia.</li>
-<li><code>comprobar.php</code>: solo sirve para probar AppServ, no es parte de la página.</li>
-</ul>
+<p>El proyecto ya viene armado en los materiales. En cada paso ves dónde está, su código y cómo se hizo en Dreamweaver. La instalación está en otra sección.</p>
 
 <section id="config">
 <h2>1. Configuración del proyecto</h2>
@@ -108,19 +94,7 @@
 <strong>Dónde está en el proyecto</strong>
 <p>Archivos en <code>imagenes/</code>, usados dentro de cada tarjeta de <code>index.html</code>.</p>
 </div>
-<div class="lesson-table-wrap">
-<table class="lesson-table">
-<thead><tr><th>Marca</th><th>Archivo</th><th>Texto Alt</th></tr></thead>
-<tbody>
-<tr><td>Ford</td><td>ford.svg</td><td>Ilustración referencial Ford</td></tr>
-<tr><td>Toyota</td><td>toyota.jpg</td><td>Ilustración Toyota</td></tr>
-<tr><td>Subaru</td><td>subaru.jpg</td><td>Ilustración referencial Subaru</td></tr>
-<tr><td>Nissan</td><td>nissan.svg</td><td>Ilustración referencial Nissan</td></tr>
-<tr><td>Mazda</td><td>mazda.jpg</td><td>Ilustración referencial Mazda</td></tr>
-<tr><td>Modelos 2030</td><td>modelos-2030.jpg</td><td>Concepto imaginario de automóvil futuro</td></tr>
-</tbody>
-</table>
-</div>
+<p>Ford y Nissan usan archivos SVG; Toyota, Subaru, Mazda y Modelos 2030 usan JPG.</p>
 <figure class="tutorial-figure">
 <div class="captura-vacia">public/img/dreamweaver/dw-03-imagenes.png</div>
 <figcaption>Captura: cuadro Seleccionar origen de imagen.</figcaption>
@@ -171,8 +145,6 @@
 <li>En Mazda elige <code>documentos/mazda.pptx</code>. El atributo <code>download</code> hace que se descargue.</li>
 <li>Pulsa <strong>F12</strong> y comprueba que abren.</li>
 </ol>
-<pre class="codigo-real"><code>&lt;a class="button button-dark" href="documentos/subaru.pdf" target="_blank" rel="noopener"&gt;Abrir PDF&lt;/a&gt;
-&lt;a class="button button-dark" href="documentos/mazda.pptx" download&gt;Descargar PowerPoint&lt;/a&gt;</code></pre>
 <figure class="tutorial-figure">
 <div class="captura-vacia">public/img/dreamweaver/dw-04-resultado.png</div>
 <figcaption>Resultado: TXT, PDF y PowerPoint abiertos desde la página.</figcaption>
@@ -214,10 +186,6 @@
   &lt;area shape="rect" coords="5,5,195,115" href="documentos/ford.txt" alt="Ford"&gt;
   ...
 &lt;/map&gt;</code></pre>
-<div class="callout warning">
-<strong>Importante</strong>
-<p>Si solo quieres cambiar a dónde lleva una zona, cambia el <code>href</code> y no muevas ni cambies el tamaño de la zona.</p>
-</div>
 <figure class="tutorial-figure">
 <div class="captura-vacia">public/img/dreamweaver/dw-05-resultado.png</div>
 <figcaption>Resultado: las seis zonas interactivas funcionando.</figcaption>
@@ -273,12 +241,6 @@
 <li>En <strong>Clase</strong> elige <code>button button-light</code>. Los botones de las tarjetas usan <code>button button-dark</code>.</li>
 <li>En el menú superior, enlaza Marcas (<code>#marcas</code>), Multimedia (<code>#multimedia</code>), Mapa de imagen (<code>#mapa</code>) y Formulario (<code>#practica</code>).</li>
 </ol>
-<pre class="codigo-real"><code>&lt;nav aria-label="Navegación"&gt;
-  &lt;a href="#marcas"&gt;Marcas&lt;/a&gt;
-  &lt;a href="#multimedia"&gt;Multimedia&lt;/a&gt;
-  &lt;a href="#mapa"&gt;Mapa de imagen&lt;/a&gt;
-  &lt;a href="#practica"&gt;Formulario&lt;/a&gt;
-&lt;/nav&gt;</code></pre>
 <div class="callout">
 <strong>Sobre Flash</strong>
 <p>En versiones antiguas de Dreamweaver los botones eran Flash. Aquí son HTML y funcionan en cualquier navegador.</p>
@@ -355,17 +317,6 @@
 <strong>Dónde está en el proyecto</strong>
 <p>Sección <code>practica</code> de <code>index.html</code> (formulario <code>practica-form</code>). El mensaje lo escribe <code>js/main.js</code> en el párrafo <code>form-resultado</code>.</p>
 </div>
-<div class="lesson-table-wrap">
-<table class="lesson-table">
-<thead><tr><th>Campo</th><th>Tipo</th><th>Id</th></tr></thead>
-<tbody>
-<tr><td>Nombre de ejemplo</td><td>Texto (obligatorio)</td><td>nombre</td></tr>
-<tr><td>Correo de ejemplo</td><td>Correo</td><td>correo</td></tr>
-<tr><td>Marca</td><td>Lista con las seis marcas</td><td>marca</td></tr>
-<tr><td>Comentarios</td><td>Área de texto</td><td>comentarios</td></tr>
-</tbody>
-</table>
-</div>
 <figure class="tutorial-figure">
 <div class="captura-vacia">public/img/dreamweaver/dw-10-formulario.png</div>
 <figcaption>Captura: formulario en Vista de diseño con sus campos.</figcaption>
@@ -409,10 +360,6 @@
 <li>Activa <strong>Controls</strong> para mostrar los botones de reproducción.</li>
 <li>Repite con un segundo video y <code>videos/nissan-02.mp4</code>.</li>
 </ol>
-<pre class="codigo-real"><code>&lt;article class="video-card"&gt;
-  &lt;h3&gt;01. Diseño&lt;/h3&gt;
-  &lt;video controls preload="metadata" src="videos/nissan-01.mp4"&gt;&lt;/video&gt;
-&lt;/article&gt;</code></pre>
 <figure class="tutorial-figure">
 <div class="captura-vacia">public/img/dreamweaver/dw-11-resultado.png</div>
 <figcaption>Resultado: los dos videos de Nissan reproduciéndose.</figcaption>
