@@ -30,10 +30,10 @@
 <div class="breadcrumb"><a href="../index.html">Inicio</a> / Dreamweaver</div>
 <span class="eyebrow">PROGRAMA 01 · DISEÑO WEB</span>
 <h1>Adobe Dreamweaver</h1>
-<p>Aprende a organizar, editar y añadir elementos interactivos al proyecto AUTOS NUEVOS.</p>
+<p>Prepara el sitio AUTOS NUEVOS, crea tus propios elementos y compruébalos en el navegador.</p>
 <div class="lesson-meta">
 <span>Windows</span>
-<span>3 secciones</span>
+<span>4 partes</span>
 <span>Interfaz en español</span>
 </div>
 </div>
@@ -44,254 +44,202 @@
 <div class="lesson-layout">
 <article class="lesson-content">
 
-<section id="configurar">
-<h2>1. Configurar el sitio AUTOS NUEVOS</h2>
-<p>Primero debes indicarle a Dreamweaver dónde se encuentran los archivos del proyecto.</p>
+<section id="preparar">
+<h2>Parte 1. Preparar el sitio</h2>
+<p>Haz estos cuatro pasos en orden. No sigas al siguiente hasta ver lo que dice "Debes ver".</p>
 
+<h3>Paso 1. Descomprimir los materiales</h3>
+<ol>
+<li>Busca el archivo <strong>AUTOS_NUEVOS_MATERIALES.zip</strong>.</li>
+<li>Haz clic derecho y elige <strong>Extraer todo</strong>.</li>
+<li>Abre la carpeta que se creó.</li>
+</ol>
+<div class="callout">
+<strong>Debes ver</strong>
+<p>Cuatro carpetas: 01_DREAMWEAVER, 02_SWISH_MAX, 03_APPSERV y 04_RECURSOS.</p>
+</div>
+
+<h3>Paso 2. Crear el sitio en Dreamweaver</h3>
 <figure class="tutorial-figure">
 <img src="../public/img/capturas/dw-espacio-trabajo.png" alt="Espacio de trabajo de Adobe Dreamweaver">
-<figcaption>Interfaz de Dreamweaver: área de trabajo y paneles principales.</figcaption>
+<figcaption>Dreamweaver: área de trabajo y paneles.</figcaption>
 </figure>
-
 <ol>
-<li>Abre Adobe Dreamweaver.</li>
-<li>Descomprime el archivo AUTOS_NUEVOS_MATERIALES.zip.</li>
-<li>En la barra superior selecciona <strong>Sitio → Nuevo sitio</strong>.</li>
-<li>En Nombre del sitio escribe <strong>AUTOS NUEVOS</strong>.</li>
-<li>En Carpeta del sitio local, pulsa el icono de carpeta.</li>
-<li>Busca y selecciona <strong>01_DREAMWEAVER/AUTOS_NUEVOS</strong>.</li>
-<li>Presiona Guardar.</li>
-<li>En el panel Archivos, localiza y abre <strong>index.html</strong> con doble clic.</li>
+<li>Abre Dreamweaver.</li>
+<li>Selecciona <strong>Sitio → Nuevo sitio</strong>.</li>
+<li>En <strong>Nombre del sitio</strong> escribe <code>AUTOS NUEVOS</code>.</li>
+<li>En <strong>Carpeta del sitio local</strong> pulsa el icono de carpeta.</li>
+<li>Elige <code>01_DREAMWEAVER/AUTOS_NUEVOS</code> y pulsa <strong>Guardar</strong>.</li>
 </ol>
-
 <div class="callout">
-<strong>Comprueba</strong>
-<p>En el panel Archivos deben aparecer las carpetas css, documentos, imagenes, videos y el archivo index.html.</p>
+<strong>Debes ver</strong>
+<p>En el panel <strong>Archivos</strong>: las carpetas css, documentos, imagenes, videos y el archivo index.html. Si no ves el panel, abre el menú <strong>Ventana → Archivos</strong>.</p>
 </div>
 
-<figure class="tutorial-figure">
-<img src="../public/img/capturas/dw-menu-ventana.png" alt="Menú Ventana de Dreamweaver">
-<figcaption>Utiliza el menú Ventana para mostrar los paneles que necesites.</figcaption>
-</figure>
+<h3>Paso 3. Abrir y ver la página terminada</h3>
+<ol>
+<li>En el panel Archivos, haz doble clic en <strong>index.html</strong>.</li>
+<li>Pulsa <strong>F12</strong> para abrirla en el navegador.</li>
+<li>Prueba el mapa de imagen, la imagen de Toyota, los videos de Nissan y el formulario.</li>
+</ol>
+<div class="callout">
+<strong>Debes ver</strong>
+<p>Una página con seis apartados. Esta es la referencia de cómo debe funcionar tu trabajo.</p>
+</div>
+
+<h3>Paso 4. Crear tu página de práctica</h3>
+<ol>
+<li>Selecciona <strong>Archivo → Nuevo</strong> y elige <strong>HTML</strong>.</li>
+<li>Guárdala con Ctrl + S como <code>practica.html</code>, dentro de la carpeta AUTOS_NUEVOS.</li>
+<li>Cambia a la <strong>Vista de código</strong>.</li>
+<li>Entre las etiquetas <code>&lt;head&gt;</code> y <code>&lt;/head&gt;</code> pega esta línea:</li>
+</ol>
+<div class="code-block"><code>&lt;link rel="stylesheet" href="css/styles.css"&gt;</code></div>
+<ol start="5">
+<li>Vuelve a la <strong>Vista de diseño</strong> y guarda.</li>
+</ol>
+<div class="callout">
+<strong>Debes ver</strong>
+<p><code>practica.html</code> en el panel Archivos. En las siguientes prácticas trabajarás en esta página.</p>
+</div>
 </section>
 
+<section id="practicas">
+<h2>Parte 2. Cinco prácticas</h2>
+<p>Haz cada práctica en <code>practica.html</code>. Después de cada una, guarda con Ctrl + S y pulsa F12 para comprobarla.</p>
 
-<section id="editar">
-<h2>2. Modificar los elementos del proyecto</h2>
-<p>El proyecto ya contiene imágenes, botones, enlaces, videos y un formulario. Ahora aprenderás a modificarlos desde Dreamweaver.</p>
-
-<h3>A. Cambiar textos e imágenes</h3>
-<ol>
-<li>Abre index.html desde el panel Archivos.</li>
-<li>Selecciona Vista de código.</li>
-<li>Presiona Ctrl + F y busca el texto que deseas modificar.</li>
-<li>Reemplaza el texto sin eliminar las etiquetas HTML.</li>
-<li>Para cambiar una imagen, busca su nombre dentro del atributo src.</li>
-<li>Sustituye la ruta por otra imagen disponible en la carpeta imagenes.</li>
-<li>Presiona Ctrl + S.</li>
-</ol>
-
-<h3>B. Modificar el mapa de imagen y los botones</h3>
+<h3>Práctica 1. Mapa de imagen</h3>
+<p>Una sola imagen con varias zonas que llevan a distintos archivos.</p>
 <figure class="tutorial-figure">
-<img src="../public/img/dw-mapa-es.svg" alt="Ejemplo ilustrativo de mapa de imagen">
-<figcaption>Referencia del mapa interactivo del proyecto.</figcaption>
+<img src="../public/img/dw-mapa-es.svg" alt="Mapa de imagen en Dreamweaver">
+<figcaption>Referencia del mapa interactivo.</figcaption>
 </figure>
 <ol>
-<li>En Vista de código busca <strong>marcasmap</strong>.</li>
-<li>Localiza la etiqueta map y sus seis elementos area.</li>
-<li>Cada elemento representa una zona interactiva de la imagen.</li>
-<li>Modifica únicamente el atributo href para cambiar el destino del enlace.</li>
-<li>Busca class="button button-dark" para localizar los botones existentes.</li>
-<li>Cambia el texto del botón y su dirección si lo necesitas.</li>
-<li>Guarda los cambios.</li>
+<li>Estando en la <strong>Vista de diseño</strong>, selecciona <strong>Insertar → Imagen</strong> y elige <code>imagenes/marcas-autos.jpg</code>.</li>
+<li>Haz clic sobre la imagen para seleccionarla.</li>
+<li>En el panel <strong>Propiedades</strong>, escribe <code>marcasmap</code> en el campo <strong>Mapa</strong>.</li>
+<li>Elige la herramienta de <strong>rectángulo</strong> y dibuja una zona sobre el primer recuadro.</li>
+<li>Con la zona seleccionada, completa <strong>Vínculo</strong> y <strong>Alt</strong>.</li>
+<li>Repite para los otros cinco recuadros.</li>
 </ol>
-
 <div class="lesson-table-wrap">
 <table class="lesson-table">
-<thead><tr><th>Marca</th><th>Destino</th></tr></thead>
+<thead><tr><th>Zona</th><th>Vínculo</th><th>Alt</th></tr></thead>
 <tbody>
-<tr><td>Ford</td><td>documentos/ford.txt</td></tr>
-<tr><td>Toyota</td><td>imagenes/toyota.jpg</td></tr>
-<tr><td>Subaru</td><td>documentos/subaru.pdf</td></tr>
-<tr><td>Nissan</td><td>#nissan-videos</td></tr>
-<tr><td>Mazda</td><td>documentos/mazda.pptx</td></tr>
-<tr><td>Modelos 2030</td><td>imagenes/modelos-2030.jpg</td></tr>
+<tr><td>Arriba izquierda</td><td>documentos/ford.txt</td><td>Ford</td></tr>
+<tr><td>Arriba centro</td><td>imagenes/toyota.jpg</td><td>Toyota</td></tr>
+<tr><td>Arriba derecha</td><td>documentos/subaru.pdf</td><td>Subaru</td></tr>
+<tr><td>Abajo izquierda</td><td>#nissan-videos</td><td>Nissan</td></tr>
+<tr><td>Abajo centro</td><td>documentos/mazda.pptx</td><td>Mazda</td></tr>
+<tr><td>Abajo derecha</td><td>imagenes/modelos-2030.jpg</td><td>Modelos 2030</td></tr>
 </tbody>
 </table>
 </div>
-
-<div class="callout warning">
-<strong>Importante</strong>
-<p>No modifiques las coordenadas ni las formas de las zonas del mapa si solamente deseas cambiar sus enlaces.</p>
+<div class="callout">
+<strong>Debes ver</strong>
+<p>Al pulsar F12 y hacer clic en cada zona, se abre su archivo.</p>
 </div>
 
-<h3>C. Modificar la imagen de sustitución</h3>
+<h3>Práctica 2. Botón</h3>
+<ol>
+<li>Escribe el texto <strong>Volver al inicio</strong> y selecciónalo.</li>
+<li>En Propiedades escribe <code>index.html</code> en <strong>Vínculo</strong>.</li>
+<li>Cambia a la <strong>Vista de código</strong>. Busca <code>&lt;a href="index.html"&gt;</code>.</li>
+<li>Agrega la clase para que quede así:</li>
+</ol>
+<div class="code-block"><code>&lt;a class="button button-dark" href="index.html"&gt;Volver al inicio&lt;/a&gt;</code></div>
+<div class="callout">
+<strong>Debes ver</strong>
+<p>Un botón oscuro. Al pulsarlo, vuelves a la página principal.</p>
+</div>
+<div class="callout warning">
+<strong>Sobre Flash</strong>
+<p>Los botones Flash y el texto Flash existían en versiones antiguas de Dreamweaver. Si tu versión no los muestra en el menú Insertar, usa los botones y el texto con formato de estas prácticas.</p>
+</div>
+
+<h3>Práctica 3. Texto con formato</h3>
+<ol>
+<li>Escribe <code>AUTOS NUEVOS</code> al inicio de la página.</li>
+<li>Selecciónalo y, en Propiedades, elige el formato <strong>Encabezado 1</strong>.</li>
+<li>Debajo escribe una frase de presentación.</li>
+</ol>
+<div class="callout">
+<strong>Debes ver</strong>
+<p>El título grande, con la frase de presentación debajo.</p>
+</div>
+
+<h3>Práctica 4. Imagen de sustitución (Toyota)</h3>
+<p>Una imagen que cambia cuando pasas el puntero.</p>
 <figure class="tutorial-figure">
-<img src="../public/img/dw-sustitucion-es.svg" alt="Ejemplo ilustrativo de imagen de sustitución">
-<figcaption>Referencia del efecto de sustitución de Toyota.</figcaption>
+<img src="../public/img/dw-sustitucion-es.svg" alt="Imagen de sustitución en Dreamweaver">
+<figcaption>Referencia del efecto de sustitución.</figcaption>
 </figure>
 <ol>
-<li>Busca <strong>toyota.jpg</strong> en Vista de código.</li>
-<li>Identifica la primera imagen dentro del enlace rollover.</li>
-<li>Localiza también <strong>toyota-hover.jpg</strong>.</li>
-<li>Si deseas sustituirlas, escribe los nombres de las nuevas imágenes.</li>
-<li>Conserva las dos imágenes en la carpeta imagenes y utiliza dimensiones iguales.</li>
-<li>Guarda y comprueba el cambio pasando el puntero sobre Toyota en el navegador.</li>
+<li>Cambia a la <strong>Vista de código</strong> y coloca el cursor dentro del <code>&lt;body&gt;</code>.</li>
+<li>Pega este código:</li>
 </ol>
+<div class="code-block"><code>&lt;a class="rollover" href="imagenes/toyota.jpg"&gt;&lt;img src="imagenes/toyota.jpg" alt="Ilustración Toyota"&gt;&lt;img class="hover-image" src="imagenes/toyota-hover.jpg" alt=""&gt;&lt;/a&gt;</code></div>
+<ol start="3">
+<li>Vuelve a la Vista de diseño y guarda.</li>
+</ol>
+<div class="callout">
+<strong>Debes ver</strong>
+<p>En el navegador, al pasar el puntero sobre la imagen de Toyota, cambia por la segunda imagen.</p>
+</div>
 
-<h3>D. Modificar enlaces a documentos y videos</h3>
+<h3>Práctica 5. Formulario</h3>
+<figure class="tutorial-figure">
+<img src="../public/img/dw-formulario-es.svg" alt="Formulario en Dreamweaver">
+<figcaption>Referencia del formulario.</figcaption>
+</figure>
 <ol>
-<li>Busca en el código el nombre del documento o video.</li>
-<li>Localiza el atributo href de los enlaces a documentos.</li>
-<li>Para los videos localiza el atributo src de cada etiqueta video.</li>
-<li>Cambia la ruta únicamente si utilizarás otro archivo existente.</li>
-<li>Guarda los cambios.</li>
+<li>Selecciona <strong>Insertar → Formulario → Formulario</strong>.</li>
+<li>Dentro del formulario inserta un <strong>Campo de texto</strong> con la etiqueta <code>Nombre de ejemplo</code>.</li>
+<li>Inserta una <strong>Lista/Menú</strong> con la etiqueta <code>Marca</code> y las opciones Ford, Toyota, Subaru, Nissan, Mazda y Modelos 2030.</li>
+<li>Inserta un <strong>Botón</strong> con el texto <code>Comprobar</code>.</li>
+<li>Deja el campo <strong>Acción</strong> vacío en Propiedades.</li>
 </ol>
+<div class="callout">
+<strong>Debes ver</strong>
+<p>Un formulario con nombre, marca y botón. Es de demostración: no envía ni guarda datos.</p>
+</div>
+</section>
 
+<section id="modificar">
+<h2>Parte 3. Modificar el proyecto terminado</h2>
+<p>Abre <code>index.html</code> en la <strong>Vista de código</strong>, pulsa Ctrl + F y busca lo que indica la tabla.</p>
 <div class="lesson-table-wrap">
 <table class="lesson-table">
-<thead><tr><th>Recurso</th><th>Archivo</th></tr></thead>
+<thead><tr><th>Qué quieres cambiar</th><th>Qué buscar</th><th>Qué hacer</th></tr></thead>
 <tbody>
-<tr><td>Ford</td><td>documentos/ford.txt</td></tr>
-<tr><td>Subaru</td><td>documentos/subaru.pdf</td></tr>
-<tr><td>Mazda</td><td>documentos/mazda.pptx</td></tr>
-<tr><td>Nissan 1</td><td>videos/nissan-01.mp4</td></tr>
-<tr><td>Nissan 2</td><td>videos/nissan-02.mp4</td></tr>
+<tr><td>Un texto</td><td>El texto mismo</td><td>Cámbialo sin borrar las etiquetas &lt; &gt;</td></tr>
+<tr><td>Un enlace del mapa</td><td>marcasmap</td><td>Cambia solo el href</td></tr>
+<tr><td>La imagen de Toyota</td><td>toyota-hover.jpg</td><td>Pon otra imagen del mismo tamaño</td></tr>
+<tr><td>Un video de Nissan</td><td>nissan-01.mp4</td><td>Cambia el src</td></tr>
+<tr><td>Una opción del formulario</td><td>practica-form</td><td>Agrega o edita una opción</td></tr>
 </tbody>
 </table>
 </div>
-
-<h3>E. Modificar el formulario</h3>
-<figure class="tutorial-figure">
-<img src="../public/img/dw-formulario-es.svg" alt="Ejemplo ilustrativo del formulario">
-<figcaption>Formulario de práctica del proyecto AUTOS NUEVOS.</figcaption>
-</figure>
-<ol>
-<li>Busca <strong>practica-form</strong> en Vista de código.</li>
-<li>Localiza los campos nombre y marca.</li>
-<li>Modifica las etiquetas si deseas cambiar sus nombres.</li>
-<li>Para agregar una marca, incorpora una opción dentro del elemento select.</li>
-<li>Guarda los cambios.</li>
-<li>Abre la página en el navegador y prueba el botón Comprobar.</li>
-</ol>
-
 <div class="callout warning">
 <strong>Importante</strong>
-<p>Este formulario es demostrativo. Permite comprobar su funcionamiento, pero no envía ni almacena información.</p>
+<p>No cambies las coordenadas del mapa si solo quieres cambiar a dónde lleva cada zona.</p>
 </div>
-
-
-<div class="lesson-card" id="accesorios-flash">
-
-<h3>F. Insertar un botón Flash (Dreamweaver antiguo)</h3>
-
-<figure class="tutorial-figure">
-<img src="../public/img/capturas/dw-boton-flash-es.gif"
-alt="Ventana de inserción de botón Flash en Dreamweaver">
-<figcaption>Captura histórica del cuadro de configuración de botón Flash.</figcaption>
-</figure>
-
-<div class="callout warning"><strong>Solo versiones antiguas</strong><p>Los botones y textos Flash existían en Dreamweaver 8. En la versión más reciente es posible que no aparezcan en el menú Insertar. Si no los ves, usa los botones HTML de la sección B.</p></div>
-
-<ol>
-<li>Abre index.html y coloca el cursor donde irá el botón.</li>
-<li>Selecciona <strong>Insertar → Media → Botón Flash</strong>.</li>
-<li>En Estilo selecciona el diseño del botón.</li>
-<li>En Texto del botón escribe <strong>VER FICHA FORD</strong>.</li>
-<li>Selecciona la fuente y el tamaño.</li>
-<li>En Vínculo escribe <strong>documentos/ford.txt</strong>.</li>
-<li>Selecciona el color de fondo.</li>
-<li>En Guardar como escribe <strong>boton-ford.swf</strong>.</li>
-<li>Guarda el archivo dentro de la carpeta animaciones.</li>
-<li>Confirma la inserción y escribe un texto alternativo descriptivo.</li>
-</ol>
-
-<p><a href="https://flylib.com/books/en/4.96.1.116/1/"
-target="_blank" rel="noopener">Referencia del procedimiento de botón Flash</a>.</p>
-
-<h3>G. Insertar texto Flash</h3>
-
-<figure class="tutorial-figure">
-<img src="../public/img/capturas/dw-texto-flash.jpg"
-alt="Ventana de configuración de texto Flash">
-<figcaption>Captura histórica de configuración del texto Flash.</figcaption>
-</figure>
-
-<ol>
-<li>Coloca el cursor donde aparecerá el texto.</li>
-<li>Selecciona <strong>Insertar → Media → Texto Flash</strong>.</li>
-<li>En Texto escribe <strong>AUTOS NUEVOS</strong>.</li>
-<li>Selecciona una fuente y tamaño.</li>
-<li>Elige el color principal del texto.</li>
-<li>Selecciona un color diferente para el efecto al pasar el puntero.</li>
-<li>En Vínculo puedes escribir <strong>#marcas</strong>.</li>
-<li>En Guardar como escribe <strong>titulo-autos.swf</strong>.</li>
-<li>Guarda dentro de la carpeta animaciones y confirma.</li>
-</ol>
-
-<p><a href="https://flylib.com/books/en/4.96.1.115/1/"
-target="_blank" rel="noopener">Referencia del procedimiento de texto Flash</a>.</p>
-
-<h3>H. Crear un menú de salto</h3>
-
-<figure class="tutorial-figure">
-<img src="../public/img/capturas/dw-menu-salto.jpg"
-alt="Cuadro de configuración del menú de salto">
-<figcaption>Captura histórica del menú de salto de Dreamweaver.</figcaption>
-</figure>
-
-<p>El menú de salto permite seleccionar una opción y dirigirse directamente a un documento o apartado.</p>
-
-<ol>
-<li>Coloca el cursor donde deseas insertar el menú.</li>
-<li>Selecciona <strong>Insertar → Formulario → Menú de salto</strong>.</li>
-<li>En el cuadro de configuración agrega las opciones.</li>
-<li>Escribe Ford y asigna documentos/ford.txt.</li>
-<li>Agrega Toyota y asigna imagenes/toyota.jpg.</li>
-<li>Agrega Subaru y asigna documentos/subaru.pdf.</li>
-<li>Agrega Nissan y asigna el destino #nissan-videos.</li>
-<li>Agrega Mazda y asigna documentos/mazda.pptx.</li>
-<li>Agrega Modelos 2030 y asigna imagenes/modelos-2030.jpg.</li>
-<li>Activa la opción de botón Ir si está disponible.</li>
-<li>Presiona Aceptar y guarda el documento.</li>
-</ol>
-
-<p><a href="https://flylib.com/books/en/4.96.1.158/1/"
-target="_blank" rel="noopener">Referencia del procedimiento de menú de salto</a>.</p>
-
-<div class="callout warning">
-<strong>Compatibilidad</strong>
-<p>Los botones y textos Flash son funciones heredadas de Dreamweaver 8. Los navegadores actuales no reproducen SWF de forma nativa. En el proyecto se utilizarán botones HTML, texto HTML/CSS y un menú de salto moderno.</p>
-</div>
-</div>
-
 </section>
-
 
 <section id="comprobar">
-<h2>3. Guardar y comprobar el proyecto</h2>
+<h2>Parte 4. Guardar y comprobar</h2>
 <ol>
-<li>Presiona <strong>Ctrl + S</strong> para guardar los cambios.</li>
-<li>Abre la vista previa en el navegador mediante F12 o Vista previa en tiempo real.</li>
-<li>Haz clic en las zonas del mapa de imagen.</li>
-<li>Pasa el puntero sobre la imagen Toyota y comprueba el cambio.</li>
-<li>Prueba los botones y los vínculos a documentos.</li>
-<li>Abre los videos de Nissan.</li>
-<li>Escribe información de prueba en los campos del formulario.</li>
-<li>Si todo funciona, conserva los cambios realizados.</li>
+<li>Pulsa <strong>Ctrl + S</strong> en cada página.</li>
+<li>Pulsa <strong>F12</strong> para abrirla en el navegador.</li>
 </ol>
-
 <div class="callout">
-<strong>Resultado final</strong>
-<p>El proyecto AUTOS NUEVOS tendrá imágenes interactivas, botones HTML, texto animado, imágenes de sustitución, formulario y vínculos a documentos y videos.</p>
+<strong>Lista de comprobación</strong>
+<p>Mapa funcionando · botón que vuelve al inicio · título con formato · Toyota cambia al pasar el puntero · formulario completo · TXT, PDF, PowerPoint y videos abren bien.</p>
 </div>
-
 <div class="lesson-card">
 <h3>Ayuda oficial de Adobe</h3>
 <ul>
-<li><a href="https://helpx.adobe.com/es/dreamweaver/desktop/dreamweaver-workspaces-and-views/dreamweaver-workflow-workspace.html" target="_blank" rel="noopener">Conocer la interfaz de Dreamweaver</a></li>
 <li><a href="https://helpx.adobe.com/es/dreamweaver/desktop/linking-and-navigation/image-maps.html" target="_blank" rel="noopener">Crear mapas de imagen</a></li>
-<li><a href="https://helpx.adobe.com/es/dreamweaver/desktop/page-content-and-assets/insert-edit-images.html" target="_blank" rel="noopener">Insertar y editar imágenes</a></li>
 <li><a href="https://helpx.adobe.com/es/dreamweaver/desktop/dynamic-sites-pages-and-web-forms/building-forms.html" target="_blank" rel="noopener">Crear formularios</a></li>
 <li><a href="https://helpx.adobe.com/es/dreamweaver/desktop/linking-and-navigation/linking.html" target="_blank" rel="noopener">Crear vínculos</a></li>
 </ul>
@@ -307,9 +255,10 @@ target="_blank" rel="noopener">Referencia del procedimiento de menú de salto</a
 
 <aside class="lesson-sidebar">
 <h3>Contenido</h3>
-<a href="#configurar">1. Configurar el sitio</a>
-<a href="#editar">2. Insertar y editar elementos</a>
-<a href="#comprobar">3. Guardar y comprobar</a>
+<a href="#preparar">1. Preparar el sitio</a>
+<a href="#practicas">2. Cinco prácticas</a>
+<a href="#modificar">3. Modificar el proyecto</a>
+<a href="#comprobar">4. Guardar y comprobar</a>
 <a href="instalacion.html">Instalación de programas</a>
 </aside>
 

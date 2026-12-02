@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tutorial paso a paso de Adobe Dreamweaver con el proyecto AUTOS NUEVOS.">
+<title>Dreamweaver | Guía Web Multimedia</title>
+<link rel="stylesheet" href="../public/css/styles.css">
+<link rel="stylesheet" href="../public/css/tutorial.css">
+</head>
+<body>
+
+<header class="header">
+<div class="container navbar">
+<a class="brand" href="../index.html">
+<span class="brand-icon">G</span>
+<span>GUÍA<span class="brand-accent">WEB</span></span>
+</a>
+<nav class="nav-links">
+<a href="../index.html">Inicio</a>
+<a href="instalacion.html">Instalación</a>
+<a href="swish-max.html">SWiSH Max</a>
+<a href="appserv.html">AppServ</a>
+</nav>
+</div>
+</header>
+
+<div class="lesson-hero">
+<div class="container">
+<div class="breadcrumb"><a href="../index.html">Inicio</a> / Dreamweaver</div>
+<span class="eyebrow">PROGRAMA 01 · DISEÑO WEB</span>
+<h1>Adobe Dreamweaver</h1>
+<p>Aprende a organizar, editar y añadir elementos interactivos al proyecto AUTOS NUEVOS.</p>
+<div class="lesson-meta">
+<span>Windows</span>
+<span>3 secciones</span>
+<span>Interfaz en español</span>
+</div>
+</div>
+</div>
+
+<main class="lesson-area">
+<div class="container">
+<div class="lesson-layout">
+<article class="lesson-content">
+
+<section id="configurar">
+<h2>1. Configurar el sitio AUTOS NUEVOS</h2>
+<p>Primero debes indicarle a Dreamweaver dónde se encuentran los archivos del proyecto.</p>
+
+<figure class="tutorial-figure">
+<img src="../public/img/capturas/dw-espacio-trabajo.png" alt="Espacio de trabajo de Adobe Dreamweaver">
+<figcaption>Interfaz de Dreamweaver: área de trabajo y paneles principales.</figcaption>
+</figure>
+
+<ol>
+<li>Abre Adobe Dreamweaver.</li>
+<li>Descomprime el archivo AUTOS_NUEVOS_MATERIALES.zip.</li>
+<li>En la barra superior selecciona <strong>Sitio → Nuevo sitio</strong>.</li>
+<li>En Nombre del sitio escribe <strong>AUTOS NUEVOS</strong>.</li>
+<li>En Carpeta del sitio local, pulsa el icono de carpeta.</li>
+<li>Busca y selecciona <strong>01_DREAMWEAVER/AUTOS_NUEVOS</strong>.</li>
+<li>Presiona Guardar.</li>
+<li>En el panel Archivos, localiza y abre <strong>index.html</strong> con doble clic.</li>
+</ol>
+
+<div class="callout">
+<strong>Comprueba</strong>
+<p>En el panel Archivos deben aparecer las carpetas css, documentos, imagenes, videos y el archivo index.html.</p>
+</div>
+
+<figure class="tutorial-figure">
+<img src="../public/img/capturas/dw-menu-ventana.png" alt="Menú Ventana de Dreamweaver">
+<figcaption>Utiliza el menú Ventana para mostrar los paneles que necesites.</figcaption>
+</figure>
+</section>
+
+
+<section id="editar">
+<h2>2. Modificar los elementos del proyecto</h2>
+<p>El proyecto ya contiene imágenes, botones, enlaces, videos y un formulario. Ahora aprenderás a modificarlos desde Dreamweaver.</p>
+
+<h3>A. Cambiar textos e imágenes</h3>
+<ol>
+<li>Abre index.html desde el panel Archivos.</li>
+<li>Selecciona Vista de código.</li>
+<li>Presiona Ctrl + F y busca el texto que deseas modificar.</li>
+<li>Reemplaza el texto sin eliminar las etiquetas HTML.</li>
+<li>Para cambiar una imagen, busca su nombre dentro del atributo src.</li>
+<li>Sustituye la ruta por otra imagen disponible en la carpeta imagenes.</li>
+<li>Presiona Ctrl + S.</li>
+</ol>
+
+<h3>B. Modificar el mapa de imagen y los botones</h3>
+<figure class="tutorial-figure">
+<img src="../public/img/dw-mapa-es.svg" alt="Ejemplo ilustrativo de mapa de imagen">
+<figcaption>Referencia del mapa interactivo del proyecto.</figcaption>
+</figure>
+<ol>
+<li>En Vista de código busca <strong>marcasmap</strong>.</li>
+<li>Localiza la etiqueta map y sus seis elementos area.</li>
+<li>Cada elemento representa una zona interactiva de la imagen.</li>
+<li>Modifica únicamente el atributo href para cambiar el destino del enlace.</li>
+<li>Busca class="button button-dark" para localizar los botones existentes.</li>
+<li>Cambia el texto del botón y su dirección si lo necesitas.</li>
+<li>Guarda los cambios.</li>
+</ol>
+
+<div class="lesson-table-wrap">
+<table class="lesson-table">
+<thead><tr><th>Marca</th><th>Destino</th></tr></thead>
+<tbody>
+<tr><td>Ford</td><td>documentos/ford.txt</td></tr>
+<tr><td>Toyota</td><td>imagenes/toyota.jpg</td></tr>
+<tr><td>Subaru</td><td>documentos/subaru.pdf</td></tr>
+<tr><td>Nissan</td><td>#nissan-videos</td></tr>
+<tr><td>Mazda</td><td>documentos/mazda.pptx</td></tr>
+<tr><td>Modelos 2030</td><td>imagenes/modelos-2030.jpg</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout warning">
+<strong>Importante</strong>
+<p>No modifiques las coordenadas ni las formas de las zonas del mapa si solamente deseas cambiar sus enlaces.</p>
+</div>
+
+<h3>C. Modificar la imagen de sustitución</h3>
+<figure class="tutorial-figure">
+<img src="../public/img/dw-sustitucion-es.svg" alt="Ejemplo ilustrativo de imagen de sustitución">
+<figcaption>Referencia del efecto de sustitución de Toyota.</figcaption>
+</figure>
+<ol>
+<li>Busca <strong>toyota.jpg</strong> en Vista de código.</li>
+<li>Identifica la primera imagen dentro del enlace rollover.</li>
+<li>Localiza también <strong>toyota-hover.jpg</strong>.</li>
+<li>Si deseas sustituirlas, escribe los nombres de las nuevas imágenes.</li>
+<li>Conserva las dos imágenes en la carpeta imagenes y utiliza dimensiones iguales.</li>
+<li>Guarda y comprueba el cambio pasando el puntero sobre Toyota en el navegador.</li>
+</ol>
+
+<h3>D. Modificar enlaces a documentos y videos</h3>
+<ol>
+<li>Busca en el código el nombre del documento o video.</li>
+<li>Localiza el atributo href de los enlaces a documentos.</li>
+<li>Para los videos localiza el atributo src de cada etiqueta video.</li>
+<li>Cambia la ruta únicamente si utilizarás otro archivo existente.</li>
+<li>Guarda los cambios.</li>
+</ol>
+
+<div class="lesson-table-wrap">
+<table class="lesson-table">
+<thead><tr><th>Recurso</th><th>Archivo</th></tr></thead>
+<tbody>
+<tr><td>Ford</td><td>documentos/ford.txt</td></tr>
+<tr><td>Subaru</td><td>documentos/subaru.pdf</td></tr>
+<tr><td>Mazda</td><td>documentos/mazda.pptx</td></tr>
+<tr><td>Nissan 1</td><td>videos/nissan-01.mp4</td></tr>
+<tr><td>Nissan 2</td><td>videos/nissan-02.mp4</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>E. Modificar el formulario</h3>
+<figure class="tutorial-figure">
+<img src="../public/img/dw-formulario-es.svg" alt="Ejemplo ilustrativo del formulario">
+<figcaption>Formulario de práctica del proyecto AUTOS NUEVOS.</figcaption>
+</figure>
+<ol>
+<li>Busca <strong>practica-form</strong> en Vista de código.</li>
+<li>Localiza los campos nombre y marca.</li>
+<li>Modifica las etiquetas si deseas cambiar sus nombres.</li>
+<li>Para agregar una marca, incorpora una opción dentro del elemento select.</li>
+<li>Guarda los cambios.</li>
+<li>Abre la página en el navegador y prueba el botón Comprobar.</li>
+</ol>
+
+<div class="callout warning">
+<strong>Importante</strong>
+<p>Este formulario es demostrativo. Permite comprobar su funcionamiento, pero no envía ni almacena información.</p>
+</div>
+
+
+<div class="lesson-card" id="accesorios-flash">
+
+<h3>F. Insertar un botón Flash (Dreamweaver antiguo)</h3>
+
+<figure class="tutorial-figure">
+<img src="../public/img/capturas/dw-boton-flash-es.gif"
+alt="Ventana de inserción de botón Flash en Dreamweaver">
+<figcaption>Captura histórica del cuadro de configuración de botón Flash.</figcaption>
+</figure>
+
+<div class="callout warning"><strong>Solo versiones antiguas</strong><p>Los botones y textos Flash existían en Dreamweaver 8. En la versión más reciente es posible que no aparezcan en el menú Insertar. Si no los ves, usa los botones HTML de la sección B.</p></div>
+
+<ol>
+<li>Abre index.html y coloca el cursor donde irá el botón.</li>
+<li>Selecciona <strong>Insertar → Media → Botón Flash</strong>.</li>
+<li>En Estilo selecciona el diseño del botón.</li>
+<li>En Texto del botón escribe <strong>VER FICHA FORD</strong>.</li>
+<li>Selecciona la fuente y el tamaño.</li>
+<li>En Vínculo escribe <strong>documentos/ford.txt</strong>.</li>
+<li>Selecciona el color de fondo.</li>
+<li>En Guardar como escribe <strong>boton-ford.swf</strong>.</li>
+<li>Guarda el archivo dentro de la carpeta animaciones.</li>
+<li>Confirma la inserción y escribe un texto alternativo descriptivo.</li>
+</ol>
+
+<p><a href="https://flylib.com/books/en/4.96.1.116/1/"
+target="_blank" rel="noopener">Referencia del procedimiento de botón Flash</a>.</p>
+
+<h3>G. Insertar texto Flash</h3>
+
+<figure class="tutorial-figure">
+<img src="../public/img/capturas/dw-texto-flash.jpg"
+alt="Ventana de configuración de texto Flash">
+<figcaption>Captura histórica de configuración del texto Flash.</figcaption>
+</figure>
+
+<ol>
+<li>Coloca el cursor donde aparecerá el texto.</li>
+<li>Selecciona <strong>Insertar → Media → Texto Flash</strong>.</li>
+<li>En Texto escribe <strong>AUTOS NUEVOS</strong>.</li>
+<li>Selecciona una fuente y tamaño.</li>
+<li>Elige el color principal del texto.</li>
+<li>Selecciona un color diferente para el efecto al pasar el puntero.</li>
+<li>En Vínculo puedes escribir <strong>#marcas</strong>.</li>
+<li>En Guardar como escribe <strong>titulo-autos.swf</strong>.</li>
+<li>Guarda dentro de la carpeta animaciones y confirma.</li>
+</ol>
+
+<p><a href="https://flylib.com/books/en/4.96.1.115/1/"
+target="_blank" rel="noopener">Referencia del procedimiento de texto Flash</a>.</p>
+
+<h3>H. Crear un menú de salto</h3>
+
+<figure class="tutorial-figure">
+<img src="../public/img/capturas/dw-menu-salto.jpg"
+alt="Cuadro de configuración del menú de salto">
+<figcaption>Captura histórica del menú de salto de Dreamweaver.</figcaption>
+</figure>
+
+<p>El menú de salto permite seleccionar una opción y dirigirse directamente a un documento o apartado.</p>
+
+<ol>
+<li>Coloca el cursor donde deseas insertar el menú.</li>
+<li>Selecciona <strong>Insertar → Formulario → Menú de salto</strong>.</li>
+<li>En el cuadro de configuración agrega las opciones.</li>
+<li>Escribe Ford y asigna documentos/ford.txt.</li>
+<li>Agrega Toyota y asigna imagenes/toyota.jpg.</li>
+<li>Agrega Subaru y asigna documentos/subaru.pdf.</li>
+<li>Agrega Nissan y asigna el destino #nissan-videos.</li>
+<li>Agrega Mazda y asigna documentos/mazda.pptx.</li>
+<li>Agrega Modelos 2030 y asigna imagenes/modelos-2030.jpg.</li>
+<li>Activa la opción de botón Ir si está disponible.</li>
+<li>Presiona Aceptar y guarda el documento.</li>
+</ol>
+
+<p><a href="https://flylib.com/books/en/4.96.1.158/1/"
+target="_blank" rel="noopener">Referencia del procedimiento de menú de salto</a>.</p>
+
+<div class="callout warning">
+<strong>Compatibilidad</strong>
+<p>Los botones y textos Flash son funciones heredadas de Dreamweaver 8. Los navegadores actuales no reproducen SWF de forma nativa. En el proyecto se utilizarán botones HTML, texto HTML/CSS y un menú de salto moderno.</p>
+</div>
+</div>
+
+</section>
+
+
+<section id="comprobar">
+<h2>3. Guardar y comprobar el proyecto</h2>
+<ol>
+<li>Presiona <strong>Ctrl + S</strong> para guardar los cambios.</li>
+<li>Abre la vista previa en el navegador mediante F12 o Vista previa en tiempo real.</li>
+<li>Haz clic en las zonas del mapa de imagen.</li>
+<li>Pasa el puntero sobre la imagen Toyota y comprueba el cambio.</li>
+<li>Prueba los botones y los vínculos a documentos.</li>
+<li>Abre los videos de Nissan.</li>
+<li>Escribe información de prueba en los campos del formulario.</li>
+<li>Si todo funciona, conserva los cambios realizados.</li>
+</ol>
+
+<div class="callout">
+<strong>Resultado final</strong>
+<p>El proyecto AUTOS NUEVOS tendrá imágenes interactivas, botones HTML, texto animado, imágenes de sustitución, formulario y vínculos a documentos y videos.</p>
+</div>
+
+<div class="lesson-card">
+<h3>Ayuda oficial de Adobe</h3>
+<ul>
+<li><a href="https://helpx.adobe.com/es/dreamweaver/desktop/dreamweaver-workspaces-and-views/dreamweaver-workflow-workspace.html" target="_blank" rel="noopener">Conocer la interfaz de Dreamweaver</a></li>
+<li><a href="https://helpx.adobe.com/es/dreamweaver/desktop/linking-and-navigation/image-maps.html" target="_blank" rel="noopener">Crear mapas de imagen</a></li>
+<li><a href="https://helpx.adobe.com/es/dreamweaver/desktop/page-content-and-assets/insert-edit-images.html" target="_blank" rel="noopener">Insertar y editar imágenes</a></li>
+<li><a href="https://helpx.adobe.com/es/dreamweaver/desktop/dynamic-sites-pages-and-web-forms/building-forms.html" target="_blank" rel="noopener">Crear formularios</a></li>
+<li><a href="https://helpx.adobe.com/es/dreamweaver/desktop/linking-and-navigation/linking.html" target="_blank" rel="noopener">Crear vínculos</a></li>
+</ul>
+</div>
+</section>
+
+<div class="lesson-bottom">
+<a href="instalacion.html">← Instalación</a>
+<a href="swish-max.html">Continuar con SWiSH Max →</a>
+</div>
+
+</article>
+
+<aside class="lesson-sidebar">
+<h3>Contenido</h3>
+<a href="#configurar">1. Configurar el sitio</a>
+<a href="#editar">2. Insertar y editar elementos</a>
+<a href="#comprobar">3. Guardar y comprobar</a>
+<a href="instalacion.html">Instalación de programas</a>
+</aside>
+
+</div>
+</div>
+</main>
+
+<footer class="footer">
+<div class="container footer-content">
+<a class="brand footer-brand" href="../index.html">
+<span class="brand-icon">G</span>
+<span>GUÍA<span class="brand-accent">WEB</span></span>
+</a>
+<p>Guía Web Multimedia · Proyecto AUTOS NUEVOS</p>
+<span>© Guía Web Multimedia</span>
+</div>
+</footer>
+
+</body>
+</html>
