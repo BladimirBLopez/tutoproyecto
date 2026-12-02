@@ -18,6 +18,7 @@
 </a>
 <nav class="nav-links">
 <a href="../index.html">Inicio</a>
+<a href="instalacion.html">Instalación</a>
 <a href="dreamweaver.html">Dreamweaver</a>
 <a href="swish-max.html">SWiSH Max</a>
 </nav>
@@ -43,22 +44,23 @@
 <div class="lesson-layout">
 <article class="lesson-content">
 
-<section id="instalar">
-<h2>1. Instalar AppServ</h2>
-<ol>
-<li>Ejecuta el instalador de AppServ.</li>
-<li>Acepta las condiciones.</li>
-<li>Conserva la ubicación de instalación C:\AppServ.</li>
-<li>Continúa con los componentes de instalación.</li>
-<li>Completa el proceso.</li>
-<li>Comprueba que el servicio Apache esté iniciado.</li>
-</ol>
 
+<section id="apache">
+<h2>1. Comprobar que Apache esté activo</h2>
+<ol>
+<li>Busca Servicios en el menú Inicio de Windows.</li>
+<li>Localiza Apache (puede aparecer como Apache2.4).</li>
+<li>Comprueba que su estado sea En ejecución.</li>
+<li>Si está detenido, haz clic derecho y selecciona Iniciar.</li>
+<li>Abre el navegador y visita http://localhost/.</li>
+</ol>
 <figure class="tutorial-figure">
-<img src="../public/img/appserv-instalacion.svg" alt="Instalación de AppServ en Windows">
-<figcaption>Proceso de instalación de AppServ.</figcaption>
+<img src="../public/img/appserv-guia.svg" alt="Servidor local AppServ">
+<figcaption>Apache permite ejecutar el proyecto en tu computadora.</figcaption>
 </figure>
 </section>
+
+
 
 <section id="copiar">
 <h2>2. Copiar el proyecto AUTOS NUEVOS</h2>
@@ -70,33 +72,28 @@
 <li>Abre C:\AppServ\www\.</li>
 <li>Pega allí la carpeta AUTOS_NUEVOS.</li>
 </ol>
-
 <div class="code-block">C:\AppServ\www\AUTOS_NUEVOS\</div>
-
 <div class="callout">
 <strong>Importante</strong>
-<p>Copia la carpeta completa, sin cambiar los nombres ni eliminar sus archivos.</p>
+<p>Copia la carpeta completa sin cambiar los nombres ni eliminar archivos.</p>
 </div>
 </section>
+
+
 
 <section id="ejecutar">
 <h2>3. Ejecutar y comprobar el proyecto</h2>
 <ol>
-<li>Comprueba que Apache esté iniciado.</li>
 <li>Abre Google Chrome o cualquier navegador.</li>
-<li>Escribe esta dirección:</li>
+<li>Escribe la siguiente dirección:</li>
 </ol>
-
 <div class="code-block">http://localhost/AUTOS_NUEVOS/</div>
-
-<ol start="4">
+<ol start="3">
 <li>Presiona Enter.</li>
-<li>Comprueba que aparezca la página AUTOS NUEVOS.</li>
-<li>Para verificar PHP abre:</li>
+<li>Comprueba que aparezca AUTOS NUEVOS.</li>
+<li>Para verificar PHP abre esta dirección:</li>
 </ol>
-
 <div class="code-block">http://localhost/AUTOS_NUEVOS/comprobar.php</div>
-
 <div class="video-tutorial">
 <h3>Video demostrativo</h3>
 <div class="video-frame">
@@ -104,12 +101,12 @@
 </div>
 <a class="resource-link" href="https://www.youtube.com/watch?v=horipaUjUTk" target="_blank" rel="noopener">Ver video en YouTube →</a>
 </div>
-
 <div class="callout">
 <strong>Resultado final</strong>
-<p>Tu proyecto AUTOS NUEVOS estará funcionando mediante el servidor local de AppServ.</p>
+<p>AUTOS NUEVOS estará funcionando mediante el servidor local.</p>
 </div>
 </section>
+
 
 <div class="lesson-bottom">
 <a href="swish-max.html">← SWiSH Max</a>
@@ -120,9 +117,10 @@
 
 <aside class="lesson-sidebar">
 <h3>Contenido</h3>
-<a href="#instalar">1. Instalar</a>
+<a href="#apache">1. Comprobar Apache</a>
 <a href="#copiar">2. Copiar proyecto</a>
-<a href="#ejecutar">3. Ejecutar</a>
+<a href="#ejecutar">3. Ejecutar página</a>
+<a href="instalacion.html">Instalación de programas</a>
 </aside>
 
 </div>
