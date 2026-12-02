@@ -244,6 +244,60 @@ administrar las bases de datos.
 </div>
 </section>
 
+
+<section id="imagenes-instalacion">
+<h2>4.1. Imágenes de la instalación de AppServ</h2>
+<p>
+Observa las siguientes capturas para reconocer las ventanas
+que aparecen durante la instalación del programa.
+</p>
+
+<div class="callout warning">
+<strong>Nota sobre las imágenes</strong>
+<p>
+Son capturas de la guía oficial de versiones anteriores
+de AppServ. La apariencia de AppServ 9.3.0 puede variar.
+</p>
+</div>
+
+<figure class="tutorial-figure">
+<img src="https://www.appserv.org/wp-content/uploads/2016/01/setup01.gif" alt="Bienvenida del instalador AppServ" loading="lazy">
+<figcaption>Imagen 1. Ventana de bienvenida. Selecciona Next.</figcaption>
+</figure>
+
+<figure class="tutorial-figure">
+<img src="https://www.appserv.org/wp-content/uploads/2016/01/setup02.gif" alt="Licencia de AppServ" loading="lazy">
+<figcaption>Imagen 2. Acuerdo de licencia del programa.</figcaption>
+</figure>
+
+<figure class="tutorial-figure">
+<img src="https://www.appserv.org/wp-content/uploads/2016/01/setup03.gif" alt="Carpeta de instalación AppServ" loading="lazy">
+<figcaption>Imagen 3. Selección de la carpeta de instalación.</figcaption>
+</figure>
+
+<figure class="tutorial-figure">
+<img src="https://www.appserv.org/wp-content/uploads/2016/01/setup04.gif" alt="Componentes de AppServ" loading="lazy">
+<figcaption>Imagen 4. Selección de Apache, MySQL, PHP y phpMyAdmin.</figcaption>
+</figure>
+
+<figure class="tutorial-figure">
+<img src="https://www.appserv.org/wp-content/uploads/2016/01/setup05.gif" alt="Configuración de Apache" loading="lazy">
+<figcaption>Imagen 5. Configuración del servidor Apache.</figcaption>
+</figure>
+
+<figure class="tutorial-figure">
+<img src="https://www.appserv.org/wp-content/uploads/2016/01/setup06.gif" alt="Configuración de MySQL" loading="lazy">
+<figcaption>Imagen 6. Configuración de MySQL y contraseña.</figcaption>
+</figure>
+
+<figure class="tutorial-figure">
+<img src="https://www.appserv.org/wp-content/uploads/2016/01/setup07.gif" alt="Finalización de AppServ" loading="lazy">
+<figcaption>Imagen 7. Finalización de la instalación.</figcaption>
+</figure>
+
+<a class="resource-link" href="https://www.appserv.org/en/howto/" target="_blank" rel="noopener">Consultar guía oficial de instalación ↗</a>
+</section>
+
 <section id="apache">
 <h2>5. ¿Qué es Apache y cómo funciona?</h2>
 <p>
@@ -360,6 +414,72 @@ repositorio público, captura o documento de evidencias.
 </div>
 </section>
 
+
+<section id="bd-practica">
+<h2>8.1. Práctica: crear una base de datos</h2>
+<p>
+En esta actividad aprenderás a crear una base de datos
+y una tabla mediante phpMyAdmin.
+</p>
+
+<div class="step-item">
+<span class="step-number">1</span>
+<div><h3>Abrir phpMyAdmin</h3>
+<p>Abre el navegador y escribe http://localhost/phpMyAdmin.</p></div>
+</div>
+
+<div class="step-item">
+<span class="step-number">2</span>
+<div><h3>Iniciar sesión</h3>
+<p>Introduce el usuario y la contraseña de MySQL configurados durante la instalación.</p></div>
+</div>
+
+<div class="step-item">
+<span class="step-number">3</span>
+<div><h3>Crear la base de datos</h3>
+<p>Selecciona la opción Nueva y escribe guia_web como nombre de la base de datos.</p></div>
+</div>
+
+<div class="step-item">
+<span class="step-number">4</span>
+<div><h3>Crear la tabla</h3>
+<p>Selecciona la pestaña SQL y ejecuta las siguientes instrucciones:</p></div>
+</div>
+
+<div class="code-block">CREATE DATABASE guia_web
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+
+USE guia_web;
+
+CREATE TABLE recursos (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nombre VARCHAR(100) NOT NULL,
+  tipo VARCHAR(30) NOT NULL
+);
+
+INSERT INTO recursos (nombre, tipo)
+VALUES
+('Bolivia', 'Documento'),
+('Toyota', 'Imagen');
+
+SELECT * FROM recursos;</div>
+
+<div class="step-item">
+<span class="step-number">5</span>
+<div><h3>Comprobar los registros</h3>
+<p>Selecciona la tabla recursos y entra en Examinar para visualizar los registros.</p></div>
+</div>
+
+<div class="callout">
+<strong>Resultado esperado</strong>
+<p>
+Una base de datos llamada guia_web con una tabla recursos
+y dos registros de ejemplo.
+</p>
+</div>
+</section>
+
 <section id="localhost">
 <h2>9. ¿Qué es localhost?</h2>
 <p>
@@ -386,6 +506,57 @@ incluir ese puerto en la dirección.
 <li>Si corresponde, PHP procesa el archivo.</li>
 <li>El servidor devuelve el resultado al navegador.</li>
 </ol>
+</section>
+
+
+<section id="prueba-php">
+<h2>9.1. Práctica: comprobar el funcionamiento de PHP</h2>
+<p>
+Realizaremos una prueba para comprobar que Apache y PHP
+están trabajando correctamente.
+</p>
+
+<div class="step-item">
+<span class="step-number">1</span>
+<div><h3>Abrir la carpeta www</h3>
+<p>Abre el Explorador de archivos y entra en C:/AppServ/www. Si elegiste otra carpeta durante la instalación, utiliza esa ubicación.</p></div>
+</div>
+
+<div class="step-item">
+<span class="step-number">2</span>
+<div><h3>Crear un documento</h3>
+<p>Abre el Bloc de notas de Windows y escribe el siguiente código:</p></div>
+</div>
+
+<div class="code-block">&lt;?php
+echo "AppServ funciona correctamente";
+?&gt;</div>
+
+<div class="step-item">
+<span class="step-number">3</span>
+<div><h3>Guardar el archivo</h3>
+<p>Guárdalo con el nombre prueba.php dentro de la carpeta www. En Tipo selecciona Todos los archivos.</p></div>
+</div>
+
+<div class="step-item">
+<span class="step-number">4</span>
+<div><h3>Abrir el navegador</h3>
+<p>Escribe http://localhost/prueba.php en la barra de direcciones.</p></div>
+</div>
+
+<div class="step-item">
+<span class="step-number">5</span>
+<div><h3>Comprobar el resultado</h3>
+<p>Debe aparecer el mensaje: AppServ funciona correctamente.</p></div>
+</div>
+
+<div class="callout warning">
+<strong>Si no aparece el resultado</strong>
+<p>
+Comprueba que Apache esté iniciado, que el archivo
+termine en .php y que se encuentre dentro de la carpeta www.
+</p>
+</div>
 </section>
 
 <section id="carpetas">
@@ -480,6 +651,34 @@ puedan reproducirse dentro de la página.
 <li>No publicar copias de seguridad ni archivos de configuración privados.</li>
 <li>No exponer phpMyAdmin a Internet sin medidas de seguridad adecuadas.</li>
 </ul>
+</section>
+
+
+<section id="video-appserv">
+<h2>16. Video demostrativo de AppServ</h2>
+<p>
+Observa el siguiente video para conocer visualmente
+el procedimiento de instalación de AppServ 9.3.0
+en Windows 10.
+</p>
+
+<div class="video-tutorial">
+<h3>Instalación de AppServ versión 9.3.0</h3>
+<div class="video-frame">
+<iframe
+src="https://www.youtube-nocookie.com/embed/LDnluWL4Wzk"
+title="Instalación de AppServ 9.3.0"
+loading="lazy"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+referrerpolicy="strict-origin-when-cross-origin"
+allowfullscreen>
+</iframe>
+</div>
+<p class="tutorial-caption">
+Demostración audiovisual de instalación de AppServ 9.3.0.
+</p>
+<a class="resource-link" href="https://www.youtube.com/watch?v=LDnluWL4Wzk" target="_blank" rel="noopener">Ver video en YouTube ↗</a>
+</div>
 </section>
 
 <section id="integracion">
@@ -590,14 +789,18 @@ multimedia de un sitio web.
 <a href="#componentes">2. Componentes</a>
 <a href="#descarga">3. Descarga</a>
 <a href="#instalacion">4. Instalación</a>
+<a href="#imagenes-instalacion">4.1. Imágenes de instalación</a>
 <a href="#apache">5. Apache</a>
 <a href="#php">6. PHP</a>
 <a href="#mysql">7. MySQL</a>
 <a href="#phpmyadmin">8. phpMyAdmin</a>
+<a href="#bd-practica">8.1. Práctica de base de datos</a>
 <a href="#localhost">9. Localhost</a>
+<a href="#prueba-php">9.1. Práctica de PHP</a>
 <a href="#carpetas">10. Carpetas</a>
 <a href="#archivos">11. Archivos multimedia</a>
 <a href="#permisos">12. Seguridad</a>
+<a href="#video-appserv">16. Video demostrativo</a>
 <a href="#integracion">13. Integración</a>
 <a href="#practica">14. Ejercicio práctico</a>
 <a href="#conclusion">15. Conclusión</a>
