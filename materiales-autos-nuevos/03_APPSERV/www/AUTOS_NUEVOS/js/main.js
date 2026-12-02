@@ -15,3 +15,14 @@ search.addEventListener('input', function () {
 
   noResults.hidden = visible !== 0;
 });
+
+const form = document.getElementById('practica-form');
+if (form) {
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    const out = document.getElementById('form-resultado');
+    const nombre = document.getElementById('nombre').value.trim();
+    const marca = document.getElementById('marca').value;
+    out.textContent = 'Gracias ' + nombre + ': elegiste ' + marca + '. Es una demostración, no se guarda nada.';
+  });
+}

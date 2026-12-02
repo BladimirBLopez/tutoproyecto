@@ -6,3 +6,4 @@ video{display:block;width:100%;max-width:800px;height:auto;background:#142b45;bo
 .menu-salto{margin-top:16px}
 .menu-salto label{display:block;margin-bottom:6px}
 #practica-form textarea{width:100%;font:inherit;padding:10px}
+.brand-card[id]{scroll-margin-top:145px}
