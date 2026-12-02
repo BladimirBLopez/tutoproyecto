@@ -1,0 +1,9 @@
+AUTOS NUEVOS - FICHA INFORMATIVA
+MARCA: MAZDA
+
+Material complementario del proyecto AUTOS NUEVOS.
+
+ACTIVIDAD:
+1. Selecciona un modelo.
+2. Prepara una breve presentación de sus características.
+3. Guarda el documento.

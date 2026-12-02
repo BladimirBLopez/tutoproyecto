@@ -1,0 +1,19 @@
+PROYECTO AUTOS NUEVOS - APPSERV
+
+1. Instalar AppServ en Windows.
+2. Iniciar el servicio Apache.
+3. Copiar la carpeta AUTOS_NUEVOS dentro de:
+
+C:\AppServ\www\
+
+4. Abrir el navegador.
+5. Ingresar a:
+
+http://localhost/AUTOS_NUEVOS/
+
+6. Para comprobar PHP ingresar a:
+
+http://localhost/AUTOS_NUEVOS/comprobar.php
+
+El proyecto utiliza HTML, CSS, JavaScript y PHP.
+No necesita una base de datos MySQL para funcionar.

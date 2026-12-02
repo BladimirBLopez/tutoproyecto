@@ -1,0 +1,9 @@
+SWiSH MAX 4 - AUTOS NUEVOS
+
+1. Abre SWiSH Max y crea una película de 800 x 400.
+2. Importa recursos/autos-nuevos-base.gif mediante File > Import to Stage (o Insert > Image). Si aparece Import Frames, selecciona todos los fotogramas y la opción Sprite.
+3. Inserta un texto editable AUTOS NUEVOS y aplica Add Effect > Fade In. Puedes utilizar fondo.jpg y auto.png como objetos separados si deseas editar la composición.
+4. Reproduce la película y guarda con File > Save As como autos-nuevos.swi.
+5. Exporta el SWF y guarda los archivos en AUTOS_NUEVOS/animaciones.
+
+El GIF es una animación preparada, no un proyecto SWI. La importación depende de la versión instalada. El MP4 de referencia se creó fuera de SWiSH Max y no demuestra su uso.

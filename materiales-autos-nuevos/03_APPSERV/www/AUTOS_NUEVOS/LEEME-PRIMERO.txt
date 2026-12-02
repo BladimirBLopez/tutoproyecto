@@ -1,0 +1,7 @@
+AUTOS NUEVOS
+1. Extrae la carpeta completa.
+2. Dreamweaver: Sitio > Nuevo sitio; selecciona AUTOS_NUEVOS como carpeta local. Abre index.html y modifica un texto o vínculo.
+3. AppServ: copia la carpeta completa a C:/AppServ/www y abre http://localhost/AUTOS_NUEVOS/.
+4. SWiSH Max: utiliza los recursos del directorio 02_SWISH_MAX. Guarda el SWI y exporta SWF en animaciones.
+
+Los videos e imágenes son ilustraciones educativas originales, no fotografías o videos oficiales. La animación MP4 es una referencia creada fuera de SWiSH Max; sustitúyela por la propia cuando esté lista.

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<rect width="1100" height="620" rx="16" fill="#e8edf4"/>
+<rect width="1100" height="55" rx="12" fill="#283448"/>
+<text x="25" y="35" fill="white" font-size="23" font-weight="bold">SWiSH MAX | CREACIÓN DE ANIMACIONES</text>
+<rect x="20" y="75" width="180" height="320" rx="8" fill="#d4deeb"/>
+<text x="40" y="110" fill="#26364b" font-size="20" font-weight="bold">HERRAMIENTAS</text>
+<g fill="#26364b" font-size="18">
+<text x="40" y="160">Seleccionar</text>
+<text x="40" y="205">Insertar texto</text>
+<text x="40" y="250">Formas</text>
+<text x="40" y="295">Imágenes</text>
+</g>
+<rect x="220" y="75" width="650" height="320" rx="8" fill="#bcc9d9"/>
+<rect x="245" y="100" width="600" height="270" rx="5" fill="#253b59"/>
+<text x="545" y="225" text-anchor="middle" font-size="43" font-weight="bold" fill="white">AUTOS NUEVOS</text>
+<text x="545" y="270" text-anchor="middle" font-size="22" fill="#cbd9eb">FORD · TOYOTA · NISSAN · MAZDA</text>
+<rect x="890" y="75" width="190" height="320" rx="8" fill="#d4deeb"/>
+<text x="910" y="115" fill="#26364b" font-size="19" font-weight="bold">PROPIEDADES</text>
+<g fill="#26364b" font-size="17">
+<text x="910" y="165">Texto</text>
+<text x="910" y="205">Tamaño</text>
+<text x="910" y="245">Color</text>
+<text x="910" y="285">Efectos</text>
+</g>
+<rect x="20" y="415" width="1060" height="170" rx="8" fill="#d4deeb"/>
+<text x="40" y="450" fill="#26364b" font-size="22" font-weight="bold">TIMELINE / LÍNEA DE TIEMPO</text>
+<g fill="#26364b" font-size="15">
+<text x="40" y="495">Título</text>
+<text x="40" y="535">Marcas</text>
+</g>
+<g fill="#4285bd">
+<rect x="180" y="472" width="180" height="28" rx="4"/>
+<rect x="380" y="472" width="160" height="28" rx="4"/>
+<rect x="560" y="472" width="160" height="28" rx="4"/>
+<rect x="180" y="512" width="130" height="28" rx="4"/>
+<rect x="330" y="512" width="130" height="28" rx="4"/>
+<rect x="480" y="512" width="130" height="28" rx="4"/>
+</g>
+<g fill="#26364b" font-size="14">
+<text x="250" y="492" fill="white">Fade In</text>
+<text x="425" y="492" fill="white">Movimiento</text>
+<text x="605" y="492" fill="white">Fade Out</text>
+<text x="220" y="532" fill="white">Entrada</text>
+<text x="370" y="532" fill="white">Zoom</text>
+<text x="520" y="532" fill="white">Salida</text>
+</g>
+</svg>

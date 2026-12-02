@@ -1,0 +1,2 @@
+COMPLEMENTO DE RECURSOS PARA EL PROYECTO EXISTENTE
+Extraer en la raíz de tutoproyecto. Conserva los SVG, styles.css y js/main.js que ya creaste. Este paquete actualiza index.html y los archivos LEEME y Ford, agrega recursos válidos. No es un ZIP independiente del sitio previo. No incluye un archivo SWI nativo; importa el GIF en SWiSH Max y guarda el proyecto desde el programa.

@@ -3,1290 +3,272 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Tutorial práctico para integrar Dreamweaver, SWiSH Max y AppServ mediante dos proyectos multimedia.">
-<title>Proyecto práctico multimedia | Guía Web</title>
-<link rel="stylesheet" href="../public/css/styles.css">
-<link rel="stylesheet" href="../public/css/tutorial.css">
+<title>Proyecto AUTOS NUEVOS | Guía práctica</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;color:#29384a;line-height:1.65}
+.container{width:min(1050px,92%);margin:auto}
+header{background:#142b45;color:white;padding:18px 0}
+nav{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+nav strong{font-size:22px}
+nav a{color:white;text-decoration:none;margin-left:15px;font-size:14px}
+.hero{background:linear-gradient(120deg,#142b45,#315b7e);color:white;padding:65px 0}
+.hero h1{font-size:clamp(35px,6vw,55px);line-height:1.1;margin:10px 0}
+.hero p{max-width:650px;color:#e1eaf3}
+.button{display:inline-block;background:#e5a642;color:#172b42;padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:bold;margin-top:12px}
+section{padding:45px 0;border-bottom:1px solid #e5e9ee}
+h2{font-size:29px;color:#142b45;margin:5px 0 15px}
+h3{color:#244b70;margin-bottom:8px}
+p{margin-top:7px}
+.eyebrow{color:#ad782b;font-size:12px;font-weight:bold;letter-spacing:2px}
+.notice{padding:17px;background:#fff5df;border-left:4px solid #e5a642;border-radius:5px;margin:20px 0}
+.steps{padding-left:23px}
+.steps li{padding:5px 0}
+.visual{width:100%;max-width:750px;display:block;margin:22px auto;border-radius:9px}
+.video{position:relative;width:100%;aspect-ratio:16/9;margin:18px 0}
+.video iframe{width:100%;height:100%;border:0;border-radius:8px}
+.path{background:#edf2f7;padding:12px;border-radius:5px;overflow-wrap:anywhere;font-family:monospace}
+.result{background:#edf7f0;padding:15px;border-left:4px solid #39965c;margin-top:18px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{padding:20px;border:1px solid #e1e7ee;border-radius:9px}
+footer{background:#142b45;color:white;text-align:center;padding:25px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}nav a{margin-left:0}nav{align-items:flex-start;flex-direction:column}}
+</style>
 </head>
 <body>
 
-<header class="header">
-<div class="container navbar">
-<a class="brand" href="../index.html">
-<span class="brand-icon">G</span>
-<span>GUÍA<span class="brand-accent">WEB</span></span>
-</a>
-<nav class="nav-links">
+<header>
+<div class="container">
+<nav>
+<strong>GUÍA WEB MULTIMEDIA</strong>
+<div>
 <a href="../index.html">Inicio</a>
-<a href="dreamweaver.html">Dreamweaver</a>
-<a href="swish-max.html">SWiSH Max</a>
-<a href="appserv.html">AppServ</a>
+<a href="#dreamweaver">Dreamweaver</a>
+<a href="#swish">SWiSH Max</a>
+<a href="#appserv">AppServ</a>
+</div>
 </nav>
 </div>
 </header>
 
-<section class="lesson-hero">
+<div class="hero">
 <div class="container">
-<div class="breadcrumb"><a href="../index.html">Inicio</a> / Proyecto práctico</div>
-<span class="eyebrow">MÓDULO 04 · APLICACIÓN DE CONOCIMIENTOS</span>
-<h1>Proyecto práctico multimedia</h1>
-<p>
-Aprende a desarrollar dos páginas web utilizando
-Adobe Dreamweaver, SWiSH Max y AppServ. Sigue las
-instrucciones desde la organización de los archivos
-hasta la incorporación de documentos, imágenes,
-animaciones, videos y formularios.
-</p>
-<div class="lesson-meta">
-<span>Nivel principiante</span>
-<span>Windows 10</span>
-<span>Dos ejercicios</span>
-<span>Tres programas</span>
+<span class="eyebrow" style="color:#f2bd65">TRABAJO PRÁCTICO</span>
+<h1>Proyecto AUTOS NUEVOS</h1>
+<p>Aprende a utilizar Dreamweaver, SWiSH Max y AppServ trabajando con un proyecto que ya está preparado. Descarga los materiales, abre los archivos, realiza modificaciones y demuestra su funcionamiento.</p>
+<a class="button" href="../public/recursos/AUTOS_NUEVOS_MATERIALES.zip" download>Descargar todos los materiales</a>
 </div>
 </div>
-</section>
 
-<main class="lesson-area">
-<div class="container lesson-layout">
-
-<article class="lesson-content">
-
-<section id="introduccion">
-<h2>1. Presentación del proyecto</h2>
-<p>
-El trabajo práctico consiste en desarrollar dos páginas
-informativas e interactivas. Cada página tendrá textos,
-imágenes, documentos, videos y enlaces a diferentes
-recursos multimedia.
-</p>
-
-<div class="lesson-card">
-<h3>Proyecto 1: DEPORTE TOTAL</h3>
-<p>
-Una página informativa que presenta seis países
-y permite acceder a un recurso documental diferente
-para cada uno.
-</p>
-<h3>Proyecto 2: AUTOS NUEVOS</h3>
-<p>
-Una página dedicada a cinco marcas de automóviles
-y una sección especial denominada MODELOS 2030.
-Cada apartado tendrá su propio recurso multimedia.
-</p>
-</div>
-
-<h3>Objetivo general</h3>
-<p>
-Aplicar los conocimientos adquiridos en Dreamweaver,
-SWiSH Max y AppServ mediante la creación de dos páginas
-web que integren diferentes formatos de información.
-</p>
-
-<h3>¿Qué se aprenderá?</h3>
-<ul>
-<li>Crear y organizar páginas web.</li>
-<li>Insertar imágenes y mapas de imagen.</li>
-<li>Crear botones y textos animados.</li>
-<li>Aplicar imágenes de sustitución.</li>
-<li>Diseñar formularios.</li>
-<li>Crear vínculos a diferentes tipos de archivos.</li>
-<li>Generar animaciones con SWiSH Max.</li>
-<li>Guardar y exportar archivos multimedia.</li>
-<li>Alojar los recursos mediante AppServ.</li>
-</ul>
-</section>
-
-<section id="funcion">
-<h2>2. ¿Qué función cumple cada programa?</h2>
-
-<div class="lesson-card">
-<h3>Adobe Dreamweaver</h3>
-<p>
-Se utilizará para construir las páginas web, organizar
-los contenidos, insertar imágenes, crear mapas de imagen,
-botones, formularios y establecer vínculos.
-</p>
-<a class="resource-link" href="dreamweaver.html">Estudiar el módulo Dreamweaver ↗</a>
-</div>
-
-<div class="lesson-card">
-<h3>SWiSH Max</h3>
-<p>
-Se utilizará para crear los títulos animados de los dos
-proyectos, aplicar efectos, reproducir las animaciones
-y guardar los archivos de trabajo.
-</p>
-<a class="resource-link" href="swish-max.html">Estudiar el módulo SWiSH Max ↗</a>
-</div>
-
-<div class="lesson-card">
-<h3>AppServ</h3>
-<p>
-Se utilizará para instalar y configurar el servidor
-local que permitirá alojar las páginas web y organizar
-los recursos del proyecto.
-</p>
-<a class="resource-link" href="appserv.html">Estudiar el módulo AppServ ↗</a>
-</div>
-
-<div class="callout">
-<strong>Cómo se relacionan</strong>
-<p>
-Dreamweaver construye las páginas, SWiSH Max produce
-las animaciones y AppServ permite alojar y servir los
-archivos en un entorno local.
-</p>
-</div>
-</section>
+<main class="container">
 
 <section id="materiales">
-<h2>3. Preparar los materiales</h2>
-<p>
-Antes de comenzar, reúne los documentos y recursos que
-se incorporarán a las páginas. Es importante respetar
-el formato indicado para cada país y marca.
-</p>
-
-<h3>Materiales de DEPORTE TOTAL</h3>
-<div class="lesson-table-wrap">
-<table class="lesson-table">
-<tr><th>País</th><th>Material requerido</th><th>Extensión</th></tr>
-<tr><td>Bolivia</td><td>Documento Word</td><td>.docx</td></tr>
-<tr><td>México</td><td>Documento PDF</td><td>.pdf</td></tr>
-<tr><td>Colombia</td><td>Hoja de cálculo Excel</td><td>.xlsx</td></tr>
-<tr><td>Ecuador</td><td>Archivo de texto</td><td>.txt</td></tr>
-<tr><td>Brasil</td><td>Video</td><td>.mp4</td></tr>
-<tr><td>Argentina</td><td>Presentación PowerPoint</td><td>.pptx</td></tr>
-</table>
-</div>
-
-<h3>Materiales de AUTOS NUEVOS</h3>
-<div class="lesson-table-wrap">
-<table class="lesson-table">
-<tr><th>Marca o sección</th><th>Material requerido</th><th>Extensión</th></tr>
-<tr><td>Ford</td><td>Archivo de texto</td><td>.txt</td></tr>
-<tr><td>Toyota</td><td>Imagen</td><td>.jpg o .png</td></tr>
-<tr><td>Subaru</td><td>Documento PDF</td><td>.pdf</td></tr>
-<tr><td>Nissan</td><td>Videos</td><td>.mp4</td></tr>
-<tr><td>Mazda</td><td>Presentación PowerPoint</td><td>.pptx</td></tr>
-<tr><td>MODELOS 2030</td><td>Imagen</td><td>.jpg o .png</td></tr>
-</table>
-</div>
-
-<div class="callout warning">
-<strong>Importante</strong>
-<p>
-Los formatos indicados son obligatorios para el ejercicio.
-No reemplaces un documento Word por PDF ni un video
-por una imagen. Cada apartado debe abrir el recurso
-que corresponde.
-</p>
-</div>
-</section>
-
-<section id="carpetas">
-<h2>4. Crear la carpeta del proyecto</h2>
-<p>
-El primer paso es organizar todos los archivos. Una
-estructura ordenada facilita el trabajo en Dreamweaver
-y evita que se pierdan los vínculos.
-</p>
-
-<h3>Paso 1. Crear la carpeta principal</h3>
-<p>
-En Windows 10, abre el Explorador de archivos y crea
-una carpeta denominada ProyectoMultimedia.
-</p>
-
-<h3>Paso 2. Crear las carpetas internas</h3>
-<p>
-Dentro de ProyectoMultimedia crea las siguientes carpetas:
-</p>
-<div class="code-block">ProyectoMultimedia/
-│
-├── index.html
-├── deporte-total.html
-├── autos-nuevos.html
-├── contacto.html
-├── procesar.php
-│
-├── css/
-│   └── estilos.css
-│
-├── imagenes/
-│   ├── mapa-americas.jpg
-│   └── autos/
-│       ├── toyota.jpg
-│       └── modelos-2030.jpg
-│
-├── documentos/
-│   ├── deporte-total/
-│   │   ├── bolivia.docx
-│   │   ├── mexico.pdf
-│   │   ├── colombia.xlsx
-│   │   ├── ecuador.txt
-│   │   └── argentina.pptx
-│   │
-│   └── autos-nuevos/
-│       ├── ford.txt
-│       ├── subaru.pdf
-│       └── mazda.pptx
-│
-├── videos/
-│   ├── brasil.mp4
-│   ├── nissan-01.mp4
-│   └── nissan-02.mp4
-│
-└── animaciones/
-    ├── deporte-total.swi
-    ├── deporte-total.swf
-    ├── autos-nuevos.swi
-    └── autos-nuevos.swf</div>
-
-<h3>Paso 3. Guardar los recursos</h3>
-<ol>
-<li>Coloca el documento de Bolivia en documentos/deporte-total.</li>
-<li>Coloca el PDF de México en la misma carpeta.</li>
-<li>Guarda el Excel de Colombia.</li>
-<li>Guarda el texto de Ecuador.</li>
-<li>Coloca el video de Brasil en videos.</li>
-<li>Guarda el PowerPoint de Argentina.</li>
-<li>Repite el procedimiento con los recursos de AUTOS NUEVOS.</li>
+<span class="eyebrow">ANTES DE COMENZAR</span>
+<h2>1. Preparar los materiales</h2>
+<p>Descarga el paquete y descomprímelo en tu computadora con Windows 10.</p>
+<ol class="steps">
+<li>Descarga el archivo AUTOS_NUEVOS_MATERIALES.zip.</li>
+<li>Haz clic derecho sobre el archivo.</li>
+<li>Selecciona Extraer todo.</li>
+<li>Abre la carpeta materiales-autos-nuevos.</li>
+<li>Conserva todas las carpetas y archivos en su ubicación.</li>
 </ol>
-
-<div class="callout">
-<strong>Recomendación para los nombres</strong>
-<p>
-Utiliza nombres cortos, sin espacios, sin tildes y
-preferentemente en minúsculas. Así evitarás problemas
-con las rutas de los documentos.
-</p>
+<img class="visual" src="../public/img/autos-nuevos-resultado.svg" alt="Vista de referencia del proyecto AUTOS NUEVOS">
+<div class="notice">
+<strong>Importante:</strong> los instaladores de los programas se obtienen por separado desde fuentes autorizadas. El paquete contiene los materiales del proyecto, no instaladores ni licencias.
 </div>
 </section>
 
 <section id="dreamweaver">
-<h2>5. Primera parte: trabajar con Dreamweaver</h2>
-<p>
-Una vez organizados los recursos, comenzaremos a crear
-las páginas web.
-</p>
+<span class="eyebrow">PRIMER PROGRAMA</span>
+<h2>2. Trabajar con Dreamweaver</h2>
+<img class="visual" src="../public/img/dreamweaver-guia.svg" alt="Guía visual de Dreamweaver">
 
-<figure class="tutorial-figure">
-<img src="https://helpx-prod.scene7.com/is/image/HelpxProd/defaultworkspace-1?%24png%24=&amp;jpegSize=300&amp;wid=1920"
-alt="Entorno de trabajo de Adobe Dreamweaver"
-loading="lazy">
-<figcaption>Imagen 1. Entorno de trabajo de Dreamweaver.</figcaption>
-</figure>
-
-<h3>Paso 1. Abrir Dreamweaver</h3>
-<p>
-Inicia Adobe Dreamweaver desde el escritorio o el menú
-Inicio de Windows.
-</p>
-
-<h3>Paso 2. Crear un sitio nuevo</h3>
-<ol>
-<li>Abre el menú Sitio.</li>
-<li>Selecciona Nuevo sitio.</li>
-<li>Escribe Proyecto Multimedia como nombre.</li>
-<li>Selecciona la carpeta ProyectoMultimedia como carpeta raíz.</li>
-<li>Guarda la configuración.</li>
+<h3>A. Instalar y abrir</h3>
+<ol class="steps">
+<li>Instala Dreamweaver siguiendo las indicaciones del instalador.</li>
+<li>Abre el programa.</li>
+<li>Descomprime los materiales del proyecto.</li>
 </ol>
 
-<h3>Paso 3. Crear la página principal</h3>
-<ol>
-<li>Selecciona Archivo → Nuevo.</li>
-<li>Elige Documento HTML.</li>
-<li>Guarda el archivo como index.html.</li>
-<li>Colócalo en la carpeta principal.</li>
+<h3>B. Abrir el proyecto preparado</h3>
+<ol class="steps">
+<li>En Dreamweaver selecciona Sitio.</li>
+<li>Haz clic en Nuevo sitio.</li>
+<li>Escribe AUTOS NUEVOS como nombre.</li>
+<li>En Carpeta local selecciona la carpeta AUTOS_NUEVOS ubicada dentro de 01_DREAMWEAVER.</li>
+<li>Presiona Guardar.</li>
+<li>En el panel Archivos localiza y abre index.html.</li>
+</ol>
+<img class="visual" src="../public/img/dw-sitio.svg" alt="Configuración de un sitio en Dreamweaver">
+
+<h3>C. Modificar y guardar</h3>
+<ol class="steps">
+<li>Abre index.html.</li>
+<li>Modifica el título o la descripción de una marca.</li>
+<li>Selecciona una imagen y comprueba sus propiedades.</li>
+<li>Revisa los enlaces a documentos y videos.</li>
+<li>Presiona Ctrl + S para guardar.</li>
+<li>Abre la vista previa en el navegador para comprobar el resultado.</li>
 </ol>
 
-<h3>Paso 4. Crear las dos páginas</h3>
-<p>
-Repite el procedimiento anterior y crea los documentos:
-</p>
-<ul>
-<li>deporte-total.html</li>
-<li>autos-nuevos.html</li>
-<li>contacto.html</li>
-</ul>
-
-<h3>Paso 5. Organizar las secciones</h3>
-<p>
-Cada página debe tener encabezado, menú de navegación,
-contenido principal y pie de página.
-</p>
-
-<div class="code-block">┌──────────────────────────────┐
-│          ENCABEZADO          │
-│      TÍTULO DEL PROYECTO     │
-├──────────────────────────────┤
-│     MENÚ DE NAVEGACIÓN       │
-├──────────────────────────────┤
-│                              │
-│       CONTENIDO CENTRAL      │
-│                              │
-│       IMÁGENES Y ENLACES     │
-│                              │
-├──────────────────────────────┤
-│          PIE DE PÁGINA       │
-└──────────────────────────────┘</div>
-</section>
-
-<section id="deporte">
-<h2>6. Desarrollar DEPORTE TOTAL</h2>
-<p>
-Esta será la primera página del proyecto. Su contenido
-principal será una presentación de los seis países
-indicados por el docente.
-</p>
-
-<h3>Paso 1. Abrir deporte-total.html</h3>
-<p>
-Abre el documento desde el panel Archivos de Dreamweaver.
-Comprueba que se encuentre dentro de la carpeta raíz.
-</p>
-
-<h3>Paso 2. Escribir el título</h3>
-<p>
-En la parte superior escribe:
-</p>
-<div class="lesson-card">
-<h3>DEPORTE TOTAL</h3>
-<p>Información y recursos multimedia de diferentes países.</p>
-</div>
-
-<h3>Paso 3. Insertar los países</h3>
-<p>
-Organiza los seis países en el contenido principal:
-</p>
-<ul>
-<li>BOLIVIA</li>
-<li>MÉXICO</li>
-<li>COLOMBIA</li>
-<li>ECUADOR</li>
-<li>BRASIL</li>
-<li>ARGENTINA</li>
-</ul>
-
-<h3>Paso 4. Insertar imágenes</h3>
-<p>
-Puedes utilizar fotografías, banderas o una imagen
-representativa de cada país. Para ello:
-</p>
-<ol>
+<h3>D. Incorporar la animación de SWiSH Max</h3>
+<ol class="steps">
+<li>Exporta tu animación desde SWiSH Max en formato GIF.</li>
+<li>Guárdala en la carpeta animaciones del proyecto.</li>
+<li>En Dreamweaver abre index.html.</li>
 <li>Selecciona Insertar → Imagen.</li>
-<li>Busca la fotografía correspondiente.</li>
-<li>Selecciona el archivo.</li>
-<li>Introduce un texto alternativo.</li>
-<li>Guarda el documento.</li>
+<li>Busca el archivo autos-nuevos.gif y selecciónalo.</li>
+<li>Guarda los cambios y comprueba la animación en el navegador.</li>
 </ol>
+<div class="path">AUTOS_NUEVOS/animaciones/autos-nuevos.gif</div>
 
-<h3>Paso 5. Organizar el contenido</h3>
-<p>
-Puedes presentar los países mediante una lista de
-imágenes o una imagen general del continente con
-zonas interactivas.
-</p>
-
-<figure class="tutorial-figure">
-<img src="https://viasatelital.com/mapas/images/lateral01.jpg"
-alt="Mapa político de América con México y países de Sudamérica"
-loading="lazy">
-<figcaption>
-Imagen 2. Mapa de América como referencia para localizar los países.
-<a href="https://viasatelital.com/mapas/lima-Lurin.php" target="_blank" rel="noopener">Fuente de la imagen</a>.
-</figcaption>
-</figure>
-
-<h3>Resultado esperado</h3>
-<p>
-La página debe mostrar el título DEPORTE TOTAL y los
-seis países organizados de manera clara.
-</p>
-</section>
-
-<section id="mapa">
-<h2>7. Crear un mapa de imagen en Dreamweaver</h2>
-<p>
-Un mapa de imagen permite establecer diferentes zonas
-interactivas dentro de una misma fotografía. Cuando
-el visitante selecciona una zona, se abre el documento
-o recurso que corresponde.
-</p>
-
-<figure class="tutorial-figure">
-<img src="https://dreamweaverogren.weebly.com/uploads/1/1/0/6/11068143/5990896_orig.png"
-alt="Herramientas de imágenes y zonas interactivas en Dreamweaver"
-loading="lazy">
-<figcaption>
-Imagen 3. Herramientas de imagen, imagen de sustitución y zonas interactivas.
-</figcaption>
-</figure>
-
-<h3>Procedimiento paso a paso</h3>
-<ol>
-<li>Abre la página deporte-total.html.</li>
-<li>Inserta el mapa de América.</li>
-<li>Selecciona la imagen dentro de Dreamweaver.</li>
-<li>Abre el Inspector de propiedades.</li>
-<li>Expande sus propiedades para mostrar la sección Map.</li>
-<li>Escribe un nombre para el mapa, por ejemplo mapaAmerica.</li>
-<li>Selecciona la herramienta de zona poligonal.</li>
-<li>Marca los puntos que rodean el territorio que deseas seleccionar.</li>
-<li>Cierra la zona haciendo clic en el punto inicial o utilizando la herramienta de cierre.</li>
-<li>En la propiedad Link selecciona el recurso correspondiente.</li>
-<li>Escribe el texto alternativo.</li>
-<li>Repite el procedimiento para los demás países.</li>
-</ol>
-
-<h3>Asignar los seis vínculos</h3>
-<div class="lesson-table-wrap">
-<table class="lesson-table">
-<tr><th>Zona</th><th>Destino</th></tr>
-<tr><td>Bolivia</td><td>documentos/deporte-total/bolivia.docx</td></tr>
-<tr><td>México</td><td>documentos/deporte-total/mexico.pdf</td></tr>
-<tr><td>Colombia</td><td>documentos/deporte-total/colombia.xlsx</td></tr>
-<tr><td>Ecuador</td><td>documentos/deporte-total/ecuador.txt</td></tr>
-<tr><td>Brasil</td><td>videos/brasil.mp4</td></tr>
-<tr><td>Argentina</td><td>documentos/deporte-total/argentina.pptx</td></tr>
-</table>
+<h3>Video demostrativo</h3>
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/3wkxUaoNFyw" title="Demostración Dreamweaver" loading="lazy" allowfullscreen></iframe>
 </div>
+<p>Si no puedes reproducirlo, <a href="https://www.youtube.com/watch?v=3wkxUaoNFyw" target="_blank" rel="noopener">abre el video en YouTube</a>.</p>
 
-<div class="callout warning">
-<strong>Importante</strong>
-<p>
-Los puntos del mapa deben dibujarse sobre el territorio
-correcto. No copies coordenadas de otra fotografía:
-las coordenadas dependen del tamaño y la posición
-de la imagen utilizada.
-</p>
-</div>
-
-<a class="resource-link" href="https://helpx.adobe.com/es/dreamweaver/desktop/linking-and-navigation/image-maps.html" target="_blank" rel="noopener">Consultar el manual oficial de mapas de imagen ↗</a>
-</section>
-
-<section id="vinculos">
-<h2>8. Crear vínculos a documentos y archivos</h2>
-<p>
-Los vínculos permiten abrir los recursos que se encuentran
-almacenados en las diferentes carpetas.
-</p>
-
-<h3>Paso 1. Seleccionar el texto</h3>
-<p>
-En Dreamweaver selecciona el nombre del país que deseas
-convertir en un enlace.
-</p>
-
-<h3>Paso 2. Abrir las propiedades</h3>
-<p>
-En el Inspector de propiedades busca el campo Vínculo
-o Link.
-</p>
-
-<h3>Paso 3. Seleccionar el archivo</h3>
-<p>
-Presiona el icono de carpeta y busca el documento
-que corresponde al país.
-</p>
-
-<h3>Paso 4. Guardar</h3>
-<p>
-Guarda los cambios y repite el procedimiento para
-los demás países.
-</p>
-
-<h3>Ejemplo de vínculo HTML</h3>
-<div class="code-block">&lt;a href="documentos/deporte-total/bolivia.docx"&gt;
-  Descargar documento de Bolivia
-&lt;/a&gt;
-
-&lt;a href="documentos/deporte-total/mexico.pdf"&gt;
-  Abrir documento PDF de México
-&lt;/a&gt;
-
-&lt;a href="documentos/deporte-total/colombia.xlsx"&gt;
-  Descargar Excel de Colombia
-&lt;/a&gt;
-
-&lt;a href="videos/brasil.mp4"&gt;
-  Ver video de Brasil
-&lt;/a&gt;</div>
-
-<p>
-En archivos Word, Excel y PowerPoint, el navegador
-normalmente permitirá descargar el documento o abrirlo
-con una aplicación compatible.
-</p>
-</section>
-
-<section id="flash">
-<h2>9. Crear botones y textos Flash</h2>
-<p>
-El docente también solicita demostrar el uso de botones
-Flash y textos Flash en Dreamweaver.
-</p>
-
-<div class="callout warning">
-<strong>Función histórica</strong>
-<p>
-Estas herramientas pertenecen a versiones antiguas de
-Dreamweaver compatibles con Flash. En versiones modernas
-ya no están disponibles y Flash está descontinuado.
-</p>
-</div>
-
-<h3>Crear un botón Flash en una versión antigua</h3>
-<ol>
-<li>Abre el menú Insertar.</li>
-<li>Busca la categoría Media.</li>
-<li>Selecciona Botón Flash, si aparece en tu versión.</li>
-<li>Elige un diseño de botón.</li>
-<li>Escribe el texto del botón.</li>
-<li>Selecciona tipografía, tamaño y colores.</li>
-<li>Asigna el vínculo que debe abrir.</li>
-<li>Acepta la configuración.</li>
-</ol>
-
-<h3>Crear un texto Flash</h3>
-<ol>
-<li>Abre Insertar → Media.</li>
-<li>Selecciona Texto Flash, si la versión lo permite.</li>
-<li>Escribe el título.</li>
-<li>Elige la fuente y el tamaño.</li>
-<li>Selecciona el color.</li>
-<li>Configura el efecto disponible.</li>
-<li>Guarda el documento.</li>
-</ol>
-
-<h3>Alternativa para versiones modernas</h3>
-<p>
-Si tu versión no contiene estas opciones, utiliza botones
-HTML y efectos CSS. El tutorial debe distinguir entre
-la herramienta histórica Flash y su alternativa actual.
-</p>
-
-<div class="code-block">&lt;a href="deporte-total.html" class="boton"&gt;
-  DEPORTE TOTAL
-&lt;/a&gt;
-
-&lt;a href="autos-nuevos.html" class="boton"&gt;
-  AUTOS NUEVOS
-&lt;/a&gt;</div>
-</section>
-
-<section id="sustitucion">
-<h2>10. Crear una imagen de sustitución</h2>
-<p>
-La imagen de sustitución permite cambiar una fotografía
-por otra cuando el usuario coloca el puntero encima.
-</p>
-
-<h3>Preparar las dos imágenes</h3>
-<ul>
-<li>Imagen original: la que aparece inicialmente.</li>
-<li>Imagen alternativa: la que aparece al pasar el puntero.</li>
-</ul>
-<p>
-Las dos imágenes deben tener las mismas dimensiones
-para evitar cambios inesperados en el diseño.
-</p>
-
-<h3>Procedimiento en Dreamweaver</h3>
-<ol>
-<li>Abre la página que contiene la imagen.</li>
-<li>Coloca el cursor donde deseas insertar el elemento.</li>
-<li>Selecciona Insertar → HTML → Imagen de sustitución, si está disponible.</li>
-<li>Selecciona la imagen original.</li>
-<li>Selecciona la imagen alternativa.</li>
-<li>Escribe un nombre para el elemento.</li>
-<li>Indica el texto alternativo.</li>
-<li>Asigna un vínculo si corresponde.</li>
-<li>Acepta y guarda.</li>
-<li>Previsualiza la página en un navegador.</li>
-</ol>
-
-<figure class="tutorial-figure">
-<img src="https://helpx-prod.scene7.com/is/image/HelpxProd/defaultworkspace-1?%24png%24=&amp;jpegSize=300&amp;wid=1920"
-alt="Entorno de trabajo Dreamweaver para insertar imágenes"
-loading="lazy">
-<figcaption>Imagen 4. Referencia del entorno de trabajo de Dreamweaver.</figcaption>
-</figure>
-
-<a class="resource-link" href="https://helpx.adobe.com/dreamweaver/desktop/page-content-and-assets/insert-edit-images.html" target="_blank" rel="noopener">Consultar imágenes de sustitución en Adobe ↗</a>
-</section>
-
-<section id="formularios">
-<h2>11. Crear un formulario</h2>
-<p>
-El formulario permitirá recopilar información de quien
-visite las páginas del proyecto.
-</p>
-
-<h3>Paso 1. Crear el formulario</h3>
-<ol>
-<li>Abre contacto.html.</li>
-<li>Selecciona Insertar → Formulario → Formulario.</li>
-<li>Establece un nombre para el formulario.</li>
-<li>Selecciona el método POST.</li>
-<li>Indica procesar.php como destino.</li>
-</ol>
-
-<h3>Paso 2. Agregar los campos</h3>
-<ul>
-<li>Nombre completo.</li>
-<li>Correo electrónico.</li>
-<li>Proyecto de interés.</li>
-<li>Comentario o mensaje.</li>
-<li>Botón Enviar.</li>
-</ul>
-
-<h3>Paso 3. Guardar</h3>
-<p>
-Guarda el documento contacto.html y comprueba que
-los campos estén dentro del formulario.
-</p>
-
-<h3>Ejemplo de estructura HTML</h3>
-<div class="code-block">&lt;form action="procesar.php" method="post"&gt;
-
-  &lt;label&gt;Nombre completo&lt;/label&gt;
-  &lt;input type="text" name="nombre" required&gt;
-
-  &lt;label&gt;Correo electrónico&lt;/label&gt;
-  &lt;input type="email" name="correo" required&gt;
-
-  &lt;label&gt;Proyecto&lt;/label&gt;
-  &lt;select name="proyecto"&gt;
-    &lt;option&gt;Deporte Total&lt;/option&gt;
-    &lt;option&gt;Autos Nuevos&lt;/option&gt;
-  &lt;/select&gt;
-
-  &lt;label&gt;Mensaje&lt;/label&gt;
-  &lt;textarea name="mensaje" required&gt;&lt;/textarea&gt;
-
-  &lt;button type="submit"&gt;Enviar&lt;/button&gt;
-
-&lt;/form&gt;</div>
-
-<div class="callout warning">
-<strong>¿Por qué se necesita PHP?</strong>
-<p>
-Dreamweaver permite diseñar el formulario, pero para
-procesar los datos enviados se necesita un programa
-del lado del servidor. En este ejercicio utilizaremos
-PHP mediante AppServ.
-</p>
-</div>
-
-<h3>Ejemplo de procesar.php</h3>
-<p>
-Este ejemplo recibe los campos y muestra una confirmación.
-No almacena ni envía correos electrónicos.
-</p>
-<div class="code-block">&lt;?php
-
-if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-    exit('Acceso no permitido.');
-}
-
-$nombre = trim($_POST['nombre'] ?? '');
-$correo = trim($_POST['correo'] ?? '');
-$proyecto = trim($_POST['proyecto'] ?? '');
-$mensaje = trim($_POST['mensaje'] ?? '');
-
-if ($nombre === '' || $correo === '' || $mensaje === '') {
-    exit('Completa los campos obligatorios.');
-}
-
-echo '&lt;h1&gt;Formulario recibido&lt;/h1&gt;';
-echo '&lt;p&gt;Gracias, ' .
-    htmlspecialchars($nombre, ENT_QUOTES, 'UTF-8') .
-    '.&lt;/p&gt;';
-echo '&lt;p&gt;Proyecto: ' .
-    htmlspecialchars($proyecto, ENT_QUOTES, 'UTF-8') .
-    '&lt;/p&gt;';
-
-?&gt;</div>
-
-<a class="resource-link" href="https://helpx.adobe.com/dreamweaver/desktop/dynamic-sites-pages-and-web-forms/building-forms.html" target="_blank" rel="noopener">Consultar la guía de formularios de Adobe ↗</a>
-</section>
-
-<section id="autos">
-<h2>12. Desarrollar AUTOS NUEVOS</h2>
-<p>
-La segunda página tendrá como tema principal los
-automóviles y las marcas indicadas por el docente.
-</p>
-
-<h3>Paso 1. Abrir autos-nuevos.html</h3>
-<p>
-Abre el documento desde el panel Archivos de Dreamweaver.
-</p>
-
-<h3>Paso 2. Crear el encabezado</h3>
-<div class="lesson-card">
-<h3>AUTOS NUEVOS</h3>
-<p>Conoce diferentes marcas y sus recursos multimedia.</p>
-</div>
-
-<h3>Paso 3. Insertar las marcas</h3>
-<ul>
-<li>FORD</li>
-<li>TOYOTA</li>
-<li>SUBARU</li>
-<li>NISSAN</li>
-<li>MAZDA</li>
-</ul>
-
-<h3>Paso 4. Crear la sección MODELOS 2030</h3>
-<p>
-Después de presentar las marcas, agrega un apartado
-independiente con el título MODELOS 2030 y una imagen
-relacionada con modelos de automóviles.
-</p>
-
-<h3>Paso 5. Asignar los recursos</h3>
-<div class="lesson-table-wrap">
-<table class="lesson-table">
-<tr><th>Elemento</th><th>Archivo</th></tr>
-<tr><td>Ford</td><td>documentos/autos-nuevos/ford.txt</td></tr>
-<tr><td>Toyota</td><td>imagenes/autos/toyota.jpg</td></tr>
-<tr><td>Subaru</td><td>documentos/autos-nuevos/subaru.pdf</td></tr>
-<tr><td>Nissan</td><td>videos/nissan-01.mp4 y nissan-02.mp4</td></tr>
-<tr><td>Mazda</td><td>documentos/autos-nuevos/mazda.pptx</td></tr>
-<tr><td>Modelos 2030</td><td>imagenes/autos/modelos-2030.jpg</td></tr>
-</table>
-</div>
-
-<h3>Paso 6. Insertar los recursos</h3>
-<ol>
-<li>Inserta las imágenes correspondientes.</li>
-<li>Escribe una descripción para cada marca.</li>
-<li>Agrega los vínculos a documentos y videos.</li>
-<li>Organiza los elementos en el contenido principal.</li>
-<li>Guarda los cambios.</li>
-</ol>
-
-<div class="callout">
-<strong>Resultado esperado</strong>
-<p>
-Una página AUTOS NUEVOS con cinco marcas y una
-sección MODELOS 2030, cada una con el recurso
-correspondiente.
-</p>
-</div>
+<div class="result"><strong>Resultado:</strong> tendrás abierto el sitio AUTOS NUEVOS y podrás modificar sus elementos desde Dreamweaver.</div>
 </section>
 
 <section id="swish">
-<h2>13. Segunda parte: crear animaciones con SWiSH Max</h2>
-<p>
-Ahora utilizaremos SWiSH Max para crear títulos animados
-que se incorporarán a los dos proyectos.
-</p>
+<span class="eyebrow">SEGUNDO PROGRAMA</span>
+<h2>3. Trabajar con SWiSH Max</h2>
+<img class="visual" src="../public/img/swish-guia.svg" alt="Guía visual de SWiSH Max">
+<img class="visual" src="../public/img/swish-timeline.svg" alt="Ejemplo de línea de tiempo">
 
-<figure class="tutorial-figure">
-<img src="https://www.johnrofrano.com/assets/images/tutorials/swishmax-step02.jpg"
-alt="Interfaz de SWiSH Max con Add Effects y línea de tiempo"
-loading="lazy">
-<figcaption>
-Imagen 5. Interfaz de SWiSH Max: escenario, herramientas y línea de tiempo.
-</figcaption>
-</figure>
-
-<h3>Paso 1. Crear una película nueva</h3>
-<ol>
-<li>Abre SWiSH Max.</li>
-<li>Selecciona File → New.</li>
-<li>Abre las propiedades de la película.</li>
-<li>Establece el tamaño del escenario.</li>
-<li>Selecciona un color de fondo.</li>
+<h3>A. Instalar y preparar</h3>
+<ol class="steps">
+<li>Instala SWiSH Max en Windows.</li>
+<li>Abre el programa.</li>
+<li>Entra en la carpeta 02_SWISH_MAX/recursos.</li>
+<li>Identifica autos-nuevos-base.gif, fondo.jpg y auto.png.</li>
 </ol>
 
-<h3>Paso 2. Insertar el título</h3>
-<ol>
-<li>Selecciona la herramienta Text.</li>
-<li>Haz clic en el escenario.</li>
-<li>Escribe DEPORTE TOTAL.</li>
-<li>Selecciona la tipografía.</li>
-<li>Elige el tamaño y el color.</li>
-<li>Ubica el texto en el centro del escenario.</li>
+<h3>B. Crear la animación</h3>
+<ol class="steps">
+<li>Selecciona Archivo → Nuevo.</li>
+<li>Prepara el escenario.</li>
+<li>Importa fondo.jpg como fondo de la animación.</li>
+<li>Importa auto.png como objeto.</li>
+<li>Agrega el texto AUTOS NUEVOS.</li>
+<li>Selecciona el automóvil y utiliza la línea de tiempo para crear un movimiento.</li>
+<li>Selecciona el texto y aplica un efecto de entrada.</li>
+<li>Reproduce la vista previa para comprobar la animación.</li>
 </ol>
 
-<h3>Paso 3. Aplicar Add Effect</h3>
-<ol>
-<li>Selecciona el objeto de texto.</li>
-<li>Ubica la línea de tiempo.</li>
-<li>Selecciona el fotograma donde iniciará el efecto.</li>
-<li>Presiona Add Effect.</li>
-<li>Selecciona Fade → Fade In.</li>
-<li>Observa el bloque del efecto en la línea de tiempo.</li>
-<li>Ajusta su duración si es necesario.</li>
+<h3>C. Guardar y exportar</h3>
+<ol class="steps">
+<li>Selecciona Archivo → Guardar como.</li>
+<li>Escribe AUTOS_NUEVOS.swi.</li>
+<li>Guarda el archivo dentro de 02_SWISH_MAX.</li>
+<li>Exporta una copia animada en formato GIF.</li>
+<li>Guarda el GIF en la carpeta animaciones del sitio Dreamweaver.</li>
 </ol>
+<div class="path">02_SWISH_MAX/AUTOS_NUEVOS.swi</div>
+<div class="notice">El archivo autos-nuevos-base.gif es un material de referencia. El estudiante debe guardar su propio proyecto editable .swi desde SWiSH Max. Los nombres de algunos comandos pueden variar según la versión.</div>
 
-<figure class="tutorial-figure">
-<img src="https://www.johnrofrano.com/assets/images/tutorials/swishmax-step09.jpg"
-alt="Menú de efectos de SWiSH Max"
-loading="lazy">
-<figcaption>Imagen 6. Menú Add Effect de SWiSH Max.</figcaption>
-</figure>
-
-<h3>Paso 4. Aplicar un segundo efecto</h3>
-<p>
-Selecciona nuevamente el texto y agrega un efecto
-de movimiento, zoom o salida. Puedes utilizar diferentes
-efectos para conseguir una animación más dinámica.
-</p>
-
-<h3>Paso 5. Reproducir la animación</h3>
-<ol>
-<li>Selecciona Play Movie.</li>
-<li>Observa cómo aparece el título.</li>
-<li>Comprueba el movimiento.</li>
-<li>Revisa la duración.</li>
-<li>Corrige los efectos que no funcionen como esperabas.</li>
-</ol>
-
-<h3>Paso 6. Guardar el proyecto</h3>
-<p>
-Guarda la animación editable mediante File → Save As
-con el nombre deporte-total.swi.
-</p>
-
-<h3>Paso 7. Exportar</h3>
-<p>
-Selecciona File → Export → SWF y guarda el archivo
-deporte-total.swf en la carpeta animaciones.
-</p>
-
-<h3>Repetir para AUTOS NUEVOS</h3>
-<p>
-Crea otro proyecto con el título AUTOS NUEVOS y repite
-los pasos anteriores. Guarda los archivos como:
-</p>
-<ul>
-<li>autos-nuevos.swi</li>
-<li>autos-nuevos.swf</li>
-</ul>
-
-<div class="callout warning">
-<strong>Compatibilidad de Flash</strong>
-<p>
-Los archivos SWF son formatos históricos. Los navegadores
-actuales no reproducen Flash de forma nativa. Conserva
-los SWF para demostrar el trabajo solicitado, pero si
-quieres mostrar la animación dentro de la página actual,
-utiliza una exportación de video compatible, como MP4.
-</p>
+<h3>Video demostrativo</h3>
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/Fc_W5C1Oxs8" title="Demostración SWiSH Max" loading="lazy" allowfullscreen></iframe>
 </div>
-</section>
+<p><a href="https://www.youtube.com/watch?v=Fc_W5C1Oxs8" target="_blank" rel="noopener">Abrir video en YouTube</a>.</p>
 
-<section id="videos">
-<h2>14. Videos demostrativos</h2>
-<p>
-Estos materiales permiten observar el funcionamiento
-de las herramientas antes de realizar los ejercicios.
-</p>
-
-<div class="video-tutorial">
-<h3>Dreamweaver: crear una página web</h3>
-<div class="video-frame">
-<iframe
-src="https://www.youtube-nocookie.com/embed/zBLZkvHIJOI"
-title="Cómo hacer una página web con Dreamweaver CC"
-loading="lazy"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-referrerpolicy="strict-origin-when-cross-origin"
-allowfullscreen></iframe>
-</div>
-<p class="tutorial-caption">
-Video introductorio en español. Algunas opciones pueden variar según la versión.
-</p>
-<a class="resource-link" href="https://www.youtube.com/watch?v=zBLZkvHIJOI" target="_blank" rel="noopener">Abrir video en YouTube ↗</a>
-</div>
-
-<div class="video-tutorial">
-<h3>SWiSH Max: animación para principiantes</h3>
-<div class="video-frame">
-<iframe
-src="https://www.youtube-nocookie.com/embed/F-TjjbAaPB8"
-title="SWiSH Max 4 Basic Tutorial for Beginners"
-loading="lazy"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-referrerpolicy="strict-origin-when-cross-origin"
-allowfullscreen></iframe>
-</div>
-<p class="tutorial-caption">
-Tutorial de introducción a SWiSH Max 4. Video en inglés.
-</p>
-<a class="resource-link" href="https://www.youtube.com/watch?v=F-TjjbAaPB8" target="_blank" rel="noopener">Abrir video en YouTube ↗</a>
-</div>
-
-<div class="video-tutorial">
-<h3>AppServ: instalación y configuración</h3>
-<div class="video-frame">
-<iframe
-src="https://www.youtube-nocookie.com/embed/LDnluWL4Wzk"
-title="Instalación de AppServ 9.3.0"
-loading="lazy"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-referrerpolicy="strict-origin-when-cross-origin"
-allowfullscreen></iframe>
-</div>
-<p class="tutorial-caption">
-Material de apoyo para la instalación de AppServ.
-</p>
-<a class="resource-link" href="https://www.youtube.com/watch?v=LDnluWL4Wzk" target="_blank" rel="noopener">Abrir video en YouTube ↗</a>
-</div>
-</section>
-
-<section id="integracion">
-<h2>15. Integrar las animaciones en Dreamweaver</h2>
-<p>
-Una vez creadas las animaciones, debemos incorporarlas
-a las páginas correspondientes.
-</p>
-
-<h3>Paso 1. Preparar los archivos</h3>
-<p>
-Copia los archivos SWI y SWF dentro de la carpeta
-animaciones del proyecto.
-</p>
-
-<h3>Paso 2. Abrir Dreamweaver</h3>
-<p>
-Abre deporte-total.html y ubica el lugar donde deseas
-mostrar el título animado.
-</p>
-
-<h3>Paso 3. Insertar el video compatible</h3>
-<p>
-Si exportaste una versión MP4 de la animación, puedes
-incorporarla mediante un elemento de video HTML5.
-</p>
-
-<div class="code-block">&lt;video controls width="600"&gt;
-  &lt;source
-    src="animaciones/deporte-total.mp4"
-    type="video/mp4"&gt;
-  Tu navegador no puede reproducir este video.
-&lt;/video&gt;</div>
-
-<h3>Paso 4. Conservar la evidencia Flash</h3>
-<p>
-Agrega también un enlace de descarga al archivo SWF
-para que el docente pueda identificar el formato
-exportado por SWiSH Max.
-</p>
-
-<div class="code-block">&lt;a href="animaciones/deporte-total.swf"
-   download&gt;
-   Descargar animación SWF
-&lt;/a&gt;</div>
-
-<h3>Paso 5. Repetir para AUTOS NUEVOS</h3>
-<p>
-Realiza el mismo procedimiento en la segunda página.
-</p>
+<div class="result"><strong>Resultado:</strong> tendrás una animación propia, un archivo editable .swi y una versión GIF para incorporar al sitio.</div>
 </section>
 
 <section id="appserv">
-<h2>16. Tercera parte: alojar el proyecto con AppServ</h2>
-<p>
-Una vez que las páginas estén construidas, utilizaremos
-AppServ para alojar los archivos en un servidor local.
-</p>
+<span class="eyebrow">TERCER PROGRAMA</span>
+<h2>4. Trabajar con AppServ</h2>
+<img class="visual" src="../public/img/appserv-guia.svg" alt="Guía visual de AppServ">
+<img class="visual" src="../public/img/appserv-instalacion.svg" alt="Instalación de AppServ">
 
-<figure class="tutorial-figure">
-<img src="https://www.appserv.org/wp-content/uploads/2016/01/setup04.gif"
-alt="Selección de componentes de AppServ"
-loading="lazy">
-<figcaption>
-Imagen 7. Componentes del entorno AppServ.
-</figcaption>
-</figure>
-
-<h3>Paso 1. Instalar AppServ</h3>
-<p>
-Sigue el módulo de instalación de AppServ. Para el
-ejercicio se contempla la versión 9.3.0 para Windows 10
-de 64 bits.
-</p>
-
-<h3>Paso 2. Localizar la carpeta www</h3>
-<p>
-Si conservaste la ruta predeterminada de instalación,
-abre:
-</p>
-<div class="code-block">C:\AppServ\www\</div>
-
-<h3>Paso 3. Copiar el proyecto</h3>
-<p>
-Copia la carpeta ProyectoMultimedia completa dentro
-de www. Debe quedar organizada de la siguiente manera:
-</p>
-<div class="code-block">C:\AppServ\www\
-    └── ProyectoMultimedia\
-        ├── index.html
-        ├── deporte-total.html
-        ├── autos-nuevos.html
-        ├── documentos\
-        ├── imagenes\
-        ├── videos\
-        ├── animaciones\
-        └── procesar.php</div>
-
-<h3>Paso 4. Iniciar Apache</h3>
-<ol>
-<li>Abre el menú Inicio.</li>
-<li>Busca AppServ.</li>
-<li>Localiza Apache Control Server.</li>
-<li>Selecciona Start si el servicio está detenido.</li>
+<h3>A. Instalar AppServ</h3>
+<ol class="steps">
+<li>Ejecuta el instalador de AppServ.</li>
+<li>Acepta la licencia.</li>
+<li>Continúa con las opciones de instalación.</li>
+<li>Finaliza el procedimiento.</li>
+<li>Inicia el servicio Apache.</li>
 </ol>
 
-<h3>Paso 5. Iniciar MySQL</h3>
-<p>
-Inicia el servicio MySQL mediante la herramienta
-correspondiente a la instalación.
-</p>
+<h3>B. Copiar el proyecto</h3>
+<ol class="steps">
+<li>Abre la carpeta 03_APPSERV/www del paquete.</li>
+<li>Copia la carpeta AUTOS_NUEVOS.</li>
+<li>Abre C:\AppServ\www\ en Windows.</li>
+<li>Pega allí la carpeta del proyecto.</li>
+</ol>
+<div class="path">C:\AppServ\www\AUTOS_NUEVOS\</div>
 
-<h3>Paso 6. Abrir el navegador</h3>
-<p>
-Escribe la siguiente dirección:
-</p>
-<div class="code-block">http://localhost/ProyectoMultimedia/</div>
+<h3>C. Comprobar el funcionamiento</h3>
+<ol class="steps">
+<li>Abre el navegador.</li>
+<li>Escribe http://localhost/AUTOS_NUEVOS/.</li>
+<li>Comprueba que aparezca la página.</li>
+<li>Abre http://localhost/AUTOS_NUEVOS/comprobar.php.</li>
+<li>Verifica que aparezca el mensaje de funcionamiento de PHP.</li>
+</ol>
+<div class="notice">Si AppServ se instaló en otra ubicación, utiliza la carpeta www correspondiente. No necesitas crear una base de datos para este proyecto.</div>
 
-<h3>Paso 7. Comprobar las páginas</h3>
-<ul>
-<li>Abre la página principal.</li>
-<li>Ingresa a DEPORTE TOTAL.</li>
-<li>Ingresa a AUTOS NUEVOS.</li>
-<li>Abre los documentos de cada país.</li>
-<li>Comprueba las imágenes y videos.</li>
-<li>Comprueba el formulario PHP.</li>
-</ul>
-
-<div class="callout warning">
-<strong>Precaución de seguridad</strong>
-<p>
-AppServ 9.3.0 es una distribución antigua con componentes
-publicados en 2019. Utilízala únicamente como entorno
-académico local, sin exponer el servidor a Internet ni
-almacenar información sensible.
-</p>
+<h3>Video demostrativo</h3>
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/horipaUjUTk" title="Demostración AppServ" loading="lazy" allowfullscreen></iframe>
 </div>
+<p><a href="https://www.youtube.com/watch?v=horipaUjUTk" target="_blank" rel="noopener">Abrir video en YouTube</a>.</p>
 
-<a class="resource-link" href="https://www.appserv.org/en/download/" target="_blank" rel="noopener">Consultar AppServ 9.3.0 y sus componentes ↗</a>
+<div class="result"><strong>Resultado:</strong> el proyecto AUTOS NUEVOS estará disponible desde el servidor local mediante localhost.</div>
 </section>
 
-<section id="diferencias">
-<h2>17. Diferencia entre la publicación en Vercel y AppServ</h2>
-<p>
-En este trabajo hay dos entornos diferentes que debemos
-saber distinguir.
-</p>
-
-<div class="lesson-card">
-<h3>Vercel</h3>
-<p>
-Se utiliza para publicar en Internet la GUÍA WEB MULTIMEDIA
-que estamos construyendo y actualizando desde GitHub.
-</p>
-</div>
-
-<div class="lesson-card">
-<h3>AppServ</h3>
-<p>
-Se utiliza en el ejercicio académico para demostrar
-cómo se instala un servidor local, cómo se alojan
-los archivos y cómo se accede a ellos mediante localhost.
-</p>
-</div>
-
-<p>
-La demostración de AppServ se realizará en la computadora
-Windows donde esté instalado. No significa que Vercel
-se convierta en un servidor AppServ.
-</p>
-</section>
-
-<section id="errores">
-<h2>18. Errores frecuentes y soluciones</h2>
-<div class="lesson-table-wrap">
-<table class="lesson-table">
-<tr><th>Problema</th><th>Solución</th></tr>
-<tr><td>No abre un documento.</td><td>Revisar la ruta y el nombre del archivo.</td></tr>
-<tr><td>No aparece una imagen.</td><td>Comprobar que se encuentre en la carpeta imágenes y que el vínculo sea correcto.</td></tr>
-<tr><td>No se reproduce el video.</td><td>Comprobar que sea MP4 y que su ruta sea correcta.</td></tr>
-<tr><td>No funciona un mapa de imagen.</td><td>Revisar las zonas interactivas y los vínculos.</td></tr>
-<tr><td>No aparece el efecto de sustitución.</td><td>Comprobar las dos imágenes y la configuración del comportamiento.</td></tr>
-<tr><td>No funciona el formulario.</td><td>Comprobar que Apache y PHP estén funcionando y que procesar.php exista.</td></tr>
-<tr><td>No abre localhost.</td><td>Revisar que Apache esté iniciado y que la carpeta esté dentro de www.</td></tr>
-<tr><td>No reproduce el SWF.</td><td>Recordar que Flash ya no es compatible con navegadores modernos. Utilizar MP4 para mostrar la animación.</td></tr>
-</table>
-</div>
-</section>
-
-<section id="resultados">
-<h2>19. Resultados que debe contener el trabajo</h2>
-<p>
-Al concluir el trabajo práctico, el estudiante deberá
-contar con las siguientes evidencias.
-</p>
-
+<section id="presentacion">
+<span class="eyebrow">ENTREGA FINAL</span>
+<h2>5. Demostrar el trabajo práctico</h2>
+<p>Para presentar el trabajo, demuestra las siguientes actividades:</p>
+<div class="grid">
+<div class="card">
 <h3>Dreamweaver</h3>
 <ul>
-<li>Página DEPORTE TOTAL.</li>
-<li>Página AUTOS NUEVOS.</li>
-<li>Mapa de imagen con sus zonas interactivas.</li>
-<li>Demostración de botones y textos Flash históricos, si se dispone de la versión compatible.</li>
-<li>Imagen de sustitución.</li>
-<li>Formulario y vínculos.</li>
+<li>Abrir el sitio AUTOS NUEVOS.</li>
+<li>Modificar un texto o una imagen.</li>
+<li>Guardar los cambios.</li>
 </ul>
-
+</div>
+<div class="card">
 <h3>SWiSH Max</h3>
 <ul>
-<li>Animación DEPORTE TOTAL.</li>
-<li>Animación AUTOS NUEVOS.</li>
-<li>Aplicación de efectos.</li>
-<li>Demostración de reproducción.</li>
-<li>Archivos editables SWI.</li>
-<li>Archivos exportados SWF.</li>
+<li>Abrir el proyecto .swi.</li>
+<li>Mostrar el escenario y la línea de tiempo.</li>
+<li>Reproducir la animación.</li>
 </ul>
-
+</div>
+<div class="card">
 <h3>AppServ</h3>
 <ul>
-<li>Demostración de instalación.</li>
-<li>Apache iniciado.</li>
-<li>MySQL iniciado.</li>
-<li>Proyecto alojado en la carpeta www.</li>
-<li>Acceso mediante localhost.</li>
-<li>Documentos y recursos disponibles.</li>
+<li>Mostrar Apache iniciado.</li>
+<li>Abrir AUTOS NUEVOS en localhost.</li>
+<li>Comprobar la página PHP.</li>
 </ul>
-</section>
-
-<section id="evaluacion">
-<h2>20. Evaluación final</h2>
-<p>
-Estas preguntas permiten comprobar si se comprendieron
-los procedimientos realizados.
-</p>
-
-<div class="lesson-card">
-<h3>Pregunta 1</h3>
-<p>¿Qué función cumple Dreamweaver en el proyecto?</p>
-
-<h3>Pregunta 2</h3>
-<p>¿Qué es un mapa de imagen?</p>
-
-<h3>Pregunta 3</h3>
-<p>¿Para qué se utiliza una imagen de sustitución?</p>
-
-<h3>Pregunta 4</h3>
-<p>¿Qué función cumple Add Effect en SWiSH Max?</p>
-
-<h3>Pregunta 5</h3>
-<p>¿Qué diferencia existe entre los archivos SWI y SWF?</p>
-
-<h3>Pregunta 6</h3>
-<p>¿Qué función cumple Apache dentro de AppServ?</p>
-
-<h3>Pregunta 7</h3>
-<p>¿Qué significa localhost?</p>
-
-<h3>Pregunta 8</h3>
-<p>¿Por qué es importante organizar los recursos en carpetas?</p>
 </div>
-</section>
-
-<section id="conclusion">
-<h2>21. Conclusión del proyecto</h2>
-<p>
-Mediante este trabajo práctico se aplican los
-conocimientos de tres herramientas informáticas
-orientadas al desarrollo web y multimedia.
-</p>
-<p>
-Dreamweaver permite construir y organizar las páginas,
-SWiSH Max permite elaborar las animaciones y AppServ
-permite comprender el funcionamiento de un servidor
-local para alojar los recursos.
-</p>
-<p>
-Los ejercicios DEPORTE TOTAL y AUTOS NUEVOS permiten
-demostrar la integración de textos, imágenes, documentos,
-videos, presentaciones, vínculos y animaciones dentro
-de un mismo proyecto.
-</p>
-<div class="callout">
-<strong>Meta final</strong>
-<p>
-Comprender cómo se utilizan los tres programas y
-demostrar su aplicación mediante dos proyectos
-multimedia completos.
-</p>
-</div>
-</section>
-
-<section id="fuentes">
-<h2>22. Material de consulta</h2>
+<div class="card">
+<h3>Archivos de entrega</h3>
 <ul>
-<li><a href="https://helpx.adobe.com/es/dreamweaver/desktop/linking-and-navigation/image-maps.html" target="_blank" rel="noopener">Adobe: mapas de imagen.</a></li>
-<li><a href="https://helpx.adobe.com/dreamweaver/desktop/page-content-and-assets/insert-edit-images.html" target="_blank" rel="noopener">Adobe: imágenes de sustitución.</a></li>
-<li><a href="https://helpx.adobe.com/dreamweaver/desktop/dynamic-sites-pages-and-web-forms/building-forms.html" target="_blank" rel="noopener">Adobe: formularios.</a></li>
-<li><a href="https://www.appserv.org/en/howto/" target="_blank" rel="noopener">AppServ: guía de instalación.</a></li>
-<li><a href="https://www.appserv.org/en/download/" target="_blank" rel="noopener">AppServ: descargas y componentes.</a></li>
-<li><a href="https://www.holyghostprep.org/uploaded/Activities/TunedIn/files/notes/SWiSH_Max_Tutorial.pdf" target="_blank" rel="noopener">SWiSH Max: manual ilustrado.</a></li>
-<li><a href="https://www.aulaclic.es/dreamweaver-cc/" target="_blank" rel="noopener">AulaClic: curso de Dreamweaver.</a></li>
+<li>Sitio web completo.</li>
+<li>Proyecto editable .swi.</li>
+<li>Animación exportada.</li>
+<li>Carpeta preparada para AppServ.</li>
 </ul>
+</div>
+</div>
 </section>
 
-<div class="lesson-bottom">
-<a href="appserv.html">← AppServ</a>
-<a href="../index.html">Volver al inicio →</a>
-</div>
-
-</article>
-
-<aside class="lesson-sidebar">
-<h3>Índice del proyecto</h3>
-<a href="#introduccion">1. Presentación</a>
-<a href="#funcion">2. Función de programas</a>
-<a href="#materiales">3. Materiales</a>
-<a href="#carpetas">4. Carpetas</a>
-<a href="#dreamweaver">5. Dreamweaver</a>
-<a href="#deporte">6. Deporte Total</a>
-<a href="#mapa">7. Mapa de imagen</a>
-<a href="#vinculos">8. Vínculos</a>
-<a href="#flash">9. Botones y textos Flash</a>
-<a href="#sustitucion">10. Imagen sustitución</a>
-<a href="#formularios">11. Formularios</a>
-<a href="#autos">12. Autos Nuevos</a>
-<a href="#swish">13. SWiSH Max</a>
-<a href="#videos">14. Videos</a>
-<a href="#integracion">15. Integración</a>
-<a href="#appserv">16. AppServ</a>
-<a href="#diferencias">17. Vercel y AppServ</a>
-<a href="#errores">18. Errores</a>
-<a href="#resultados">19. Resultados</a>
-<a href="#evaluacion">20. Evaluación</a>
-<a href="#conclusion">21. Conclusión</a>
-<a href="#fuentes">22. Fuentes</a>
-</aside>
-
-</div>
 </main>
 
-<footer class="footer">
-<div class="container footer-content">
-<a class="brand footer-brand" href="../index.html">
-<span class="brand-icon">G</span>
-<span>GUÍA<span class="brand-accent">WEB</span></span>
-</a>
-<p>Material educativo para aprender desarrollo web multimedia.</p>
-<span>© Guía Web Multimedia</span>
-</div>
+<footer>
+<p>GUÍA WEB MULTIMEDIA · PROYECTO AUTOS NUEVOS</p>
+<p>Material educativo para el desarrollo del trabajo práctico.</p>
+<a href="../index.html" style="color:#f2bd65">Volver a la página principal</a>
 </footer>
 
 </body>

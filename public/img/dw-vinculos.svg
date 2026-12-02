@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550">
+<rect width="1000" height="550" rx="15" fill="#eaf0f7"/>
+<rect x="30" y="30" width="940" height="490" rx="10" fill="white" stroke="#a5b3c4"/>
+<rect x="30" y="30" width="940" height="55" rx="10" fill="#263b58"/>
+<text x="60" y="67" fill="white" font-size="23" font-weight="bold">VINCULAR ARCHIVOS EN DREAMWEAVER</text>
+<rect x="65" y="115" width="390" height="350" rx="8" fill="#f3f6fa" stroke="#b7c3d2"/>
+<text x="90" y="155" fill="#263b58" font-size="22" font-weight="bold">CARPETAS</text>
+<g fill="#34465c" font-size="20">
+<text x="100" y="205">📁 AUTOS_NUEVOS</text>
+<text x="130" y="255">📁 documentos</text>
+<text x="160" y="305">ford.txt</text>
+<text x="160" y="350">subaru.pdf</text>
+<text x="130" y="405">📁 imagenes</text>
+</g>
+<rect x="495" y="115" width="435" height="350" rx="8" fill="#f3f6fa" stroke="#b7c3d2"/>
+<text x="525" y="155" fill="#263b58" font-size="22" font-weight="bold">PROPIEDADES</text>
+<text x="525" y="215" fill="#34465c" font-size="19">Texto seleccionado: FORD</text>
+<text x="525" y="265" fill="#34465c" font-size="19">Campo Vínculo:</text>
+<rect x="525" y="285" width="355" height="50" rx="5" fill="white" stroke="#8ea0b5"/>
+<text x="545" y="317" fill="#263b58" font-size="19">documentos/ford.txt</text>
+<rect x="525" y="370" width="355" height="55" rx="7" fill="#dce8f5"/>
+<text x="702" y="405" text-anchor="middle" fill="#263b58" font-size="19">Seleccionar archivo</text>
+</svg>

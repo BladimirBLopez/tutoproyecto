@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760">
+<rect width="1100" height="760" fill="#edf1f6"/>
+<rect width="1100" height="85" fill="#172b46"/>
+<text x="55" y="54" fill="white" font-size="32" font-weight="bold">AUTOS NUEVOS</text>
+<g fill="white" font-size="18">
+<text x="650" y="53">INICIO</text>
+<text x="745" y="53">MARCAS</text>
+<text x="850" y="53">VIDEOS</text>
+<text x="965" y="53">CONTACTO</text>
+</g>
+<rect x="35" y="110" width="1030" height="160" rx="12" fill="#263e5d"/>
+<text x="75" y="170" fill="white" font-size="38" font-weight="bold">ENCUENTRA TU PRÓXIMO AUTO</text>
+<text x="75" y="215" fill="#dce8f5" font-size="22">Conoce marcas, modelos y novedades del mundo automotor.</text>
+<text x="75" y="245" fill="#dce8f5" font-size="17">AUTOS NUEVOS | INFORMACIÓN Y MULTIMEDIA</text>
+<text x="45" y="320" fill="#263b58" font-size="28" font-weight="bold">NUESTRAS MARCAS</text>
+<g>
+<rect x="35" y="345" width="325" height="145" rx="10" fill="white"/>
+<rect x="385" y="345" width="325" height="145" rx="10" fill="white"/>
+<rect x="735" y="345" width="330" height="145" rx="10" fill="white"/>
+<rect x="35" y="510" width="325" height="145" rx="10" fill="white"/>
+<rect x="385" y="510" width="325" height="145" rx="10" fill="white"/>
+<rect x="735" y="510" width="330" height="145" rx="10" fill="white"/>
+</g>
+<g fill="#263b58" font-size="26" font-weight="bold" text-anchor="middle">
+<text x="197" y="455">FORD</text>
+<text x="547" y="455">TOYOTA</text>
+<text x="900" y="455">SUBARU</text>
+<text x="197" y="620">NISSAN</text>
+<text x="547" y="620">MAZDA</text>
+<text x="900" y="620">MODELOS 2030</text>
+</g>
+<g fill="#dce5ef">
+<rect x="65" y="365" width="265" height="65" rx="6"/>
+<rect x="415" y="365" width="265" height="65" rx="6"/>
+<rect x="765" y="365" width="270" height="65" rx="6"/>
+<rect x="65" y="530" width="265" height="65" rx="6"/>
+<rect x="415" y="530" width="265" height="65" rx="6"/>
+<rect x="765" y="530" width="270" height="65" rx="6"/>
+</g>
+<g stroke="#47617d" stroke-width="4" fill="none">
+<path d="M110 405 L135 380 L245 380 L275 405 L290 405 L290 420 L100 420 L100 405 Z"/>
+<path d="M460 405 L485 380 L595 380 L625 405 L640 405 L640 420 L450 420 L450 405 Z"/>
+<path d="M810 405 L835 380 L945 380 L975 405 L990 405 L990 420 L800 420 L800 405 Z"/>
+<path d="M110 570 L135 545 L245 545 L275 570 L290 570 L290 585 L100 585 L100 570 Z"/>
+<path d="M460 570 L485 545 L595 545 L625 570 L640 570 L640 585 L450 585 L450 570 Z"/>
+<path d="M810 570 L835 545 L945 545 L975 570 L990 570 L990 585 L800 585 L800 570 Z"/>
+</g>
+<rect y="685" width="1100" height="75" fill="#172b46"/>
+<text x="550" y="730" fill="white" font-size="19" text-anchor="middle">AUTOS NUEVOS | PROYECTO EDUCATIVO MULTIMEDIA</text>
+</svg>

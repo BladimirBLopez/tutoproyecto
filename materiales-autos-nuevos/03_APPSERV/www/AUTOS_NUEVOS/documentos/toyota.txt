@@ -1,0 +1,10 @@
+AUTOS NUEVOS - FICHA INFORMATIVA
+MARCA: TOYOTA
+
+Este documento acompaña el apartado Toyota de la página AUTOS NUEVOS.
+
+ACTIVIDAD:
+1. Consulta información de un modelo.
+2. Agrega una fotografía autorizada.
+3. Escribe sus principales características.
+4. Guarda la ficha.
