@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tutorial paso a paso de Adobe Dreamweaver con el proyecto AUTOS NUEVOS.">
+<title>Dreamweaver | Guía Web Multimedia</title>
+<link rel="stylesheet" href="../public/css/styles.css">
+<link rel="stylesheet" href="../public/css/tutorial.css">
+</head>
+<body>
+
+<header class="header">
+<div class="container navbar">
+<a class="brand" href="../index.html">
+<span class="brand-icon">G</span>
+<span>GUÍA<span class="brand-accent">WEB</span></span>
+</a>
+<nav class="nav-links">
+<a href="../index.html">Inicio</a>
+<a href="instalacion.html">Instalación</a>
+<a href="swish-max.html">SWiSH Max</a>
+<a href="appserv.html">AppServ</a>
+</nav>
+</div>
+</header>
+
+<div class="lesson-hero">
+<div class="container">
+<div class="breadcrumb"><a href="../index.html">Inicio</a> / Dreamweaver</div>
+<span class="eyebrow">PROGRAMA 01 · DISEÑO WEB</span>
+<h1>Adobe Dreamweaver</h1>
+<p>Prepara el sitio AUTOS NUEVOS, crea tus propios elementos y compruébalos en el navegador.</p>
+<div class="lesson-meta">
+<span>Windows</span>
+<span>3 partes</span>
+<span>Interfaz en español</span>
+</div>
+</div>
+</div>
+
+<main class="lesson-area">
+<div class="container">
+<div class="lesson-layout">
+<article class="lesson-content">
+
+<section id="preparar">
+<h2>Parte 1. Preparar el sitio</h2>
+<p>Haz estos tres pasos en orden. No sigas al siguiente hasta ver lo que dice "Debes ver".</p>
+
+<h3>Paso 1. Descomprimir los materiales</h3>
+<ol>
+<li>Busca el archivo <strong>AUTOS_NUEVOS_MATERIALES.zip</strong>.</li>
+<li>Haz clic derecho y elige <strong>Extraer todo</strong>.</li>
+<li>Abre la carpeta que se creó.</li>
+</ol>
+<div class="callout">
+<strong>Debes ver</strong>
+<p>Cuatro carpetas: 01_DREAMWEAVER, 02_SWISH_MAX, 03_APPSERV y 04_RECURSOS.</p>
+</div>
+
+<h3>Paso 2. Crear el sitio en Dreamweaver</h3>
+<figure class="tutorial-figure">
+<img src="../public/img/capturas/dw-espacio-trabajo.png" alt="Espacio de trabajo de Adobe Dreamweaver">
+<figcaption>Dreamweaver: área de trabajo y paneles.</figcaption>
+</figure>
+<ol>
+<li>Abre Dreamweaver.</li>
+<li>Selecciona <strong>Sitio → Nuevo sitio</strong>.</li>
+<li>En <strong>Nombre del sitio</strong> escribe <code>AUTOS NUEVOS</code>.</li>
+<li>En <strong>Carpeta del sitio local</strong> pulsa el icono de carpeta.</li>
+<li>Elige <code>01_DREAMWEAVER/AUTOS_NUEVOS</code> y pulsa <strong>Guardar</strong>.</li>
+</ol>
+<div class="callout">
+<strong>Debes ver</strong>
+<p>En el panel <strong>Archivos</strong>: las carpetas css, documentos, imagenes, videos y el archivo index.html. Si no ves el panel, abre el menú <strong>Ventana → Archivos</strong>.</p>
+</div>
+
+<h3>Paso 3. Crear tu página de práctica</h3>
+<ol>
+<li>Selecciona <strong>Archivo → Nuevo</strong> y elige <strong>HTML</strong>.</li>
+<li>Guárdala con Ctrl + S como <code>practica.html</code>, dentro de la carpeta AUTOS_NUEVOS.</li>
+<li>Cambia a la <strong>Vista de código</strong>.</li>
+<li>Entre las etiquetas <code>&lt;head&gt;</code> y <code>&lt;/head&gt;</code> pega esta línea:</li>
+</ol>
+<div class="code-block"><code>&lt;link rel="stylesheet" href="css/styles.css"&gt;</code></div>
+<ol start="5">
+<li>Vuelve a la <strong>Vista de diseño</strong> y guarda.</li>
+</ol>
+<div class="callout">
+<strong>Debes ver</strong>
+<p><code>practica.html</code> en el panel Archivos. En las siguientes prácticas trabajarás en esta página.</p>
+</div>
+</section>
+
+<section id="practicas">
+<h2>Parte 2. Cinco prácticas</h2>
+<p>Haz cada práctica en <code>practica.html</code>. Después de cada una, guarda con Ctrl + S y pulsa F12 para comprobarla.</p>
+
+<h3>Práctica 1. Mapa de imagen</h3>
+<p>Una sola imagen con varias zonas que llevan a distintos archivos.</p>
+<figure class="tutorial-figure">
+<img src="../public/img/dw-mapa-es.svg" alt="Mapa de imagen en Dreamweaver">
+<figcaption>Referencia del mapa interactivo.</figcaption>
+</figure>
+<ol>
+<li>Estando en la <strong>Vista de diseño</strong>, selecciona <strong>Insertar → Imagen</strong> y elige <code>imagenes/marcas-autos.jpg</code>.</li>
+<li>Haz clic sobre la imagen para seleccionarla.</li>
+<li>En el panel <strong>Propiedades</strong>, escribe <code>marcasmap</code> en el campo <strong>Mapa</strong>.</li>
+<li>Elige la herramienta de <strong>rectángulo</strong> y dibuja una zona sobre el primer recuadro.</li>
+<li>Con la zona seleccionada, completa <strong>Vínculo</strong> y <strong>Alt</strong>.</li>
+<li>Repite para los otros cinco recuadros.</li>
+</ol>
+<div class="lesson-table-wrap">
+<table class="lesson-table">
+<thead><tr><th>Zona</th><th>Vínculo</th><th>Alt</th></tr></thead>
+<tbody>
+<tr><td>Arriba izquierda</td><td>documentos/ford.txt</td><td>Ford</td></tr>
+<tr><td>Arriba centro</td><td>imagenes/toyota.jpg</td><td>Toyota</td></tr>
+<tr><td>Arriba derecha</td><td>documentos/subaru.pdf</td><td>Subaru</td></tr>
+<tr><td>Abajo izquierda</td><td>#nissan-videos</td><td>Nissan</td></tr>
+<tr><td>Abajo centro</td><td>documentos/mazda.pptx</td><td>Mazda</td></tr>
+<tr><td>Abajo derecha</td><td>imagenes/modelos-2030.jpg</td><td>Modelos 2030</td></tr>
+</tbody>
+</table>
+</div>
+<div class="callout">
+<strong>Debes ver</strong>
+<p>Al pulsar F12 y hacer clic en cada zona, se abre su archivo.</p>
+</div>
+
+<h3>Práctica 2. Botón</h3>
+<ol>
+<li>Escribe el texto <strong>Volver al inicio</strong> y selecciónalo.</li>
+<li>En Propiedades escribe <code>index.html</code> en <strong>Vínculo</strong>.</li>
+<li>Cambia a la <strong>Vista de código</strong>. Busca <code>&lt;a href="index.html"&gt;</code>.</li>
+<li>Agrega la clase para que quede así:</li>
+</ol>
+<div class="code-block"><code>&lt;a class="button button-dark" href="index.html"&gt;Volver al inicio&lt;/a&gt;</code></div>
+<div class="callout">
+<strong>Debes ver</strong>
+<p>Un botón oscuro. Al pulsarlo, vuelves a la página principal.</p>
+</div>
+<div class="callout warning">
+<strong>Sobre Flash</strong>
+<p>Los botones Flash y el texto Flash existían en versiones antiguas de Dreamweaver. Si tu versión no los muestra en el menú Insertar, usa los botones y el texto con formato de estas prácticas.</p>
+</div>
+
+<h3>Práctica 3. Texto con formato</h3>
+<ol>
+<li>Escribe <code>AUTOS NUEVOS</code> al inicio de la página.</li>
+<li>Selecciónalo y, en Propiedades, elige el formato <strong>Encabezado 1</strong>.</li>
+<li>Debajo escribe una frase de presentación.</li>
+</ol>
+<div class="callout">
+<strong>Debes ver</strong>
+<p>El título grande, con la frase de presentación debajo.</p>
+</div>
+
+<h3>Práctica 4. Imagen de sustitución (Toyota)</h3>
+<p>Una imagen que cambia cuando pasas el puntero.</p>
+<figure class="tutorial-figure">
+<img src="../public/img/dw-sustitucion-es.svg" alt="Imagen de sustitución en Dreamweaver">
+<figcaption>Referencia del efecto de sustitución.</figcaption>
+</figure>
+<ol>
+<li>Cambia a la <strong>Vista de código</strong> y coloca el cursor dentro del <code>&lt;body&gt;</code>.</li>
+<li>Pega este código:</li>
+</ol>
+<div class="code-block"><code>&lt;a class="rollover" href="imagenes/toyota.jpg"&gt;&lt;img src="imagenes/toyota.jpg" alt="Ilustración Toyota"&gt;&lt;img class="hover-image" src="imagenes/toyota-hover.jpg" alt=""&gt;&lt;/a&gt;</code></div>
+<ol start="3">
+<li>Vuelve a la Vista de diseño y guarda.</li>
+</ol>
+<div class="callout">
+<strong>Debes ver</strong>
+<p>En el navegador, al pasar el puntero sobre la imagen de Toyota, cambia por la segunda imagen.</p>
+</div>
+
+<h3>Práctica 5. Formulario</h3>
+<figure class="tutorial-figure">
+<img src="../public/img/dw-formulario-es.svg" alt="Formulario en Dreamweaver">
+<figcaption>Referencia del formulario.</figcaption>
+</figure>
+<ol>
+<li>Selecciona <strong>Insertar → Formulario → Formulario</strong>.</li>
+<li>Dentro del formulario inserta un <strong>Campo de texto</strong> con la etiqueta <code>Nombre de ejemplo</code>.</li>
+<li>Inserta una <strong>Lista/Menú</strong> con la etiqueta <code>Marca</code> y las opciones Ford, Toyota, Subaru, Nissan, Mazda y Modelos 2030.</li>
+<li>Inserta un <strong>Botón</strong> con el texto <code>Comprobar</code>.</li>
+<li>Deja el campo <strong>Acción</strong> vacío en Propiedades.</li>
+</ol>
+<div class="callout">
+<strong>Debes ver</strong>
+<p>Un formulario con nombre, marca y botón. Es de demostración: no envía ni guarda datos.</p>
+</div>
+</section>
+
+
+<section id="comprobar">
+<h2>Parte 3. Guardar y comprobar</h2>
+<div class="callout">
+<strong>Lista de comprobación</strong>
+<p>Mapa funcionando · botón que vuelve al inicio · título con formato · Toyota cambia al pasar el puntero · formulario completo · TXT, PDF, PowerPoint y videos abren bien.</p>
+</div>
+<div class="lesson-card">
+<h3>Ayuda oficial de Adobe</h3>
+<ul>
+<li><a href="https://helpx.adobe.com/es/dreamweaver/desktop/linking-and-navigation/image-maps.html" target="_blank" rel="noopener">Crear mapas de imagen</a></li>
+<li><a href="https://helpx.adobe.com/es/dreamweaver/desktop/dynamic-sites-pages-and-web-forms/building-forms.html" target="_blank" rel="noopener">Crear formularios</a></li>
+<li><a href="https://helpx.adobe.com/es/dreamweaver/desktop/linking-and-navigation/linking.html" target="_blank" rel="noopener">Crear vínculos</a></li>
+</ul>
+</div>
+</section>
+
+<div class="lesson-bottom">
+<a href="instalacion.html">← Instalación</a>
+<a href="swish-max.html">Continuar con SWiSH Max →</a>
+</div>
+
+</article>
+
+<aside class="lesson-sidebar">
+<h3>Contenido</h3>
+<a href="#preparar">1. Preparar el sitio</a>
+<a href="#practicas">2. Cinco prácticas</a>
+<a href="#comprobar">3. Guardar y comprobar</a>
+<a href="instalacion.html">Instalación de programas</a>
+</aside>
+
+</div>
+</div>
+</main>
+
+<footer class="footer">
+<div class="container footer-content">
+<a class="brand footer-brand" href="../index.html">
+<span class="brand-icon">G</span>
+<span>GUÍA<span class="brand-accent">WEB</span></span>
+</a>
+<p>Guía Web Multimedia · Proyecto AUTOS NUEVOS</p>
+<span>© Guía Web Multimedia</span>
+</div>
+</footer>
+
+</body>
+</html>
