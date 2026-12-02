@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tutorial práctico de SWiSH Max con AUTOS NUEVOS.">
+<title>SWiSH Max | Guía Web</title>
+<link rel="stylesheet" href="../public/css/styles.css">
+<link rel="stylesheet" href="../public/css/tutorial.css">
+</head>
+<body>
+
+<header class="header">
+<div class="container navbar">
+<a class="brand" href="../index.html">
+<span class="brand-icon">G</span>
+<span>GUÍA<span class="brand-accent">WEB</span></span>
+</a>
+<nav class="nav-links">
+<a href="../index.html">Inicio</a>
+<a href="instalacion.html">Instalación</a>
+<a href="dreamweaver.html">Dreamweaver</a>
+<a href="appserv.html">AppServ</a>
+</nav>
+</div>
+</header>
+
+<div class="lesson-hero">
+<div class="container">
+<div class="breadcrumb"><a href="../index.html">Inicio</a> / SWiSH Max</div>
+<span class="eyebrow">PROGRAMA 02</span>
+<h1>SWiSH Max</h1>
+<p>Aprende a crear y exportar la animación del proyecto AUTOS NUEVOS.</p>
+<div class="lesson-meta">
+<span>SWiSH Max 4</span>
+<span>3 pasos</span>
+<span>Animación multimedia</span>
+</div>
+</div>
+</div>
+
+<main class="lesson-area">
+<div class="container">
+<div class="lesson-layout">
+<article class="lesson-content">
+
+<section id="nuevo">
+<h2>1. Crear y configurar la película</h2>
+
+<figure class="tutorial-figure">
+<img src="../public/img/capturas/swish-interfaz.jpg"
+alt="Captura de la interfaz original de SWiSH Max">
+<figcaption>Interfaz de referencia de SWiSH Max: escenario, herramientas, paneles y línea de tiempo.</figcaption>
+</figure>
+<p>Identifica el escenario central, el panel de objetos y la línea de tiempo inferior. Desde allí puedes seleccionar los elementos y controlar la duración de sus efectos.</p>
+
+
+<p>Primero prepara el espacio donde desarrollarás la animación.</p>
+
+<figure class="tutorial-figure">
+<img src="../public/img/swish-configurar-es.svg" alt="Esquema del espacio de trabajo de SWiSH Max">
+<figcaption>Ilustración explicativa del escenario y sus dimensiones.</figcaption>
+</figure>
+
+<ol>
+<li>Abre SWiSH Max desde tu computadora.</li>
+<li>Selecciona <strong>Archivo → Nuevo</strong> (File → New).</li>
+<li>Localiza el panel Película (Movie).</li>
+<li>En Ancho (Width) escribe <strong>800</strong>.</li>
+<li>En Alto (Height) escribe <strong>400</strong>.</li>
+<li>Presiona Enter para aplicar las dimensiones.</li>
+</ol>
+
+<div class="callout">
+<strong>Resultado</strong>
+<p>La película tendrá un escenario de 800 × 400 píxeles.</p>
+</div>
+</section>
+
+<section id="animar">
+<h2>2. Importar recursos y crear la animación</h2>
+<p>Ahora utilizarás los materiales preparados para AUTOS NUEVOS.</p>
+
+<figure class="tutorial-figure">
+<img src="../public/img/swish-importar-es.svg" alt="Esquema de importación de fotogramas">
+<figcaption>Ilustración del proceso de importación de fotogramas.</figcaption>
+</figure>
+
+<ol>
+<li>Descomprime el paquete de materiales del proyecto.</li>
+<li>Abre la carpeta <strong>02_SWISH_MAX/recursos</strong>.</li>
+<li>En SWiSH Max selecciona <strong>Archivo → Importar al escenario</strong> (File → Import to Stage).</li>
+<li>Busca el archivo <strong>autos-nuevos-base.gif</strong>.</li>
+<li>Si aparece la ventana Import Frames, selecciona todos los fotogramas.</li>
+<li>Activa la opción <strong>Sprite</strong> para agrupar la animación.</li>
+<li>Presiona Importar.</li>
+<li>Selecciona <strong>Insertar → Texto</strong> (Insert → Text).</li>
+<li>Escribe <strong>AUTOS NUEVOS</strong> y coloca el texto en el escenario.</li>
+<li>Selecciona el texto en la línea de tiempo.</li>
+<li>Abre <strong>Add Effect → Fade In</strong> para aplicar el efecto de entrada gradual.</li>
+<li>Presiona Play Movie para reproducir la animación.</li>
+</ol>
+
+<div class="callout">
+<strong>Otra posibilidad</strong>
+<p>También puedes importar fondo.jpg y auto.png como objetos separados para modificar la composición.</p>
+</div>
+</section>
+
+<section id="guardar">
+<h2>3. Guardar y exportar la animación</h2>
+
+<figure class="tutorial-figure">
+<img src="../public/img/capturas/swish-exportar.jpg"
+alt="Captura del panel de exportación de SWiSH Max">
+<figcaption>Captura de referencia del proceso de exportación a SWF.</figcaption>
+</figure>
+<p>En SWiSH Max 4 selecciona <strong>Archivo → Exportar → SWF</strong>. También puedes utilizar el acceso directo Ctrl + E. En la ventana de exportación comprueba el formato y pulsa Exportar a SWF.</p>
+<p>Guarda el resultado como <strong>autos-nuevos.swf</strong> dentro de AUTOS_NUEVOS/animaciones.</p>
+<p><a href="https://citadel.sjfc.edu/faculty/jbarthelmes/csci150/docs/SwishMax/SwishMaxTutorial.pdf"
+target="_blank" rel="noopener">Consultar tutorial de exportación de SWiSH Max</a>.</p>
+
+
+
+<figure class="tutorial-figure">
+<img src="../public/img/swish-exportar-es.svg" alt="Esquema de guardado y exportación">
+<figcaption>Diferencia entre el proyecto editable y el archivo exportado.</figcaption>
+</figure>
+
+<ol>
+<li>Selecciona <strong>Archivo → Guardar como</strong> (File → Save As).</li>
+<li>Escribe <strong>autos-nuevos.swi</strong>.</li>
+<li>Guarda el archivo dentro de la carpeta <strong>02_SWISH_MAX</strong>.</li>
+<li>Selecciona <strong>Archivo → Exportar → SWF</strong> (File → Export → SWF).</li>
+<li>Escribe <strong>autos-nuevos.swf</strong>.</li>
+<li>Guarda el archivo exportado en la carpeta animaciones del proyecto AUTOS NUEVOS.</li>
+</ol>
+
+<div class="code-block">AUTOS_NUEVOS/animaciones/autos-nuevos.swf</div>
+
+<div class="callout warning">
+<strong>Importante</strong>
+<p>SWF es un formato antiguo de Flash y no tiene soporte nativo en los navegadores modernos. Conserva el MP4 de referencia para reproducir la animación en la página web.</p>
+</div>
+
+<div class="video-tutorial">
+<h3>Video demostrativo</h3>
+<div class="video-frame">
+<iframe src="https://www.youtube-nocookie.com/embed/Fc_W5C1Oxs8" title="Tutorial SWiSH Max" loading="lazy" allowfullscreen></iframe>
+</div>
+<a class="resource-link" href="https://www.youtube.com/watch?v=Fc_W5C1Oxs8" target="_blank" rel="noopener">Ver video en YouTube →</a>
+</div>
+
+<div class="callout">
+<strong>Resultado final</strong>
+<p>Obtendrás un proyecto editable .swi y una animación exportada .swf.</p>
+</div>
+</section>
+
+<div class="lesson-bottom">
+<a href="dreamweaver.html">← Dreamweaver</a>
+<a href="appserv.html">Continuar con AppServ →</a>
+</div>
+
+</article>
+
+<aside class="lesson-sidebar">
+<h3>Contenido</h3>
+<a href="#nuevo">1. Configurar película</a>
+<a href="#animar">2. Crear animación</a>
+<a href="#guardar">3. Guardar y exportar</a>
+<a href="instalacion.html">Instalación de programas</a>
+</aside>
+
+</div>
+</div>
+</main>
+
+<footer class="footer">
+<div class="container footer-content">
+<a class="brand footer-brand" href="../index.html">
+<span class="brand-icon">G</span>
+<span>GUÍA<span class="brand-accent">WEB</span></span>
+</a>
+<p>Guía Web Multimedia · Proyecto AUTOS NUEVOS</p>
+<span>© Guía Web Multimedia</span>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proyecto AUTOS NUEVOS | Guía práctica</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;color:#29384a;line-height:1.65}
+.container{width:min(1050px,92%);margin:auto}
+header{background:#142b45;color:white;padding:18px 0}
+nav{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+nav strong{font-size:22px}
+nav a{color:white;text-decoration:none;margin-left:15px;font-size:14px}
+.hero{background:linear-gradient(120deg,#142b45,#315b7e);color:white;padding:65px 0}
+.hero h1{font-size:clamp(35px,6vw,55px);line-height:1.1;margin:10px 0}
+.hero p{max-width:650px;color:#e1eaf3}
+.button{display:inline-block;background:#e5a642;color:#172b42;padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:bold;margin-top:12px}
+section{padding:45px 0;border-bottom:1px solid #e5e9ee}
+h2{font-size:29px;color:#142b45;margin:5px 0 15px}
+h3{color:#244b70;margin-bottom:8px}
+p{margin-top:7px}
+.eyebrow{color:#ad782b;font-size:12px;font-weight:bold;letter-spacing:2px}
+.notice{padding:17px;background:#fff5df;border-left:4px solid #e5a642;border-radius:5px;margin:20px 0}
+.steps{padding-left:23px}
+.steps li{padding:5px 0}
+.visual{width:100%;max-width:750px;display:block;margin:22px auto;border-radius:9px}
+.video{position:relative;width:100%;aspect-ratio:16/9;margin:18px 0}
+.video iframe{width:100%;height:100%;border:0;border-radius:8px}
+.path{background:#edf2f7;padding:12px;border-radius:5px;overflow-wrap:anywhere;font-family:monospace}
+.result{background:#edf7f0;padding:15px;border-left:4px solid #39965c;margin-top:18px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{padding:20px;border:1px solid #e1e7ee;border-radius:9px}
+footer{background:#142b45;color:white;text-align:center;padding:25px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}nav a{margin-left:0}nav{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container">
+<nav>
+<strong>GUÍA WEB MULTIMEDIA</strong>
+<div>
+<a href="../index.html">Inicio</a>
+<a href="#dreamweaver">Dreamweaver</a>
+<a href="#swish">SWiSH Max</a>
+<a href="#appserv">AppServ</a>
+</div>
+</nav>
+</div>
+</header>
+
+<div class="hero">
+<div class="container">
+<span class="eyebrow" style="color:#f2bd65">TRABAJO PRÁCTICO</span>
+<h1>Proyecto AUTOS NUEVOS</h1>
+<p>Aprende a utilizar Dreamweaver, SWiSH Max y AppServ trabajando con un proyecto que ya está preparado. Descarga los materiales, abre los archivos, realiza modificaciones y demuestra su funcionamiento.</p>
+<a class="button" href="../public/recursos/AUTOS_NUEVOS_MATERIALES.zip" download>Descargar todos los materiales</a>
+</div>
+</div>
+
+<main class="container">
+
+<section id="materiales">
+<span class="eyebrow">ANTES DE COMENZAR</span>
+<h2>1. Preparar los materiales</h2>
+<p>Descarga el paquete y descomprímelo en tu computadora con Windows 10.</p>
+<ol class="steps">
+<li>Descarga el archivo AUTOS_NUEVOS_MATERIALES.zip.</li>
+<li>Haz clic derecho sobre el archivo.</li>
+<li>Selecciona Extraer todo.</li>
+<li>Abre la carpeta materiales-autos-nuevos.</li>
+<li>Conserva todas las carpetas y archivos en su ubicación.</li>
+</ol>
+<img class="visual" src="../public/img/autos-nuevos-resultado.svg" alt="Vista de referencia del proyecto AUTOS NUEVOS">
+<div class="notice">
+<strong>Importante:</strong> los instaladores de los programas se obtienen por separado desde fuentes autorizadas. El paquete contiene los materiales del proyecto, no instaladores ni licencias.
+</div>
+</section>
+
+<section id="dreamweaver">
+<span class="eyebrow">PRIMER PROGRAMA</span>
+<h2>2. Trabajar con Dreamweaver</h2>
+<img class="visual" src="../public/img/dreamweaver-guia.svg" alt="Guía visual de Dreamweaver">
+
+<h3>A. Instalar y abrir</h3>
+<ol class="steps">
+<li>Instala Dreamweaver siguiendo las indicaciones del instalador.</li>
+<li>Abre el programa.</li>
+<li>Descomprime los materiales del proyecto.</li>
+</ol>
+
+<h3>B. Abrir el proyecto preparado</h3>
+<ol class="steps">
+<li>En Dreamweaver selecciona Sitio.</li>
+<li>Haz clic en Nuevo sitio.</li>
+<li>Escribe AUTOS NUEVOS como nombre.</li>
+<li>En Carpeta local selecciona la carpeta AUTOS_NUEVOS ubicada dentro de 01_DREAMWEAVER.</li>
+<li>Presiona Guardar.</li>
+<li>En el panel Archivos localiza y abre index.html.</li>
+</ol>
+<img class="visual" src="../public/img/dw-sitio.svg" alt="Configuración de un sitio en Dreamweaver">
+
+<h3>C. Modificar y guardar</h3>
+<ol class="steps">
+<li>Abre index.html.</li>
+<li>Modifica el título o la descripción de una marca.</li>
+<li>Selecciona una imagen y comprueba sus propiedades.</li>
+<li>Revisa los enlaces a documentos y videos.</li>
+<li>Presiona Ctrl + S para guardar.</li>
+<li>Abre la vista previa en el navegador para comprobar el resultado.</li>
+</ol>
+
+<h3>D. Incorporar la animación de SWiSH Max</h3>
+<ol class="steps">
+<li>Exporta tu animación desde SWiSH Max en formato GIF.</li>
+<li>Guárdala en la carpeta animaciones del proyecto.</li>
+<li>En Dreamweaver abre index.html.</li>
+<li>Selecciona Insertar → Imagen.</li>
+<li>Busca el archivo autos-nuevos.gif y selecciónalo.</li>
+<li>Guarda los cambios y comprueba la animación en el navegador.</li>
+</ol>
+<div class="path">AUTOS_NUEVOS/animaciones/autos-nuevos.gif</div>
+
+<h3>Video demostrativo</h3>
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/3wkxUaoNFyw" title="Demostración Dreamweaver" loading="lazy" allowfullscreen></iframe>
+</div>
+<p>Si no puedes reproducirlo, <a href="https://www.youtube.com/watch?v=3wkxUaoNFyw" target="_blank" rel="noopener">abre el video en YouTube</a>.</p>
+
+<div class="result"><strong>Resultado:</strong> tendrás abierto el sitio AUTOS NUEVOS y podrás modificar sus elementos desde Dreamweaver.</div>
+</section>
+
+<section id="swish">
+<span class="eyebrow">SEGUNDO PROGRAMA</span>
+<h2>3. Trabajar con SWiSH Max</h2>
+<img class="visual" src="../public/img/swish-guia.svg" alt="Guía visual de SWiSH Max">
+<img class="visual" src="../public/img/swish-timeline.svg" alt="Ejemplo de línea de tiempo">
+
+<h3>A. Instalar y preparar</h3>
+<ol class="steps">
+<li>Instala SWiSH Max en Windows.</li>
+<li>Abre el programa.</li>
+<li>Entra en la carpeta 02_SWISH_MAX/recursos.</li>
+<li>Identifica autos-nuevos-base.gif, fondo.jpg y auto.png.</li>
+</ol>
+
+<h3>B. Crear la animación</h3>
+<ol class="steps">
+<li>Selecciona Archivo → Nuevo.</li>
+<li>Prepara el escenario.</li>
+<li>Importa fondo.jpg como fondo de la animación.</li>
+<li>Importa auto.png como objeto.</li>
+<li>Agrega el texto AUTOS NUEVOS.</li>
+<li>Selecciona el automóvil y utiliza la línea de tiempo para crear un movimiento.</li>
+<li>Selecciona el texto y aplica un efecto de entrada.</li>
+<li>Reproduce la vista previa para comprobar la animación.</li>
+</ol>
+
+<h3>C. Guardar y exportar</h3>
+<ol class="steps">
+<li>Selecciona Archivo → Guardar como.</li>
+<li>Escribe AUTOS_NUEVOS.swi.</li>
+<li>Guarda el archivo dentro de 02_SWISH_MAX.</li>
+<li>Exporta una copia animada en formato GIF.</li>
+<li>Guarda el GIF en la carpeta animaciones del sitio Dreamweaver.</li>
+</ol>
+<div class="path">02_SWISH_MAX/AUTOS_NUEVOS.swi</div>
+<div class="notice">El archivo autos-nuevos-base.gif es un material de referencia. El estudiante debe guardar su propio proyecto editable .swi desde SWiSH Max. Los nombres de algunos comandos pueden variar según la versión.</div>
+
+<h3>Video demostrativo</h3>
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/Fc_W5C1Oxs8" title="Demostración SWiSH Max" loading="lazy" allowfullscreen></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=Fc_W5C1Oxs8" target="_blank" rel="noopener">Abrir video en YouTube</a>.</p>
+
+<div class="result"><strong>Resultado:</strong> tendrás una animación propia, un archivo editable .swi y una versión GIF para incorporar al sitio.</div>
+</section>
+
+<section id="appserv">
+<span class="eyebrow">TERCER PROGRAMA</span>
+<h2>4. Trabajar con AppServ</h2>
+<img class="visual" src="../public/img/appserv-guia.svg" alt="Guía visual de AppServ">
+<img class="visual" src="../public/img/appserv-instalacion.svg" alt="Instalación de AppServ">
+
+<h3>A. Instalar AppServ</h3>
+<ol class="steps">
+<li>Ejecuta el instalador de AppServ.</li>
+<li>Acepta la licencia.</li>
+<li>Continúa con las opciones de instalación.</li>
+<li>Finaliza el procedimiento.</li>
+<li>Inicia el servicio Apache.</li>
+</ol>
+
+<h3>B. Copiar el proyecto</h3>
+<ol class="steps">
+<li>Abre la carpeta 03_APPSERV/www del paquete.</li>
+<li>Copia la carpeta AUTOS_NUEVOS.</li>
+<li>Abre C:\AppServ\www\ en Windows.</li>
+<li>Pega allí la carpeta del proyecto.</li>
+</ol>
+<div class="path">C:\AppServ\www\AUTOS_NUEVOS\</div>
+
+<h3>C. Comprobar el funcionamiento</h3>
+<ol class="steps">
+<li>Abre el navegador.</li>
+<li>Escribe http://localhost/AUTOS_NUEVOS/.</li>
+<li>Comprueba que aparezca la página.</li>
+<li>Abre http://localhost/AUTOS_NUEVOS/comprobar.php.</li>
+<li>Verifica que aparezca el mensaje de funcionamiento de PHP.</li>
+</ol>
+<div class="notice">Si AppServ se instaló en otra ubicación, utiliza la carpeta www correspondiente. No necesitas crear una base de datos para este proyecto.</div>
+
+<h3>Video demostrativo</h3>
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/horipaUjUTk" title="Demostración AppServ" loading="lazy" allowfullscreen></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=horipaUjUTk" target="_blank" rel="noopener">Abrir video en YouTube</a>.</p>
+
+<div class="result"><strong>Resultado:</strong> el proyecto AUTOS NUEVOS estará disponible desde el servidor local mediante localhost.</div>
+</section>
+
+<section id="presentacion">
+<span class="eyebrow">ENTREGA FINAL</span>
+<h2>5. Demostrar el trabajo práctico</h2>
+<p>Para presentar el trabajo, demuestra las siguientes actividades:</p>
+<div class="grid">
+<div class="card">
+<h3>Dreamweaver</h3>
+<ul>
+<li>Abrir el sitio AUTOS NUEVOS.</li>
+<li>Modificar un texto o una imagen.</li>
+<li>Guardar los cambios.</li>
+</ul>
+</div>
+<div class="card">
+<h3>SWiSH Max</h3>
+<ul>
+<li>Abrir el proyecto .swi.</li>
+<li>Mostrar el escenario y la línea de tiempo.</li>
+<li>Reproducir la animación.</li>
+</ul>
+</div>
+<div class="card">
+<h3>AppServ</h3>
+<ul>
+<li>Mostrar Apache iniciado.</li>
+<li>Abrir AUTOS NUEVOS en localhost.</li>
+<li>Comprobar la página PHP.</li>
+</ul>
+</div>
+<div class="card">
+<h3>Archivos de entrega</h3>
+<ul>
+<li>Sitio web completo.</li>
+<li>Proyecto editable .swi.</li>
+<li>Animación exportada.</li>
+<li>Carpeta preparada para AppServ.</li>
+</ul>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>GUÍA WEB MULTIMEDIA · PROYECTO AUTOS NUEVOS</p>
+<p>Material educativo para el desarrollo del trabajo práctico.</p>
+<a href="../index.html" style="color:#f2bd65">Volver a la página principal</a>
+</footer>
+
+</body>
+</html>

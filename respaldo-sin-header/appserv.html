@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tutorial práctico de AppServ con el proyecto AUTOS NUEVOS.">
+<title>AppServ | Guía Web</title>
+<link rel="stylesheet" href="../public/css/styles.css">
+<link rel="stylesheet" href="../public/css/tutorial.css">
+</head>
+<body>
+
+<header class="header">
+<div class="container navbar">
+<a class="brand" href="../index.html">
+<span class="brand-icon">G</span>
+<span>GUÍA<span class="brand-accent">WEB</span></span>
+</a>
+<nav class="nav-links">
+<a href="../index.html">Inicio</a>
+<a href="instalacion.html">Instalación</a>
+<a href="dreamweaver.html">Dreamweaver</a>
+<a href="swish-max.html">SWiSH Max</a>
+</nav>
+</div>
+</header>
+
+<div class="lesson-hero">
+<div class="container">
+<div class="breadcrumb"><a href="../index.html">Inicio</a> / AppServ</div>
+<span class="eyebrow">PROGRAMA 03</span>
+<h1>AppServ</h1>
+<p>Con AppServ instalado, inicia Apache, coloca AUTOS NUEVOS en el servidor y ejecuta tu página web.</p>
+<div class="lesson-meta">
+<span>Windows</span>
+<span>3 pasos</span>
+<span>Servidor local</span>
+</div>
+</div>
+</div>
+
+<main class="lesson-area">
+<div class="container">
+<div class="lesson-layout">
+<article class="lesson-content">
+
+<section id="apache">
+<h2>1. Iniciar y comprobar el servicio Apache</h2>
+<p>Apache es el servidor que permite visualizar AUTOS NUEVOS desde el navegador de tu computadora.</p>
+
+<figure class="tutorial-figure">
+<img src="../public/img/appserv-apache-es.svg" alt="Ventana ilustrativa de Servicios de Windows con Apache en ejecución">
+<figcaption>Ejemplo de Apache activo en los servicios de Windows.</figcaption>
+</figure>
+
+<ol>
+<li>En Windows presiona las teclas <strong>Windows + R</strong>.</li>
+<li>En la ventana Ejecutar escribe <strong>services.msc</strong>.</li>
+<li>Presiona Enter para abrir Servicios de Windows.</li>
+<li>Busca el servicio <strong>Apache</strong>. Puede aparecer como Apache2.4 o con otro nombre según la versión instalada.</li>
+<li>Observa la columna Estado.</li>
+<li>Si aparece <strong>En ejecución</strong>, el servidor ya está activo.</li>
+<li>Si está detenido, haz clic derecho sobre Apache y selecciona <strong>Iniciar</strong>.</li>
+</ol>
+
+<div class="callout">
+<strong>Primera comprobación</strong>
+<p>Abre el navegador y escribe <strong>http://localhost/</strong>. Si el servidor responde, Apache está funcionando.</p>
+</div>
+</section>
+
+<section id="copiar">
+<h2>2. Copiar el proyecto AUTOS NUEVOS al servidor</h2>
+<p>Ahora colocarás la carpeta del proyecto en el directorio que utiliza AppServ para publicar páginas web localmente.</p>
+
+<figure class="tutorial-figure">
+<img src="../public/img/appserv-copiar-es.svg" alt="Proceso de copiar AUTOS NUEVOS a la carpeta www de AppServ">
+<figcaption>Ubica la carpeta del proyecto y cópiala al directorio www.</figcaption>
+</figure>
+
+<ol>
+<li>Localiza el archivo <strong>AUTOS_NUEVOS_MATERIALES.zip</strong>.</li>
+<li>Descomprime el archivo completo.</li>
+<li>Abre la carpeta <strong>materiales-autos-nuevos</strong>.</li>
+<li>Entra en <strong>03_APPSERV</strong>.</li>
+<li>Abre la carpeta <strong>www</strong>.</li>
+<li>Selecciona la carpeta <strong>AUTOS_NUEVOS</strong> y cópiala.</li>
+<li>Abre el Explorador de archivos de Windows.</li>
+<li>Ingresa a <strong>C:\AppServ\www\</strong>.</li>
+<li>Pega allí la carpeta AUTOS_NUEVOS.</li>
+</ol>
+
+<div class="code-block">C:\AppServ\www\AUTOS_NUEVOS\</div>
+
+<div class="callout">
+<strong>Comprueba la ubicación</strong>
+<p>Dentro de AUTOS_NUEVOS debe encontrarse el archivo index.html, además de las carpetas css, js, imagenes, documentos, videos y animaciones.</p>
+</div>
+</section>
+
+<section id="ejecutar">
+<h2>3. Ejecutar y comprobar el proyecto en el navegador</h2>
+<p>Con Apache activo y los archivos en su ubicación correcta, ya puedes visualizar la página web.</p>
+
+<figure class="tutorial-figure">
+<img src="../public/img/appserv-localhost-es.svg" alt="Ejemplo de AUTOS NUEVOS funcionando en localhost">
+<figcaption>Vista ilustrativa de la página AUTOS NUEVOS ejecutada localmente.</figcaption>
+</figure>
+
+<h3>A. Abrir el proyecto</h3>
+<ol>
+<li>Abre Google Chrome o cualquier navegador.</li>
+<li>Haz clic en la barra de direcciones.</li>
+<li>Escribe la siguiente dirección:</li>
+</ol>
+
+<div class="code-block">http://localhost/AUTOS_NUEVOS/</div>
+
+<ol start="4">
+<li>Presiona Enter.</li>
+<li>Comprueba que aparezca la página principal AUTOS NUEVOS.</li>
+<li>Prueba los menús, imágenes, documentos y videos.</li>
+</ol>
+
+<h3>B. Comprobar PHP</h3>
+<ol>
+<li>Abre una nueva pestaña del navegador.</li>
+<li>Escribe la siguiente dirección:</li>
+</ol>
+
+<div class="code-block">http://localhost/AUTOS_NUEVOS/comprobar.php</div>
+
+<ol start="3">
+<li>Presiona Enter.</li>
+<li>Observa el resultado que muestra el archivo PHP.</li>
+<li>Comprueba que el servidor procese el archivo correctamente.</li>
+</ol>
+
+<div class="callout">
+<strong>Importante</strong>
+<p>El proyecto utiliza HTML, CSS, JavaScript y PHP. No necesita una base de datos MySQL para funcionar.</p>
+</div>
+
+<div class="callout warning">
+<strong>Si no puedes abrir la página</strong>
+<ul>
+<li>Comprueba que Apache esté en ejecución.</li>
+<li>Verifica que AUTOS_NUEVOS esté dentro de C:\AppServ\www\.</li>
+<li>Revisa que el archivo index.html esté presente.</li>
+<li>Si PHP no se ejecuta, comprueba la configuración de PHP y Apache en AppServ.</li>
+</ul>
+</div>
+
+<div class="video-tutorial">
+<h3>Video demostrativo</h3>
+<div class="video-frame">
+<iframe src="https://www.youtube-nocookie.com/embed/horipaUjUTk" title="Tutorial AppServ" loading="lazy" allowfullscreen></iframe>
+</div>
+<a class="resource-link" href="https://www.youtube.com/watch?v=horipaUjUTk" target="_blank" rel="noopener">Ver video en YouTube →</a>
+</div>
+
+<div class="callout">
+<strong>Resultado final</strong>
+<p>El proyecto AUTOS NUEVOS estará disponible desde tu navegador mediante el servidor local AppServ.</p>
+</div>
+</section>
+
+<div class="lesson-bottom">
+<a href="swish-max.html">← SWiSH Max</a>
+<a href="../index.html">Finalizar →</a>
+</div>
+
+</article>
+
+<aside class="lesson-sidebar">
+<h3>Contenido</h3>
+<a href="#apache">1. Iniciar Apache</a>
+<a href="#copiar">2. Copiar proyecto</a>
+<a href="#ejecutar">3. Ejecutar y comprobar</a>
+<a href="instalacion.html">Instalación de programas</a>
+</aside>
+</div>
+</div>
+</main>
+
+<footer class="footer">
+<div class="container footer-content">
+<a class="brand footer-brand" href="../index.html">
+<span class="brand-icon">G</span>
+<span>GUÍA<span class="brand-accent">WEB</span></span>
+</a>
+<p>Guía Web Multimedia · Proyecto AUTOS NUEVOS</p>
+<span>© Guía Web Multimedia</span>
+</div>
+</footer>
+</body>
+</html>
