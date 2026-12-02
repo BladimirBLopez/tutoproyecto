@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tutorial completo de AppServ: instalación, Apache, PHP, MySQL, phpMyAdmin y alojamiento de páginas web.">
+<title>AppServ | Guía Web Multimedia</title>
+<link rel="stylesheet" href="../public/css/styles.css">
+<link rel="stylesheet" href="../public/css/tutorial.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container navbar">
+    <a class="brand" href="../index.html">
+      <span class="brand-icon">G</span>
+      <span>GUÍA<span class="brand-accent">WEB</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="../index.html">Inicio</a>
+      <a href="requisitos.html">Requisitos</a>
+      <a href="dreamweaver.html">Dreamweaver</a>
+      <a href="swish-max.html">SWiSH Max</a>
+    </nav>
+  </div>
+</header>
+
+<section class="lesson-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="../index.html">Inicio</a> / AppServ
+    </div>
+    <span class="eyebrow">PROGRAMA 03 · SERVIDOR WEB</span>
+    <h1>AppServ: instalación, configuración y alojamiento web</h1>
+    <p>
+      Aprende a instalar un servidor web en Windows, conocer
+      Apache, PHP y MySQL, administrar bases de datos mediante
+      phpMyAdmin y organizar los archivos de un sitio multimedia.
+    </p>
+    <div class="lesson-meta">
+      <span>Windows 10</span>
+      <span>Apache</span>
+      <span>PHP</span>
+      <span>MySQL</span>
+      <span>phpMyAdmin</span>
+    </div>
+  </div>
+</section>
+
+<main class="lesson-area">
+<div class="container lesson-layout">
+
+<article class="lesson-content">
+
+<section id="concepto">
+<h2>1. ¿Qué es AppServ?</h2>
+<p>
+AppServ es un paquete de instalación que reúne diferentes
+herramientas necesarias para crear un entorno de servidor web.
+Facilita la instalación de Apache, PHP, MySQL y phpMyAdmin
+en una computadora.
+</p>
+<p>
+Su finalidad es permitir que una computadora pueda ejecutar
+páginas web dinámicas y administrar bases de datos.
+</p>
+<div class="lesson-card">
+<h3>¿Para qué sirve?</h3>
+<ul>
+<li>Instalar un servidor web Apache.</li>
+<li>Ejecutar aplicaciones desarrolladas con PHP.</li>
+<li>Administrar bases de datos MySQL.</li>
+<li>Gestionar bases de datos mediante phpMyAdmin.</li>
+<li>Organizar y alojar archivos de sitios web.</li>
+</ul>
+</div>
+</section>
+
+<section id="componentes">
+<h2>2. Componentes de AppServ</h2>
+<p>
+AppServ integra varios componentes. Cada uno cumple una función
+diferente dentro del funcionamiento de un sitio web.
+</p>
+<div class="lesson-table-wrap">
+<table class="lesson-table">
+<tr><th>Componente</th><th>Función</th></tr>
+<tr><td>Apache</td><td>Recibe las solicitudes web y entrega las páginas solicitadas.</td></tr>
+<tr><td>PHP</td><td>Procesa instrucciones del lado del servidor y genera contenido dinámico.</td></tr>
+<tr><td>MySQL</td><td>Almacena y administra información en bases de datos.</td></tr>
+<tr><td>phpMyAdmin</td><td>Permite administrar MySQL mediante una interfaz web.</td></tr>
+</table>
+</div>
+<h3>Versiones incluidas en AppServ 9.3.0</h3>
+<div class="lesson-table-wrap">
+<table class="lesson-table">
+<tr><th>Herramienta</th><th>Versión</th></tr>
+<tr><td>Apache HTTP Server</td><td>2.4.41</td></tr>
+<tr><td>PHP</td><td>7.3.10</td></tr>
+<tr><td>MySQL</td><td>8.0.17</td></tr>
+<tr><td>phpMyAdmin</td><td>4.9.1</td></tr>
+</table>
+</div>
+<p>Estas son las versiones correspondientes a la distribución AppServ 9.3.0 publicada en septiembre de 2019.</p>
+</section>
+
+<section id="descarga">
+<h2>3. Descarga del programa</h2>
+<p>
+Para obtener el instalador se debe acudir a la página del
+proyecto AppServ y localizar la versión compatible con
+el sistema operativo.
+</p>
+<div class="lesson-card">
+<h3>Descarga de AppServ 9.3.0</h3>
+<p>Paquete de 64 bits destinado a Windows 10 de 64 bits.</p>
+<a class="resource-link" href="https://www.appserv.org/en/download/" target="_blank" rel="noopener">Visitar la página oficial de descargas ↗</a>
+<br>
+<a class="resource-link" href="https://sourceforge.net/projects/appserv/files/AppServ%20Open%20Project/9.3.0/" target="_blank" rel="noopener">Consultar archivos de AppServ 9.3.0 en SourceForge ↗</a>
+</div>
+<div class="callout warning">
+<strong>Advertencia sobre la versión</strong>
+<p>
+AppServ 9.3.0 fue publicada en 2019 y contiene versiones
+antiguas de sus componentes. Su utilización en este tutorial
+es con fines educativos. No debe exponerse a Internet ni
+utilizarse para administrar información sensible.
+</p>
+</div>
+</section>
+
+<section id="instalacion">
+<h2>4. Instalación de AppServ paso a paso</h2>
+<p>
+Una vez obtenido el instalador legítimo, se puede iniciar
+el procedimiento de instalación en Windows.
+</p>
+
+<div class="step-item">
+<span class="step-number">1</span>
+<div>
+<h3>Ejecutar el instalador</h3>
+<p>Localizar el archivo appserv-x64-9.3.0.exe y abrirlo para iniciar el asistente de instalación.</p>
+</div>
+</div>
+
+<div class="step-item">
+<span class="step-number">2</span>
+<div>
+<h3>Ventana de bienvenida</h3>
+<p>Leer la información inicial del asistente y seleccionar Next para continuar.</p>
+</div>
+</div>
+
+<div class="step-item">
+<span class="step-number">3</span>
+<div>
+<h3>Aceptar la licencia</h3>
+<p>Revisar las condiciones de licencia y seleccionar I Agree si se está de acuerdo con ellas.</p>
+</div>
+</div>
+
+<div class="step-item">
+<span class="step-number">4</span>
+<div>
+<h3>Elegir la carpeta de instalación</h3>
+<p>El instalador propone como ubicación predeterminada C:\AppServ. Se puede conservar esta ruta y continuar.</p>
+</div>
+</div>
+
+<div class="code-block">C:\
+└── AppServ\
+    ├── Apache24\
+    ├── MySQL\
+    ├── php\
+    ├── phpMyAdmin\
+    └── www\</div>
+
+<div class="step-item">
+<span class="step-number">5</span>
+<div>
+<h3>Seleccionar los componentes</h3>
+<p>Revisar los componentes disponibles y mantener seleccionados los cuatro paquetes necesarios para el ejercicio:</p>
+<ul>
+<li>Apache HTTP Server.</li>
+<li>MySQL Database.</li>
+<li>PHP Hypertext Preprocessor.</li>
+<li>phpMyAdmin.</li>
+</ul>
+</div>
+</div>
+
+<div class="step-item">
+<span class="step-number">6</span>
+<div>
+<h3>Configurar Apache</h3>
+<p>El asistente solicita los datos básicos del servidor:</p>
+<ul>
+<li><strong>Server Name:</strong> nombre del servidor, por ejemplo localhost.</li>
+<li><strong>Administrator Email:</strong> dirección de correo de administración, siguiendo el formato solicitado.</li>
+<li><strong>HTTP Port:</strong> puerto que utilizará Apache para recibir solicitudes.</li>
+</ul>
+<p>Se debe comprobar que el puerto seleccionado no esté ocupado por otro servicio.</p>
+</div>
+</div>
+
+<div class="step-item">
+<span class="step-number">7</span>
+<div>
+<h3>Configurar MySQL</h3>
+<p>El asistente solicita una contraseña para el usuario administrador root de MySQL.</p>
+<ul>
+<li>Introducir una contraseña propia y segura.</li>
+<li>Confirmar la contraseña cuando se solicite.</li>
+<li>Seleccionar la configuración de caracteres adecuada, si está disponible.</li>
+<li>Revisar las opciones adicionales antes de continuar.</li>
+</ul>
+</div>
+</div>
+
+<div class="step-item">
+<span class="step-number">8</span>
+<div>
+<h3>Iniciar la instalación</h3>
+<p>Revisar las opciones seleccionadas y permitir que el instalador copie y configure los componentes.</p>
+</div>
+</div>
+
+<div class="step-item">
+<span class="step-number">9</span>
+<div>
+<h3>Finalizar la instalación</h3>
+<p>Cuando aparezca la ventana de finalización, seleccionar Finish. Si se muestran las opciones Start Apache y Start MySQL, se pueden iniciar los servicios para el ejercicio académico.</p>
+</div>
+</div>
+
+<div class="callout">
+<strong>Resultado esperado</strong>
+<p>
+AppServ queda instalado en la computadora con sus componentes
+principales preparados para configurar el servidor web y
+administrar las bases de datos.
+</p>
+</div>
+</section>
+
+
+<section id="imagenes-instalacion">
+<h2>4.1. Imágenes de la instalación de AppServ</h2>
+<p>
+Observa las siguientes capturas para reconocer las ventanas
+que aparecen durante la instalación del programa.
+</p>
+
+<div class="callout warning">
+<strong>Nota sobre las imágenes</strong>
+<p>
+Son capturas de la guía oficial de versiones anteriores
+de AppServ. La apariencia de AppServ 9.3.0 puede variar.
+</p>
+</div>
+
+<figure class="tutorial-figure">
+<img src="https://www.appserv.org/wp-content/uploads/2016/01/setup01.gif" alt="Bienvenida del instalador AppServ" loading="lazy">
+<figcaption>Imagen 1. Ventana de bienvenida. Selecciona Next.</figcaption>
+</figure>
+
+<figure class="tutorial-figure">
+<img src="https://www.appserv.org/wp-content/uploads/2016/01/setup02.gif" alt="Licencia de AppServ" loading="lazy">
+<figcaption>Imagen 2. Acuerdo de licencia del programa.</figcaption>
+</figure>
+
+<figure class="tutorial-figure">
+<img src="https://www.appserv.org/wp-content/uploads/2016/01/setup03.gif" alt="Carpeta de instalación AppServ" loading="lazy">
+<figcaption>Imagen 3. Selección de la carpeta de instalación.</figcaption>
+</figure>
+
+<figure class="tutorial-figure">
+<img src="https://www.appserv.org/wp-content/uploads/2016/01/setup04.gif" alt="Componentes de AppServ" loading="lazy">
+<figcaption>Imagen 4. Selección de Apache, MySQL, PHP y phpMyAdmin.</figcaption>
+</figure>
+
+<figure class="tutorial-figure">
+<img src="https://www.appserv.org/wp-content/uploads/2016/01/setup05.gif" alt="Configuración de Apache" loading="lazy">
+<figcaption>Imagen 5. Configuración del servidor Apache.</figcaption>
+</figure>
+
+<figure class="tutorial-figure">
+<img src="https://www.appserv.org/wp-content/uploads/2016/01/setup06.gif" alt="Configuración de MySQL" loading="lazy">
+<figcaption>Imagen 6. Configuración de MySQL y contraseña.</figcaption>
+</figure>
+
+<figure class="tutorial-figure">
+<img src="https://www.appserv.org/wp-content/uploads/2016/01/setup07.gif" alt="Finalización de AppServ" loading="lazy">
+<figcaption>Imagen 7. Finalización de la instalación.</figcaption>
+</figure>
+
+<a class="resource-link" href="https://www.appserv.org/en/howto/" target="_blank" rel="noopener">Consultar guía oficial de instalación ↗</a>
+</section>
+
+<section id="apache">
+<h2>5. ¿Qué es Apache y cómo funciona?</h2>
+<p>
+Apache es el servidor web encargado de recibir solicitudes
+de los navegadores y responder enviando los archivos
+correspondientes.
+</p>
+<h3>Funciones principales</h3>
+<ul>
+<li>Atender solicitudes HTTP.</li>
+<li>Entregar documentos HTML, imágenes y otros recursos.</li>
+<li>Procesar las solicitudes dirigidas a aplicaciones PHP mediante su configuración.</li>
+<li>Gestionar las rutas y los directorios publicados.</li>
+</ul>
+<h3>Inicio del servicio Apache</h3>
+<p>
+En la distribución AppServ se puede acceder al grupo de
+programas desde el menú Inicio de Windows y localizar
+las opciones de control de Apache.
+</p>
+<ol>
+<li>Abrir el menú Inicio.</li>
+<li>Buscar la carpeta AppServ.</li>
+<li>Localizar Apache Control Server.</li>
+<li>Seleccionar Start para iniciar el servicio, si se encuentra detenido.</li>
+</ol>
+<p>El nombre de las opciones puede variar de acuerdo con la versión instalada.</p>
+</section>
+
+<section id="php">
+<h2>6. ¿Qué es PHP?</h2>
+<p>
+PHP es un lenguaje de programación utilizado para desarrollar
+aplicaciones web del lado del servidor. Permite procesar
+información, realizar operaciones y generar contenido HTML.
+</p>
+<h3>Ejemplo de código PHP</h3>
+<p>El siguiente ejemplo muestra cómo se escribe una instrucción PHP:</p>
+<div class="code-block">&lt;?php
+echo "Bienvenido a mi página web";
+?&gt;</div>
+<p>
+Cuando un archivo PHP es procesado correctamente por el servidor,
+el navegador recibe el resultado generado.
+</p>
+<h3>Extensión de archivo</h3>
+<p>Los documentos PHP utilizan normalmente la extensión .php.</p>
+</section>
+
+<section id="mysql">
+<h2>7. ¿Qué es MySQL?</h2>
+<p>
+MySQL es un sistema de gestión de bases de datos relacionales.
+Permite almacenar información organizada en tablas y consultarla
+mediante instrucciones SQL.
+</p>
+<h3>Funciones principales</h3>
+<ul>
+<li>Crear bases de datos.</li>
+<li>Crear tablas.</li>
+<li>Registrar información.</li>
+<li>Consultar registros.</li>
+<li>Actualizar y eliminar datos.</li>
+</ul>
+<h3>Ejemplo de una tabla</h3>
+<div class="lesson-table-wrap">
+<table class="lesson-table">
+<tr><th>ID</th><th>Nombre</th><th>Correo</th></tr>
+<tr><td>1</td><td>María</td><td>maria@example.com</td></tr>
+<tr><td>2</td><td>Carlos</td><td>carlos@example.com</td></tr>
+<tr><td>3</td><td>Lucía</td><td>lucia@example.com</td></tr>
+</table>
+</div>
+<p>La tabla representa un ejemplo didáctico de cómo se puede organizar la información de usuarios.</p>
+</section>
+
+<section id="phpmyadmin">
+<h2>8. Utilizar phpMyAdmin</h2>
+<p>
+phpMyAdmin es una herramienta de administración de MySQL
+que funciona mediante una interfaz web. Facilita la creación
+y gestión de bases de datos sin necesidad de escribir
+todas las instrucciones SQL manualmente.
+</p>
+<h3>Funciones principales</h3>
+<ul>
+<li>Crear y eliminar bases de datos.</li>
+<li>Crear y modificar tablas.</li>
+<li>Insertar registros.</li>
+<li>Consultar información.</li>
+<li>Importar y exportar bases de datos.</li>
+</ul>
+<h3>Acceso a phpMyAdmin</h3>
+<p>
+En una instalación con la configuración habitual se utiliza
+la ruta /phpMyAdmin dentro de la dirección del servidor.
+El puerto y la dirección pueden variar según la configuración.
+</p>
+<div class="code-block">http://localhost/phpMyAdmin</div>
+<h3>Ingreso al administrador</h3>
+<ol>
+<li>Abrir el navegador en la computadora donde está instalado AppServ.</li>
+<li>Escribir la dirección de phpMyAdmin correspondiente.</li>
+<li>Introducir el usuario de MySQL.</li>
+<li>Escribir la contraseña configurada durante la instalación.</li>
+<li>Acceder a la interfaz de administración.</li>
+</ol>
+<div class="callout warning">
+<strong>Seguridad de acceso</strong>
+<p>
+No se debe publicar la contraseña de MySQL en una página web,
+repositorio público, captura o documento de evidencias.
+</p>
+</div>
+</section>
+
+
+<section id="bd-practica">
+<h2>8.1. Práctica: crear una base de datos</h2>
+<p>
+En esta actividad aprenderás a crear una base de datos
+y una tabla mediante phpMyAdmin.
+</p>
+
+<div class="step-item">
+<span class="step-number">1</span>
+<div><h3>Abrir phpMyAdmin</h3>
+<p>Abre el navegador y escribe http://localhost/phpMyAdmin.</p></div>
+</div>
+
+<div class="step-item">
+<span class="step-number">2</span>
+<div><h3>Iniciar sesión</h3>
+<p>Introduce el usuario y la contraseña de MySQL configurados durante la instalación.</p></div>
+</div>
+
+<div class="step-item">
+<span class="step-number">3</span>
+<div><h3>Crear la base de datos</h3>
+<p>Selecciona la opción Nueva y escribe guia_web como nombre de la base de datos.</p></div>
+</div>
+
+<div class="step-item">
+<span class="step-number">4</span>
+<div><h3>Crear la tabla</h3>
+<p>Selecciona la pestaña SQL y ejecuta las siguientes instrucciones:</p></div>
+</div>
+
+<div class="code-block">CREATE DATABASE guia_web
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+
+USE guia_web;
+
+CREATE TABLE recursos (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nombre VARCHAR(100) NOT NULL,
+  tipo VARCHAR(30) NOT NULL
+);
+
+INSERT INTO recursos (nombre, tipo)
+VALUES
+('Bolivia', 'Documento'),
+('Toyota', 'Imagen');
+
+SELECT * FROM recursos;</div>
+
+<div class="step-item">
+<span class="step-number">5</span>
+<div><h3>Comprobar los registros</h3>
+<p>Selecciona la tabla recursos y entra en Examinar para visualizar los registros.</p></div>
+</div>
+
+<div class="callout">
+<strong>Resultado esperado</strong>
+<p>
+Una base de datos llamada guia_web con una tabla recursos
+y dos registros de ejemplo.
+</p>
+</div>
+</section>
+
+<section id="localhost">
+<h2>9. ¿Qué es localhost?</h2>
+<p>
+Localhost es el nombre que identifica a la propia computadora
+cuando se comunica consigo misma mediante la red. En un
+entorno de servidor web permite acceder a los servicios
+instalados en ese equipo.
+</p>
+<div class="lesson-card">
+<h3>Direcciones habituales</h3>
+<div class="code-block">http://localhost/
+http://127.0.0.1/
+http://localhost/phpMyAdmin</div>
+<p>
+Si Apache utiliza un puerto diferente al habitual, se debe
+incluir ese puerto en la dirección.
+</p>
+</div>
+<h3>¿Qué sucede al ingresar a localhost?</h3>
+<ol>
+<li>El navegador solicita una página al servidor local.</li>
+<li>Apache recibe la solicitud.</li>
+<li>El servidor localiza el archivo solicitado.</li>
+<li>Si corresponde, PHP procesa el archivo.</li>
+<li>El servidor devuelve el resultado al navegador.</li>
+</ol>
+</section>
+
+
+<section id="prueba-php">
+<h2>9.1. Práctica: comprobar el funcionamiento de PHP</h2>
+<p>
+Realizaremos una prueba para comprobar que Apache y PHP
+están trabajando correctamente.
+</p>
+
+<div class="step-item">
+<span class="step-number">1</span>
+<div><h3>Abrir la carpeta www</h3>
+<p>Abre el Explorador de archivos y entra en C:/AppServ/www. Si elegiste otra carpeta durante la instalación, utiliza esa ubicación.</p></div>
+</div>
+
+<div class="step-item">
+<span class="step-number">2</span>
+<div><h3>Crear un documento</h3>
+<p>Abre el Bloc de notas de Windows y escribe el siguiente código:</p></div>
+</div>
+
+<div class="code-block">&lt;?php
+echo "AppServ funciona correctamente";
+?&gt;</div>
+
+<div class="step-item">
+<span class="step-number">3</span>
+<div><h3>Guardar el archivo</h3>
+<p>Guárdalo con el nombre prueba.php dentro de la carpeta www. En Tipo selecciona Todos los archivos.</p></div>
+</div>
+
+<div class="step-item">
+<span class="step-number">4</span>
+<div><h3>Abrir el navegador</h3>
+<p>Escribe http://localhost/prueba.php en la barra de direcciones.</p></div>
+</div>
+
+<div class="step-item">
+<span class="step-number">5</span>
+<div><h3>Comprobar el resultado</h3>
+<p>Debe aparecer el mensaje: AppServ funciona correctamente.</p></div>
+</div>
+
+<div class="callout warning">
+<strong>Si no aparece el resultado</strong>
+<p>
+Comprueba que Apache esté iniciado, que el archivo
+termine en .php y que se encuentre dentro de la carpeta www.
+</p>
+</div>
+</section>
+
+<section id="carpetas">
+<h2>10. Organizar las páginas web en AppServ</h2>
+<p>
+La distribución AppServ 9.3.0 utiliza habitualmente
+C:\AppServ\www como directorio para almacenar los archivos
+que serán atendidos por Apache.
+</p>
+<div class="code-block">C:\
+└── AppServ\
+    └── www\
+        └── GuiaWebMultimedia\
+            ├── index.html
+            ├── paginas\
+            │   ├── dreamweaver.html
+            │   ├── swish-max.html
+            │   └── appserv.html
+            └── recursos\
+                ├── documentos\
+                ├── imagenes\
+                ├── videos\
+                ├── presentaciones\
+                └── animaciones\</div>
+<h3>Procedimiento de organización</h3>
+<ol>
+<li>Localizar la carpeta www.</li>
+<li>Crear una carpeta con el nombre del proyecto.</li>
+<li>Copiar dentro los documentos HTML.</li>
+<li>Crear subcarpetas para los recursos.</li>
+<li>Conservar las rutas relativas de imágenes y enlaces.</li>
+<li>Organizar los archivos para facilitar su administración.</li>
+</ol>
+</section>
+
+<section id="archivos">
+<h2>11. Alojar diferentes tipos de archivos</h2>
+<p>
+Una página web puede contener documentos y recursos de
+diferentes formatos. AppServ permite organizar estos archivos
+dentro del directorio publicado por Apache.
+</p>
+<div class="lesson-table-wrap">
+<table class="lesson-table">
+<tr><th>Tipo de archivo</th><th>Extensiones</th><th>Uso</th></tr>
+<tr><td>Texto</td><td>.txt, .html</td><td>Contenido y documentos web.</td></tr>
+<tr><td>PDF</td><td>.pdf</td><td>Manuales y documentos.</td></tr>
+<tr><td>Imágenes</td><td>.jpg, .png, .webp</td><td>Fotografías e ilustraciones.</td></tr>
+<tr><td>Video</td><td>.mp4</td><td>Material audiovisual.</td></tr>
+<tr><td>PowerPoint</td><td>.ppt, .pptx</td><td>Presentaciones.</td></tr>
+<tr><td>Excel</td><td>.xls, .xlsx</td><td>Hojas de cálculo.</td></tr>
+<tr><td>Flash</td><td>.swf</td><td>Animaciones históricas de Flash.</td></tr>
+</table>
+</div>
+<p>
+El servidor puede entregar estos archivos al navegador.
+Su visualización dependerá del formato, el navegador y
+las aplicaciones disponibles. Algunos documentos se muestran
+directamente y otros se descargan.
+</p>
+<h3>Ejemplo de enlaces a documentos</h3>
+<div class="code-block">&lt;a href="recursos/documentos/manual.pdf"&gt;
+  Descargar manual PDF
+&lt;/a&gt;
+
+&lt;a href="recursos/presentaciones/clase.pptx" download&gt;
+  Descargar presentación
+&lt;/a&gt;
+
+&lt;a href="recursos/videos/tutorial.mp4"&gt;
+  Ver video
+&lt;/a&gt;</div>
+<div class="callout warning">
+<strong>Sobre los archivos SWF</strong>
+<p>
+Los archivos SWF pueden almacenarse y descargarse, pero los
+navegadores modernos no cuentan con reproducción nativa
+de Flash. Su presencia en el servidor no garantiza que
+puedan reproducirse dentro de la página.
+</p>
+</div>
+</section>
+
+<section id="permisos">
+<h2>12. Recomendaciones para organizar el servidor</h2>
+<ul>
+<li>Guardar los archivos del proyecto dentro de su carpeta correspondiente.</li>
+<li>Evitar nombres de archivo con espacios y caracteres especiales.</li>
+<li>Conservar una estructura organizada de directorios.</li>
+<li>Evitar duplicar documentos innecesariamente.</li>
+<li>Proteger los datos de acceso a MySQL.</li>
+<li>No publicar copias de seguridad ni archivos de configuración privados.</li>
+<li>No exponer phpMyAdmin a Internet sin medidas de seguridad adecuadas.</li>
+</ul>
+</section>
+
+
+<section id="video-appserv">
+<h2>16. Video demostrativo de AppServ</h2>
+<p>
+Observa el siguiente video para conocer visualmente
+el procedimiento de instalación de AppServ 9.3.0
+en Windows 10.
+</p>
+
+<div class="video-tutorial">
+<h3>Instalación de AppServ versión 9.3.0</h3>
+<div class="video-frame">
+<iframe
+src="https://www.youtube-nocookie.com/embed/LDnluWL4Wzk"
+title="Instalación de AppServ 9.3.0"
+loading="lazy"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+referrerpolicy="strict-origin-when-cross-origin"
+allowfullscreen>
+</iframe>
+</div>
+<p class="tutorial-caption">
+Demostración audiovisual de instalación de AppServ 9.3.0.
+</p>
+<a class="resource-link" href="https://www.youtube.com/watch?v=LDnluWL4Wzk" target="_blank" rel="noopener">Ver video en YouTube ↗</a>
+</div>
+</section>
+
+<section id="integracion">
+<h2>13. Integración con Dreamweaver y SWiSH Max</h2>
+<p>
+Los tres programas cumplen funciones diferentes dentro
+del flujo de trabajo académico.
+</p>
+<div class="lesson-card">
+<h3>Relación entre las herramientas</h3>
+<div class="code-block">DREAMWEAVER
+Diseño y estructura de la página
+          |
+          v
+SWiSH MAX
+Creación de animaciones multimedia
+          |
+          v
+APPSERV
+Servidor web y organización de archivos
+          |
+          v
+PÁGINA WEB MULTIMEDIA</div>
+<p>
+Dreamweaver se utiliza para diseñar la página; SWiSH Max
+para crear animaciones históricas; AppServ para alojar
+y servir los archivos desde un entorno local.
+</p>
+</div>
+<div class="callout warning">
+<strong>Diferencia con la publicación en Vercel</strong>
+<p>
+AppServ es un entorno de servidor local para PHP y MySQL.
+Vercel publica nuestro sitio estático HTML, CSS y JavaScript,
+pero no ejecuta directamente el servidor MySQL ni el entorno
+PHP de AppServ. Por eso, la demostración de AppServ debe
+explicarse por separado y no se debe afirmar que Vercel
+está ejecutando AppServ.
+</p>
+</div>
+</section>
+
+<section id="practica">
+<h2>14. Ejercicio práctico: alojar un sitio multimedia</h2>
+<p>
+El ejercicio consiste en organizar una página web que contenga
+información, imágenes, documentos, videos y enlaces a diferentes
+recursos multimedia.
+</p>
+<h3>Objetivo</h3>
+<p>
+Comprender cómo se organiza un sitio web en un servidor
+y cómo se relacionan los documentos principales con sus recursos.
+</p>
+<h3>Procedimiento</h3>
+<ol>
+<li>Preparar la estructura de carpetas del sitio.</li>
+<li>Organizar los archivos HTML.</li>
+<li>Guardar las imágenes en su carpeta correspondiente.</li>
+<li>Colocar documentos PDF, archivos de texto y presentaciones.</li>
+<li>Agregar los videos y demás recursos.</li>
+<li>Revisar los enlaces relativos entre los documentos.</li>
+<li>Explicar cómo Apache entrega los archivos solicitados.</li>
+<li>Identificar el papel de PHP y MySQL en una aplicación dinámica.</li>
+</ol>
+<div class="lesson-card">
+<h3>Material que debe presentarse</h3>
+<ul>
+<li>Captura del instalador de AppServ.</li>
+<li>Captura de la selección de componentes.</li>
+<li>Captura de la configuración de Apache.</li>
+<li>Captura de la configuración de MySQL, ocultando la contraseña.</li>
+<li>Captura de la interfaz de phpMyAdmin.</li>
+<li>Captura de la estructura de carpetas.</li>
+<li>Explicación de la función de localhost.</li>
+</ul>
+</div>
+</section>
+
+<section id="conclusion">
+<h2>15. Conclusión del módulo</h2>
+<p>
+AppServ facilita la instalación de un entorno de servidor
+web que integra Apache, PHP, MySQL y phpMyAdmin. Su estudio
+permite comprender cómo se alojan los archivos de una página,
+cómo se procesan las solicitudes y cómo se administran
+las bases de datos.
+</p>
+<p>
+Al finalizar este módulo, el estudiante debe reconocer
+los componentes de AppServ, explicar su instalación,
+identificar la carpeta de publicación y comprender
+la relación entre el servidor, los documentos y los recursos
+multimedia de un sitio web.
+</p>
+</section>
+
+<div class="lesson-bottom">
+<a href="swish-max.html">← SWiSH Max</a>
+<a href="proyecto.html">Continuar con el proyecto práctico →</a>
+</div>
+
+</article>
+
+<aside class="lesson-sidebar">
+<h3>Contenido del tutorial</h3>
+<a href="#concepto">1. ¿Qué es AppServ?</a>
+<a href="#componentes">2. Componentes</a>
+<a href="#descarga">3. Descarga</a>
+<a href="#instalacion">4. Instalación</a>
+<a href="#imagenes-instalacion">4.1. Imágenes de instalación</a>
+<a href="#apache">5. Apache</a>
+<a href="#php">6. PHP</a>
+<a href="#mysql">7. MySQL</a>
+<a href="#phpmyadmin">8. phpMyAdmin</a>
+<a href="#bd-practica">8.1. Práctica de base de datos</a>
+<a href="#localhost">9. Localhost</a>
+<a href="#prueba-php">9.1. Práctica de PHP</a>
+<a href="#carpetas">10. Carpetas</a>
+<a href="#archivos">11. Archivos multimedia</a>
+<a href="#permisos">12. Seguridad</a>
+<a href="#video-appserv">16. Video demostrativo</a>
+<a href="#integracion">13. Integración</a>
+<a href="#practica">14. Ejercicio práctico</a>
+<a href="#conclusion">15. Conclusión</a>
+</aside>
+
+</div>
+</main>
+
+<footer class="footer">
+<div class="container footer-content">
+<a class="brand footer-brand" href="../index.html">
+<span class="brand-icon">G</span>
+<span>GUÍA<span class="brand-accent">WEB</span></span>
+</a>
+<p>Material educativo sobre desarrollo web y multimedia.</p>
+<span>© Guía Web Multimedia</span>
+</div>
+</footer>
+
+</body>
+</html>
